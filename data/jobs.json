@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T08:23:47.234Z",
-  "filteredAt": "2026-11-28T08:23:48.889Z",
+  "generatedAt": "2026-11-29T08:00:21.498Z",
+  "filteredAt": "2026-11-29T08:00:23.354Z",
   "funnel": {
-    "raw": 16083,
-    "deduped": 13545,
-    "titleMatched": 457,
-    "recencyPassed": 165,
-    "geoPassed": 85
+    "raw": 16101,
+    "deduped": 13549,
+    "titleMatched": 458,
+    "recencyPassed": 151,
+    "geoPassed": 79
   },
   "jobs": [
     {
@@ -120,39 +120,6 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "lever:meesho:15cbdb02-e678-462b-b3ac-d70f48144eb8",
-      "atsProvider": "lever",
-      "company": "Meesho",
-      "title": "Product Designer II (Kirana Club)",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/15cbdb02-e678-462b-b3ac-d70f48144eb8",
-      "postedAt": "2026-11-18T14:04:34.788Z",
-      "description": "About the role\nWe're looking for a Product Designer with strong 0→1 experience who enjoys solving new problems, understanding users, and building products from the ground up. The role involves designing commerce experiences for Bharat users, including people who are relatively new to digital commerce or the internet. You'll need to understand how these users think, build trust, discover products, and make purchasing decisions rather than simply applying established design patterns. You'll own design end to end, working closely with product, engineering, and business teams. We value product thinking, speed, and execution as much as design craft.\n",
-      "roleFamily": "senior-pd"
-    },
-    {
-      "id": "lever:zeta:078ed081-2d3e-4120-ab19-36063272cf8d",
-      "atsProvider": "lever",
-      "company": "Zeta",
-      "title": "Lead UX Designer",
-      "location": "Bangalore - DD",
-      "url": "https://jobs.lever.co/zeta/078ed081-2d3e-4120-ab19-36063272cf8d",
-      "postedAt": "2026-11-19T09:20:54.892Z",
-      "description": "About Zeta\nAt Zeta tech innovation is married with exceptional design. We are crafting the best Digital Banking Experiences for the largest financial institutions across the globe encompassing credit cards, commercial credit, deposits, loans, family banking and other financial products and services.\nOur Product Design Philosophies\nDelight through Design\nAt Zeta we believe in meticulously crafting digital experiences with delight as a central focus. This philosophy goes beyond mere functionality; it aims to evoke ecstasy in users. The key is to create an emotional connection between the user and the product, transforming routine interactions into memorable experiences. This involves a deep understanding of the product and the user's needs, desires, and pain points, leveraging color, typography, layout to elicit emotion, pleasure and surprise.\nOutcome driven UX\n\"Outcome-Driven UX\" is a design philosophy that extends UX beyond the traditional goals of usability and aesthetic appeal, focusing on explicitly achieving tangible, measurable results such as improving funnel conversion rates, retention, and revenue generation. Every design decision is guided by how it can positively impact these metrics. The user interface and experience are meticulously crafted to not only be user-friendly but also to strategically influence user behavior in a way that contributes directly to the company's overall success. This entails an in depth understanding of the business objectives; rigorous analysis of user behavior; rapid iterative Experimentation leveraging intuition and experience, and data driven decisions.\n",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "greenhouse:raisin:5035931101",
-      "atsProvider": "greenhouse",
-      "company": "Raisin",
-      "title": "Senior Product Designer (m/f/d)",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101",
-      "postedAt": "2026-11-17T04:19:35-05:00",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p class=&quot;sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA&quot;&gt;Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&amp;nbsp;&lt;strong&gt;FinTech&lt;/strong&gt; connects consumers with banks in the EU, the UK and the US. This gives consumers &lt;strong&gt;better interest rates&lt;/strong&gt; and banks a &lt;strong&gt;diversified form of refinancing&lt;/strong&gt;. Our vision is to offer savings and investments without barriers and thus open up the global 160 trillion euro market.&lt;/p&gt;\n&lt;p class=&quot;sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA&quot;&gt;Raisin currently employs more than 800 people from over 75 countries worldwide. Today, the platform holds over 80 billion euros in assets from&amp;nbsp;&lt;strong&gt;more than one million investors&lt;/strong&gt; which have accrued over 5 billion euros in returns.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;strong&gt;Team&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;The Design team at Raisin brings together product designers and brand &amp;amp; marketing designers; we are united by our shared belief in the power of respect, creativity, and the purpose to give people financial peace of mind. We’ve built a place where empathy and innovation thrive, where integrity and high quality standards underpin our work. We love our diversity and use the strength of our perspectives to reach our goals.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We build with heart to create solutions that empower users, shake up industries, and leave a lasting mark, all while working to make Raisin a leader in our field.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Your Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Create desirable, usable digital products and features:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead design activities to launch and improve features that help customers explore and manage their portfolio or products and services offered by Raisin -&amp;nbsp; and confidently move from information to action - across app, web, and email.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Proactively identify&amp;nbsp; places where AI can simplify complex financial journeys.&lt;/li&gt;\n&lt;li&gt;Lead rapid prototyping activities. Use generative and agentic tools to turn bold concepts into something people can try and share feedback on.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Co-lead - with Product Managers and Engineers -&amp;nbsp; larger end-to-end design discovery and delivery.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Hold the bar on quality and ethical guardrails:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Make quality a habit: validate quickly, and iterate. Use qualitative research, flow analytics, industry best practices, operational metrics, and security and compliance feedback to keep UX guardrails clear and real.&lt;/li&gt;\n&lt;li&gt;Support final delivery - working side-by-side with engineering team to keep the final work true to its original design intent, and manifestation. Own design QA checks, and support implementation by contributing to-be-reviewed code (through agentic tools) for the small things that make the experience better.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Run feedback loops so AI-generated work meets a high ethical and quality standard.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Collaborate across functions:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Team-up&amp;nbsp; with product managers, engineers, and data specialists to design and ship high-quality experiences. Be proactive in the way you work together.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Spar with other designers - within and outside your tribe - to review and ideate solutions you propose - in order to create consistency across different parts of the experience.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Use your depth of knowledge of customer expectations, behaviors (with support of emerging AI capabilities) to work with product managers - in order to define strategic goals and critical hypotheses of what makes a highly desirable, usable, and trustworthy product.&lt;/li&gt;\n&lt;li&gt;Partner with peers, engineers, and data specialists to experiment and to put in place the UX infrastructure for AI-driven features. Co-create products that are personal and highly secure.&lt;/li&gt;\n&lt;li&gt;Tell a clear story. Explain your design intent, choices, and trade-offs to team and stakeholders. Ask for feedback, and give it clearly and openly.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Turn technical and compliance requirements into usable experiences:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Translate complex backend and platform capabilities, including AI/ML models and agentic logic, into interfaces that customers and internal teams can easily use.&lt;/li&gt;\n&lt;li&gt;Surface compliance requirements, and use them to shape experiences that are robust and friendly at the same time.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Contribute to a living design system:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Adopt reusable, flexible UX patterns, and add new ones when needed, so we make micro-frontends look - and feel - cohesive.&lt;/li&gt;\n&lt;li&gt;Work closely with the team responsible for the Raisin Design System, so components and patterns stay accessible, consistent and well documented across platforms.&lt;/li&gt;\n&lt;li&gt;Help the live design system grow: contribute spec-to-code delivery of components and scalable UX patterns when they support the features, services, and experiences you are designing.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Stay curious, and keep experimenting:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Contribute to the evolving practices and principles of the overall Raisin Design team, by owning definition of specific design and validation approaches, tooling, workflows.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Keep your craft fresh. Stay current on AI capabilities and on how design work changes when agents are in the loop, so Raisin’s design practice stays sharp.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Your Profile&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in product design, ideally within fintech, digital brokerage, or other highly regulated, complex environments (e.g., healthtech, legaltech, or high-stakes SaaS) where designing for trust, long-term user decisions, and compliance is critical. Experience in complex e-commerce offerings may also be beneficial to help customers understand a faceted product offering and non-linear decision-making.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;A portfolio that shows strong product design experience in complex products and systems: user-centered methods, and real examples of AI/ML-driven features, agentic workflows, or conversational interfaces.&lt;/li&gt;\n&lt;li&gt;Deep understanding of AI UX design paradigms, specifically how to design for system uncertainty, predictability, user trust, error prevention, and &quot;human-in-the-loop&quot; feedback mechanisms.&lt;/li&gt;\n&lt;li&gt;Extensive experience in various user-driven validation techniques, including qualitative, quantitative, and analytics-based approaches&lt;/li&gt;\n&lt;li&gt;Experienced with prototyping using Generative and Agentic tools to accelerate concept exploration and build high-fidelity work - for both discovery and delivery.&lt;/li&gt;\n&lt;li&gt;Mastery of execution and delivery processes, including project management and resource allocation&lt;/li&gt;\n&lt;li&gt;Confident facilitating cross-functional workshops and aligning engineering-heavy stakeholders, including business owners, product managers, developers, data scientists and AI/ML engineers&lt;/li&gt;\n&lt;li&gt;Data-informed mindset, comfortable working with security, compliance, operational KPIs, and AI system metrics (such as model accuracy, latency, and user feedback loops)&lt;/li&gt;\n&lt;li&gt;Mastery of storytelling techniques to engage stakeholders and users throughout the design process, including explaining complex AI logic or automated systems in simple, human terms&lt;/li&gt;\n&lt;li&gt;Proactive, continuous learner who actively integrates AI-augmented workflows (e.g., for research synthesis, copywriting, ideation, delivery) to optimize personal design velocity and output&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Join our mission, join our team – and grow with us!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Raisin, we care about each other and it is one of our top priorities to foster an open and caring environment in which everyone feels welcome and comfortable. Our culture is strongly driven by our ambitious team, which connects more than 75 different nationalities.&lt;/p&gt;\n&lt;p&gt;As part of our team, you will benefit from:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Employee Development Budget of €2,000 and four full training days per year.&lt;/li&gt;\n&lt;li&gt;Flexible working hours, home office and 30 vacation days.&lt;/li&gt;\n&lt;li&gt;A company pension scheme (Betriebliche Altersvorsorge), which we support with 20%.&lt;/li&gt;\n&lt;li&gt;Enjoy more than 50+ different sports with Urban Sports Club: We subsidize your membership with more than €20 per month.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Do you miss being in the office? The Deutschland Ticket gets you there, which we subsidize with €25 per month.&lt;/li&gt;\n&lt;li&gt;Love cycling? With JobRad, lease the bike of your choice and enjoy tax savings, plus Raisin covers your monthly insurance costs.&lt;/li&gt;\n&lt;li&gt;Hungry all the time? Snacks, daily fresh fruit as well as drinks provided at the office.&lt;/li&gt;\n&lt;li&gt;You are moving from another country or city to join us? We may support your relocation.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.raisin.com/corporate/raisin-applicant-privacy-policy/&quot;&gt;&lt;em&gt;Raisin Applicant Privacy Policy&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;\n&lt;p data-start=&quot;728&quot; data-end=&quot;900&quot;&gt;We value diversity and the unique experiences each individual brings. If you’re excited about this role but don’t meet every requirement, we still encourage you to apply.&lt;/p&gt;\n&lt;p data-start=&quot;907&quot; data-end=&quot;1013&quot;&gt;We are an equal opportunity employer and are committed to creating an inclusive environment for everyone, regardless of race, colour, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, or gender identity.&lt;/p&gt;&lt;/div&gt;",
-      "roleFamily": "senior-pd"
-    },
-    {
       "id": "ashby:docplanner:4eff3016-4665-477e-80d1-c06f24057f69",
       "atsProvider": "ashby",
       "company": "Docplanner",
@@ -173,6 +140,17 @@
       "postedAt": "2026-11-18T09:41:07.458+00:00",
       "description": "ABOUT US\n\nDocplanner's mission is to help people live longer, healthier lives. Every month about 100 million people visit our sites and 25 million appointments are booked across 13 countries, and 300,000 doctors use our software (docplanner.com http://docplanner.com).\n\nYou'll join PMS Global, the group building the software clinics and doctors run on. We're building Noa, our AI assistant, into the daily work of doctors and front desks. The group is organised in verticals named after the people they serve: the doctor running a visit, the owner running the business, the practice signing up on its own.\n\nThe design team here is small and growing. As its Lead designer, you'll set the standard others work to and help the team grow.\n\n\n\n\nTHE ROLE\n\nYou'll own the design of an area of our practice management software (PMS), the tools clinics use every day to run visits, calendars and the business. You'll set design direction across the teams in that area and shape how it fits with the rest of the product. You'll help decide whether something is worth building, and why, before anyone decides how. This is an individual contributor role.\n\nWe want clinics to spend less time on manual work, from documenting a visit to getting it invoiced and paid, and owners to see what needs their attention without digging through reports.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - After 3 months: you've been shipping since your first weeks, you can name the outcomes your area should move and the user behaviours behind them (where clinic staff lose time, work around the product or drop off), and you and product agree on the bigger problems worth solving. Clinics already feel it: your first fixes save front desks and doctors time on everyday tasks.\n\n - After 6 months: your first larger build is live with its impact measured, you're setting design direction across teams, and other designers are building on your patterns. For clinics this means less manual admin and fewer workarounds; for doctors, more time with patients and less time on the screen; for owners, a clearer view of how the practice is doing.\n\n\nWHAT YOU'LL DO\n\n - Discover continuously: talk to doctors, clinic owners and staff often, whatever project you're on.\n\n - Identify and solve bottlenecks: with product and engineering, find the friction points in the user journey and in how the team works, and fix them.\n\n - Drive clarity from complexity: balance user and business needs in areas like billing, records and reporting, and turn ambiguous problems into clear, strategic solutions.\n\n - Start with an LLM: use AI to clarify intent, draft short specs and surface risks and edge cases before opening a design tool.\n\n - Co-create with PMs and engineers from day one: define UX requirements early, stay through QA and release, and make engineering-aware decisions.\n\n - Shape high-leverage experiences: exceptional UI and UX for information-dense screens, from concept to polish, using the best tools to explore more directions faster and raise quality.\n\n - Prototype and build with AI: use Cursor and Claude Code to turn concepts into interactive prototypes and production-ready front-end code; move fluidly between code and Figma.\n\n - Validate and measure: run quick tests and track funnels, adoption and retention.\n\n - Lead without managing: set direction across teams, coach designers, and turn what works into patterns and practices others reuse.\n\n\nWHAT YOU BRING\n\n - Multi-disciplinary craft: strong UI, UX and visual design skills, with a track record of functional yet delightful experiences in information-dense, data-heavy products, ideally B2B SaaS. You write clear interface copy and can tell the story behind a design.\n\n - Comfortable in code: you prototype in code with AI tools and know enough HTML and CSS to work with engineers on the front end. You don't need to be a front-end engineer.\n\n - Experimentation mindset: a deep understanding of product metrics, behaviour analytics and A/B testing, and experience with Amplitude, Mixpanel or similar tools. Your portfolio shows experiments and measurable outcomes.\n\n - Passion and drive: deep care for product design and UX craft, and for the business outcomes they move. Ambition, ownership and a rising bar.\n\n - Comfortable with ambiguity: you work at speed without dropping quality, and know when to go deep and when to execute.\n\n - Reasoning: first-principles thinking, sharp structure, resistance to bias, attention to the details that matter.\n\n - Team spirit: generous, backs the best idea, hands-on, reliable, honest and transparent.\n\n - Lead-level scope: you've shaped direction across several teams or products, and other designers have grown by working with you.\n\n - Proficient English.\n\n\nDESIGN AND AI AT DOCPLANNER\n\nAI is changing how products are designed and built. We want our designers to explore how AI can improve both the design process and the product, from faster prototyping to Noa, the assistant inside our clinic software. We're looking for designers who are curious about new technology and experiment with AI in their own work. If you've worked on AI features or use AI tools in your design process, show us examples in your portfolio.\n\nLet’s talk money\n\n - A salary adequate to your experience and skills.\n\n - Flexible remuneration and benefits system via Flexoh https://flexoh.com/, which includes: restaurant card, transportation card, kindergarten, and training tax savings.\n\nTrue flexibility and work-life balance\n\n - Remote or hybrid work model with our hub in Barcelona.\n\n - Flexible working hours (fully flexible, as in most cases you only have to be on a couple of meetings weekly).\n\n - Summer intensive schedule during July and August (work 7 hours, finish earlier).\n\n - 23 paid holidays, with exchangeable local bank holidays.\n\n - Additional paid holiday on your birthday or work anniversary (you choose what you want to celebrate).\n\nHealth comes first\n\n - Private healthcare plan with Adeslas https://www.segurcaixaadeslas.es/en/particulares for you and subsidized for your family (medical and dental).\n\n - Access to hundreds of gyms for a symbolic fee in partnership for you and your family with Wellhub https://wellhub.com/es-es/.\n\n - Access to iFeel https://ifeelonline.com/, a technological platform for mental wellness offering online psychological support and counseling.\n\nKeep growing with us\n\n - Free English and Spanish classes.\n\n\n\nWe promote and embrace equal opportunities in our hiring process, and also every day at work. When you apply for our roles you receive equal treatment regardless of age, disabilities, gender reassignment, marital or civil partner status, pregnancy or parental status, race, colour, nationality, ethnic or national origin, religion or belief, sex, sexual orientation or any other dimension of human difference. If you require additional support in your recruitment process, we kindly encourage you to let us know. Behind those words you’re reading, there’s a person (hi!) who already helped a candidate by adapting the interviews, and now we’re lucky to have this person with us. So, even if you’ve never asked for it before, may this serve as a sign that, now, you can do so. We can only truly be equal if we adapt to each other.\n\n“We believe all humans, in all their beautiful diversity, should have equal rights, dignity and respect. Period.” Mariusz Gralewski, CEO",
       "roleFamily": "lead-pd"
+    },
+    {
+      "id": "greenhouse:raisin:5035931101",
+      "atsProvider": "greenhouse",
+      "company": "Raisin",
+      "title": "Senior Product Designer (m/f/d)",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5035931101",
+      "postedAt": "2026-11-17T04:19:35-05:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p class=&quot;sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA&quot;&gt;Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&amp;nbsp;&lt;strong&gt;FinTech&lt;/strong&gt; connects consumers with banks in the EU, the UK and the US. This gives consumers &lt;strong&gt;better interest rates&lt;/strong&gt; and banks a &lt;strong&gt;diversified form of refinancing&lt;/strong&gt;. Our vision is to offer savings and investments without barriers and thus open up the global 160 trillion euro market.&lt;/p&gt;\n&lt;p class=&quot;sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA&quot;&gt;Raisin currently employs more than 800 people from over 75 countries worldwide. Today, the platform holds over 80 billion euros in assets from&amp;nbsp;&lt;strong&gt;more than one million investors&lt;/strong&gt; which have accrued over 5 billion euros in returns.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;strong&gt;Team&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;The Design team at Raisin brings together product designers and brand &amp;amp; marketing designers; we are united by our shared belief in the power of respect, creativity, and the purpose to give people financial peace of mind. We’ve built a place where empathy and innovation thrive, where integrity and high quality standards underpin our work. We love our diversity and use the strength of our perspectives to reach our goals.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We build with heart to create solutions that empower users, shake up industries, and leave a lasting mark, all while working to make Raisin a leader in our field.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Your Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Create desirable, usable digital products and features:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead design activities to launch and improve features that help customers explore and manage their portfolio or products and services offered by Raisin -&amp;nbsp; and confidently move from information to action - across app, web, and email.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Proactively identify&amp;nbsp; places where AI can simplify complex financial journeys.&lt;/li&gt;\n&lt;li&gt;Lead rapid prototyping activities. Use generative and agentic tools to turn bold concepts into something people can try and share feedback on.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Co-lead - with Product Managers and Engineers -&amp;nbsp; larger end-to-end design discovery and delivery.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Hold the bar on quality and ethical guardrails:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Make quality a habit: validate quickly, and iterate. Use qualitative research, flow analytics, industry best practices, operational metrics, and security and compliance feedback to keep UX guardrails clear and real.&lt;/li&gt;\n&lt;li&gt;Support final delivery - working side-by-side with engineering team to keep the final work true to its original design intent, and manifestation. Own design QA checks, and support implementation by contributing to-be-reviewed code (through agentic tools) for the small things that make the experience better.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Run feedback loops so AI-generated work meets a high ethical and quality standard.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Collaborate across functions:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Team-up&amp;nbsp; with product managers, engineers, and data specialists to design and ship high-quality experiences. Be proactive in the way you work together.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Spar with other designers - within and outside your tribe - to review and ideate solutions you propose - in order to create consistency across different parts of the experience.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Use your depth of knowledge of customer expectations, behaviors (with support of emerging AI capabilities) to work with product managers - in order to define strategic goals and critical hypotheses of what makes a highly desirable, usable, and trustworthy product.&lt;/li&gt;\n&lt;li&gt;Partner with peers, engineers, and data specialists to experiment and to put in place the UX infrastructure for AI-driven features. Co-create products that are personal and highly secure.&lt;/li&gt;\n&lt;li&gt;Tell a clear story. Explain your design intent, choices, and trade-offs to team and stakeholders. Ask for feedback, and give it clearly and openly.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Turn technical and compliance requirements into usable experiences:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Translate complex backend and platform capabilities, including AI/ML models and agentic logic, into interfaces that customers and internal teams can easily use.&lt;/li&gt;\n&lt;li&gt;Surface compliance requirements, and use them to shape experiences that are robust and friendly at the same time.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Contribute to a living design system:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Adopt reusable, flexible UX patterns, and add new ones when needed, so we make micro-frontends look - and feel - cohesive.&lt;/li&gt;\n&lt;li&gt;Work closely with the team responsible for the Raisin Design System, so components and patterns stay accessible, consistent and well documented across platforms.&lt;/li&gt;\n&lt;li&gt;Help the live design system grow: contribute spec-to-code delivery of components and scalable UX patterns when they support the features, services, and experiences you are designing.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Stay curious, and keep experimenting:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Contribute to the evolving practices and principles of the overall Raisin Design team, by owning definition of specific design and validation approaches, tooling, workflows.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Keep your craft fresh. Stay current on AI capabilities and on how design work changes when agents are in the loop, so Raisin’s design practice stays sharp.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Your Profile&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in product design, ideally within fintech, digital brokerage, or other highly regulated, complex environments (e.g., healthtech, legaltech, or high-stakes SaaS) where designing for trust, long-term user decisions, and compliance is critical. Experience in complex e-commerce offerings may also be beneficial to help customers understand a faceted product offering and non-linear decision-making.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;A portfolio that shows strong product design experience in complex products and systems: user-centered methods, and real examples of AI/ML-driven features, agentic workflows, or conversational interfaces.&lt;/li&gt;\n&lt;li&gt;Deep understanding of AI UX design paradigms, specifically how to design for system uncertainty, predictability, user trust, error prevention, and &quot;human-in-the-loop&quot; feedback mechanisms.&lt;/li&gt;\n&lt;li&gt;Extensive experience in various user-driven validation techniques, including qualitative, quantitative, and analytics-based approaches&lt;/li&gt;\n&lt;li&gt;Experienced with prototyping using Generative and Agentic tools to accelerate concept exploration and build high-fidelity work - for both discovery and delivery.&lt;/li&gt;\n&lt;li&gt;Mastery of execution and delivery processes, including project management and resource allocation&lt;/li&gt;\n&lt;li&gt;Confident facilitating cross-functional workshops and aligning engineering-heavy stakeholders, including business owners, product managers, developers, data scientists and AI/ML engineers&lt;/li&gt;\n&lt;li&gt;Data-informed mindset, comfortable working with security, compliance, operational KPIs, and AI system metrics (such as model accuracy, latency, and user feedback loops)&lt;/li&gt;\n&lt;li&gt;Mastery of storytelling techniques to engage stakeholders and users throughout the design process, including explaining complex AI logic or automated systems in simple, human terms&lt;/li&gt;\n&lt;li&gt;Proactive, continuous learner who actively integrates AI-augmented workflows (e.g., for research synthesis, copywriting, ideation, delivery) to optimize personal design velocity and output&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Join our mission, join our team – and grow with us!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Raisin, we care about each other and it is one of our top priorities to foster an open and caring environment in which everyone feels welcome and comfortable. Our culture is strongly driven by our ambitious team, which connects more than 75 different nationalities.&lt;/p&gt;\n&lt;p&gt;As part of our team, you will benefit from:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Employee Development Budget of €2,000 and four full training days per year.&lt;/li&gt;\n&lt;li&gt;Flexible working hours, home office and 30 vacation days.&lt;/li&gt;\n&lt;li&gt;A company pension scheme (Betriebliche Altersvorsorge), which we support with 20%.&lt;/li&gt;\n&lt;li&gt;Enjoy more than 50+ different sports with Urban Sports Club: We subsidize your membership with more than €20 per month.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Do you miss being in the office? The Deutschland Ticket gets you there, which we subsidize with €25 per month.&lt;/li&gt;\n&lt;li&gt;Love cycling? With JobRad, lease the bike of your choice and enjoy tax savings, plus Raisin covers your monthly insurance costs.&lt;/li&gt;\n&lt;li&gt;Hungry all the time? Snacks, daily fresh fruit as well as drinks provided at the office.&lt;/li&gt;\n&lt;li&gt;You are moving from another country or city to join us? We may support your relocation.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.raisin.com/corporate/raisin-applicant-privacy-policy/&quot;&gt;&lt;em&gt;Raisin Applicant Privacy Policy&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;\n&lt;p data-start=&quot;728&quot; data-end=&quot;900&quot;&gt;We value diversity and the unique experiences each individual brings. If you’re excited about this role but don’t meet every requirement, we still encourage you to apply.&lt;/p&gt;\n&lt;p data-start=&quot;907&quot; data-end=&quot;1013&quot;&gt;We are an equal opportunity employer and are committed to creating an inclusive environment for everyone, regardless of race, colour, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, or gender identity.&lt;/p&gt;&lt;/div&gt;",
+      "roleFamily": "senior-pd"
     },
     {
       "id": "ashby:nord-security:6ad701f5-0134-47da-a56f-10f7b6e84511",
@@ -241,6 +219,17 @@
       "roleFamily": "lead-pd"
     },
     {
+      "id": "lever:meesho:15cbdb02-e678-462b-b3ac-d70f48144eb8",
+      "atsProvider": "lever",
+      "company": "Meesho",
+      "title": "Product Designer II (Kirana Club)",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/15cbdb02-e678-462b-b3ac-d70f48144eb8",
+      "postedAt": "2026-11-18T14:04:34.788Z",
+      "description": "About the role\nWe're looking for a Product Designer with strong 0→1 experience who enjoys solving new problems, understanding users, and building products from the ground up. The role involves designing commerce experiences for Bharat users, including people who are relatively new to digital commerce or the internet. You'll need to understand how these users think, build trust, discover products, and make purchasing decisions rather than simply applying established design patterns. You'll own design end to end, working closely with product, engineering, and business teams. We value product thinking, speed, and execution as much as design craft.\n",
+      "roleFamily": "senior-pd"
+    },
+    {
       "id": "ashby:lendable:a195d2de-1fc0-4baf-bf60-4c1c9a6683b5",
       "atsProvider": "ashby",
       "company": "Lendable",
@@ -250,6 +239,17 @@
       "postedAt": "2026-11-25T11:58:22.712+00:00",
       "description": "ABOUT ZABLE\n\nZable (formerly Lendable) is on a mission to build the world's best technology to help people get credit and save money.\n\n - Founded in 2014, profitable since 2017, unicorn since 2021\n\n - The number one issuer of new credit cards and loans in the UK\n\n - Backed by Balderton Capital and Ontario Teachers' Pension Plan\n\n - Loved by customers & our team with top reviews on Glassdoor and Trustpilot\n\nZable was founded on the belief that smarter technology is the solution to lower cost, more transparent consumer finance. Our proprietary foundation models analyse thousands of data points in seconds, drawing a more complete picture of individual financial behaviour. This means we can make better risk decisions, widening access and lowering prices.\n\nThe Zable credit card harnesses this technology to deliver better borrowing for three million people. Through our superapp, Zable connects this card to a single platform which makes it effortless to manage credit, get a loan, refinance existing borrowing, switch utilities, get a mobile plan and save more.\n\nZable is now the number one issuer of new credit cards and personal loans in the UK, but we’ve barely got started. Next, we’re taking our approach to some of the biggest markets in the world - the US and Mexico - where hundreds of millions of people are underserved by outdated bank processes.\n\n\n\n\nJOIN US IF YOU WANT TO\n\n - Take ownership across a broad remit - you are trusted to make decisions that drive a material impact on the direction and success of Zable from day one\n\n - Work in small teams of exceptional people - who are relentlessly resourceful to solve problems and find smarter solutions than the status quo\n\n - Build the best technology in-house - using new data sources, machine learning and AI to make machines do the heavy lifting\n\n \n\nWe're looking for an experienced and proactive Senior Product Designer to join our Product Design team at Zable. You'll join a team of 5 product designers and report to the VP of Product & Design.\n\n\n\nYou'll work mainly on the Zable app, our financial SuperApp with 2M+ monthly active users. It brings together credit cards, loans, memberships, mobile and more in one place. You'll own complex product areas end-to-end, from discovery and research through to polished, production-ready design. You'll set design direction alongside PMs and Engineering, mentor other designers, and help raise the bar for craft and outcomes across the team.\n\n\n\n\nTHE IDEAL CANDIDATE\n\n - 5+ years of product design experience, ideally in fintech or a fast-paced startup\n\n - Strong mobile app and web experience\n\n - Customer-obsessed and data-literate: you challenge solution-led briefs and back decisions with evidence\n\n - Takes real creative risks, and can bring a team along with a clear story for why a bolder direction is right\n\n - Confident with senior stakeholders, and pushes back when quality or customer outcomes are at risk\n\n - AI-native: you push past the first obvious output, not just work faster\n\n - Enjoys raising the bar for other designers through mentoring and feedback\n\n - Bonus:\n   \n   - Designing AI-powered products (explainability, human override)\n   \n   - Shipping improvements without engineering, e.g. via CMS or no-code tools\n   \n   - Regulated environments, e.g. Consumer Duty\n   \n   - UX writing\n     \n     \n\n\nWHAT YOU'LL BE DOING\n\n - Lead discovery, choosing the right research method and turning findings into clear design direction\n\n - Own design delivery for your squad, from first flows through to build\n\n - Work with engineers throughout design, not just at handoff, weighing build cost in your decisions\n\n - Contribute to the design system, and know when breaking from it is right for the customer\n\n - Run usability tests and experiments with clear measures of success\n\n - Use AI across your workflow, including pushing design changes to production yourself\n\n - Design to Consumer Duty and accessibility standards, and call out issues in others' work\n\n - Run design critiques and write rationale that stands on its own\n\n\n\n\nOUR DESIGN PRINCIPLES\n\n 1. Simplicity wins\n    \n    1. If a user has to think too hard, we’ve already lost. We strip away complexity, jargon, and unnecessary steps to make managing finances effortless. Every screen should feel intuitive, focused, and frictionless.\n\n 2. Evidence over ego\n    \n    1. We don’t design based on opinions. Everything we build is informed by data, tested, and refined based on real user behavior.\n\n 3. Trust is our best feature\n    \n    1. Finance is built on trust. Every design decision should reinforce transparency, security, and user confidence. We prove we care by helping users make financial decisions that empower them.\n       \n       \n\nInterview Process\n\n - CV screening\n\n - An introductory call with someone from the Talent Team and/or hiring manager\n\n - A take-home exercise to complete in your own time\n\n - Task debrief with members of the design team (45 mins)\n\n - Final round in person at the office (3x30 min, same day):\n   \n   - VP Product & Design\n   \n   - Engineering team members\n   \n   - Final round interview with our CPO\n\n\n\n\nLIFE AT ZABLE\n\n - The opportunity to scale up one of the world’s most successful fintech companies\n\n - Flexible working: flexible approach tailored to each role. Hybrid roles require three days in-office weekly; fully remote roles include regular opportunities for in-person connection through socials and off-sites\n\n - Socials & connection: opportunities and events to come together, socialise, and get to know each other beyond the office walls\n\n - Health coverage: support for your physical and mental wellbeing, including private health cover\n\n - Retirement & savings: long-term financial wellbeing through retirement savings plans\n\n - Employee referral programme: earn a competitive bonus when you refer successful new team members\n\n - Office meals & snacks: enjoy a fully stocked kitchen, plus complimentary lunches prepared by in-house chefs on in-office days at select locations\n\n - Sustainable commuting: cycle-to-work and electric vehicle salary sacrifice schemes available in select locations\n\nPlease note: The availability and details of specific benefits vary by location and role. For more information, please speak to your Talent Partner.\n\nCheck out our Glassdoor Reviews https://www.glassdoor.co.uk/Reviews/Lendable-UK-Reviews-E2982908.htm and blog https://blog.lendable.co.uk/!",
       "roleFamily": "senior-pd"
+    },
+    {
+      "id": "lever:zeta:078ed081-2d3e-4120-ab19-36063272cf8d",
+      "atsProvider": "lever",
+      "company": "Zeta",
+      "title": "Lead UX Designer",
+      "location": "Bangalore - DD",
+      "url": "https://jobs.lever.co/zeta/078ed081-2d3e-4120-ab19-36063272cf8d",
+      "postedAt": "2026-11-19T09:20:54.892Z",
+      "description": "About Zeta\nAt Zeta tech innovation is married with exceptional design. We are crafting the best Digital Banking Experiences for the largest financial institutions across the globe encompassing credit cards, commercial credit, deposits, loans, family banking and other financial products and services.\nOur Product Design Philosophies\nDelight through Design\nAt Zeta we believe in meticulously crafting digital experiences with delight as a central focus. This philosophy goes beyond mere functionality; it aims to evoke ecstasy in users. The key is to create an emotional connection between the user and the product, transforming routine interactions into memorable experiences. This involves a deep understanding of the product and the user's needs, desires, and pain points, leveraging color, typography, layout to elicit emotion, pleasure and surprise.\nOutcome driven UX\n\"Outcome-Driven UX\" is a design philosophy that extends UX beyond the traditional goals of usability and aesthetic appeal, focusing on explicitly achieving tangible, measurable results such as improving funnel conversion rates, retention, and revenue generation. Every design decision is guided by how it can positively impact these metrics. The user interface and experience are meticulously crafted to not only be user-friendly but also to strategically influence user behavior in a way that contributes directly to the company's overall success. This entails an in depth understanding of the business objectives; rigorous analysis of user behavior; rapid iterative Experimentation leveraging intuition and experience, and data driven decisions.\n",
+      "roleFamily": "uiux"
     },
     {
       "id": "greenhouse:coupang:8419787",
@@ -329,26 +329,15 @@
       "roleFamily": "senior-pd"
     },
     {
-      "id": "jobspresso:senior-product-designer-clickhouse",
+      "id": "jobspresso:senior-product-designer-growth-chess-com",
       "atsProvider": "jobspresso",
-      "company": "ClickHouse",
-      "title": "Senior Product Designer",
-      "location": "Europe",
-      "url": "https://jobspresso.co/job/senior-product-designer-clickhouse/",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "description": "Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is the primary interface engineers use to debug, evaluate, and improve their LLM applications. The experience you ship will be used for hours each day by thousands of developers and non-developers. They’ll tell you about it in GitHub issues, on X,",
+      "company": "Chess.com",
+      "title": "Senior Product Designer, Growth",
+      "location": "Worldwide",
+      "url": "https://jobspresso.co/job/senior-product-designer-growth-chess-com/",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "description": "About Us Chess.com is one of the largest gaming sites in the world and the #1 platform for playing, learning, and enjoying chess. We are a team of 600+ fully remote people in 60+ countries working hard to serve the global chess community. We are here to support 250M+ chess players worldwide with the best",
       "roleFamily": "senior-pd"
-    },
-    {
-      "id": "jobspresso:head-of-product-design-n8n",
-      "atsProvider": "jobspresso",
-      "company": "n8n",
-      "title": "Head of Product Design",
-      "location": "Europe",
-      "url": "https://jobspresso.co/job/head-of-product-design-n8n/",
-      "postedAt": "2026-11-26T00:00:00.000Z",
-      "description": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing",
-      "roleFamily": "uiux"
     },
     {
       "id": "web3career:156537",
@@ -357,7 +346,7 @@
       "title": "Senior Product Designer Consumer Mobile",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-consumer-mobile-ondofinance/156537",
-      "postedAt": "2026-11-26T08:22:02.891Z",
+      "postedAt": "2026-11-26T07:58:42.943Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -368,7 +357,7 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-11-24T08:22:02.892Z",
+      "postedAt": "2026-11-24T07:58:42.945Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -379,7 +368,7 @@
       "title": "Sr Staff Product Designer Krak",
       "location": "London, United Kingdom",
       "url": "https://web3.career/sr-staff-product-designer-krak-kraken/156339",
-      "postedAt": "2026-11-19T08:22:02.893Z",
+      "postedAt": "2026-11-19T07:58:42.945Z",
       "description": "",
       "roleFamily": "lead-pd"
     },
@@ -391,28 +380,6 @@
       "location": "London",
       "url": "https://designx.community/jobs/ux-ui-designer-the-national-gallery",
       "postedAt": "2026-11-19T07:53:10.740Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:point-nine:99279921",
-      "atsProvider": "getro",
-      "company": "Omnea",
-      "title": "Product Designer",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/Omnea/64653fce-eb26-4b2d-9107-ae50801f700f",
-      "postedAt": "2026-11-07T12:30:04.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:point-nine:99279883",
-      "atsProvider": "getro",
-      "company": "Omnea",
-      "title": "Product Design Director",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/Omnea/4a267bbc-881c-4729-9c00-d82741e13893",
-      "postedAt": "2026-11-07T12:30:02.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
@@ -571,6 +538,17 @@
       "roleFamily": "senior-pd"
     },
     {
+      "id": "getro:accel:99548924",
+      "atsProvider": "getro",
+      "company": "Instana",
+      "title": "Product Designer - Terraform",
+      "location": "",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=138784",
+      "postedAt": "2026-11-11T11:49:08.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
       "id": "getro:accel:99548786",
       "atsProvider": "getro",
       "company": "Instana",
@@ -615,28 +593,6 @@
       "roleFamily": "senior-pd"
     },
     {
-      "id": "getro:accel:99280271",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "Staff Product Designer, AI Products",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/staff-product-designer-ai-products-j1ovwuyh",
-      "postedAt": "2026-11-07T12:30:38.000Z",
-      "description": "",
-      "roleFamily": "lead-pd"
-    },
-    {
-      "id": "getro:accel:99280280",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "UX/UI Designer - AI-powered",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/ux-ui-designer-ai-powered-j1f4jfg8",
-      "postedAt": "2026-11-07T12:30:38.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "getro:accel:100815123",
       "atsProvider": "getro",
       "company": "Causal",
@@ -670,28 +626,6 @@
       "roleFamily": "product-owner"
     },
     {
-      "id": "getro:accel:99280269",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "Senior Product Owner (HRIS)",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/senior-product-owner-hris-j1w66gxj",
-      "postedAt": "2026-11-07T12:30:37.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
-    },
-    {
-      "id": "getro:accel:99280267",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "Product Owner",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/product-owner-j1ktw8jg",
-      "postedAt": "2026-11-07T12:30:37.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
-    },
-    {
       "id": "getro:earlybird:99382218",
       "atsProvider": "getro",
       "company": "Aiven",
@@ -712,6 +646,17 @@
       "postedAt": "2026-11-10T09:27:21.000Z",
       "description": "",
       "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:seedcamp:100939643",
+      "atsProvider": "getro",
+      "company": "Zinc",
+      "title": "Senior Product Designer",
+      "location": "London, UK",
+      "url": "https://zincwork.pinpointhq.com/en/postings/09d1b376-a5f1-441d-b5e1-1143c4067cdc",
+      "postedAt": "2026-11-28T11:59:45.000Z",
+      "description": "",
+      "roleFamily": "senior-pd"
     },
     {
       "id": "getro:seedcamp:100875881",
@@ -780,23 +725,23 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:insight-partners:100548793",
+      "id": "getro:insight-partners:100548794",
       "atsProvider": "getro",
       "company": "Vinted",
       "title": "Staff Product Designer, Marketplace Product",
-      "location": "Kaunas, Lithuania",
-      "url": "https://boards.greenhouse.io/vinteden/jobs/4982496101",
+      "location": "Vilnius, Lithuania",
+      "url": "https://boards.greenhouse.io/vinteden/jobs/4967984101",
       "postedAt": "2026-11-23T11:02:02.000Z",
       "description": "",
       "roleFamily": "lead-pd"
     },
     {
-      "id": "getro:insight-partners:100548757",
+      "id": "getro:insight-partners:100548758",
       "atsProvider": "getro",
       "company": "Vinted",
       "title": "Senior Product Designer, Security (2-year fixed-term contract)",
-      "location": "Vilnius, Lithuania",
-      "url": "https://boards.greenhouse.io/vinteden/jobs/5003008101",
+      "location": "Kaunas, Lithuania",
+      "url": "https://boards.greenhouse.io/vinteden/jobs/5008236101",
       "postedAt": "2026-11-23T11:01:58.000Z",
       "description": "",
       "roleFamily": "senior-pd"
@@ -921,17 +866,6 @@
       "postedAt": "2026-11-11T13:00:03.000Z",
       "description": "",
       "roleFamily": "senior-pd"
-    },
-    {
-      "id": "getro:general-catalyst:99261592",
-      "atsProvider": "getro",
-      "company": "Bounce",
-      "title": "Product Designer",
-      "location": "Lisbon, Portugal",
-      "url": "https://jobs.ashbyhq.com/Bounce/c6b97346-9072-4311-94a3-e68ef740394e",
-      "postedAt": "2026-11-07T12:01:04.000Z",
-      "description": "",
-      "roleFamily": "uiux"
     },
     {
       "id": "getro:mmc-ventures:99423133",
