@@ -1,14 +1,25 @@
 {
-  "generatedAt": "2026-12-02T21:59:38.428Z",
-  "filteredAt": "2026-12-02T21:59:40.117Z",
+  "generatedAt": "2026-12-04T01:27:22.278Z",
+  "filteredAt": "2026-12-04T01:27:23.959Z",
   "funnel": {
-    "raw": 16033,
-    "deduped": 13481,
-    "titleMatched": 463,
+    "raw": 15979,
+    "deduped": 13427,
+    "titleMatched": 461,
     "recencyPassed": 142,
-    "geoPassed": 70
+    "geoPassed": 69
   },
   "jobs": [
+    {
+      "id": "recruitee:bunq:2854395",
+      "atsProvider": "recruitee",
+      "company": "bunq",
+      "title": "Product Owner - Reporting",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "url": "https://careers.bunq.com/o/product-owner-reporting",
+      "postedAt": "2026-12-03 13:26:40 UTC",
+      "description": "<p>bunq is expanding with full local branches in Ireland, Germany, Belgium, Spain, Austria and Portugal. Each one has to file its own regulatory reports, handle audits, and run PARPs (our Product Approval and Review Process, the risk check new products and significant changes pass before launch). As PO Reporting, you own all of it, across every country. You're the link between all the colleagues who own a piece of the puzzle, and you build agents so most of the reporting runs automatically.</p><p>Why it matters: Our users expect their bank to be compliant at all times. Missed or late reports can delay bunq's expansion.</p><p style=\"min-height: 1.7em;\"></p><p>Take Ownership: </p><ul><li><p>Gather reporting needs with the country managers whenever bunq enters a new country, and keep reporting up to date</p></li><li><p>Track every required report per country against its filing deadline (we expect roughly 290 to 420 reports across the six branches)</p></li><li><p>Coordinate audits, including the ongoing audits</p></li><li><p>Coordinate PARPs with Legal, Risk and Compliance before launches and significant changes</p></li><li><p>Build AI agents that file and monitor as many regulatory reports as possible, and work with backend engineering on critical automations</p></li><li><p>Contact data protection authorities where needed</p></li><li><p>Deliver the expansion project: regulatory reporting done correctly in all six countries</p></li><li><p>Follow up in countries where bunq already operates</p></li></ul>",
+      "roleFamily": "product-owner"
+    },
     {
       "id": "personio:personio:2904500",
       "atsProvider": "personio",
@@ -41,6 +52,17 @@
       "postedAt": "2026-11-16T09:19:46.077Z",
       "description": "",
       "roleFamily": "lead-pd"
+    },
+    {
+      "id": "smartrecruiters:wise:744000165005539",
+      "atsProvider": "smartrecruiters",
+      "company": "Wise",
+      "title": "Senior Product Designer - Verification",
+      "location": "London, , United Kingdom",
+      "url": "https://jobs.smartrecruiters.com/wise/744000165005539",
+      "postedAt": "2026-12-03T10:41:19.035Z",
+      "description": "",
+      "roleFamily": "senior-pd"
     },
     {
       "id": "smartrecruiters:wise:744000164846010",
@@ -80,10 +102,10 @@
       "atsProvider": "greenhouse",
       "company": "N26",
       "title": "Associate Product Designer - Wealth building and Lending",
-      "location": "Berlin",
+      "location": "Barcelona",
       "url": "https://n26.com/en-eu/careers/positions/8355849?gh_jid=8355849",
       "postedAt": "2026-11-25T04:09:11-05:00",
-      "description": "&lt;h2&gt;&lt;strong&gt;About the opportunity&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Wealth is where customers grow their money with N26. It spans the full journey: saving day to day, putting idle cash to work in flexible cash funds, investing in stocks, ETFs and crypto, and understanding how it all adds up. That means the experience around savings, flexible cash funds, asset discovery, orders, and portfolio, and the connections between them. Customers increasingly move between these spaces, and our job is to make that feel like one clear, trustworthy experience. Assets under custody have more than doubled in the last year, and the number of products and initiatives in Wealth keeps growing.&lt;/p&gt;\n&lt;p&gt;You&#39;ll work across the domain rather than on a single product area. Depending on what the team needs, that could mean designing how customers discover and understand flexible cash funds, refining the order flow and order history, helping customers read and act on their portfolio, bringing clarity to asset discovery and asset detail pages, or designing the interaction patterns and data visualisations (like performance charts) that make complex financial information easy to grasp. You&#39;ll work on self-contained initiatives of low to mid complexity, with guidance from your paired designer, and your scope will grow as you do.&lt;/p&gt;\n&lt;p&gt;You&#39;ll be designing for a regulated financial product used by millions, where trust, clarity, and detail matter. The bar is high, and the work matters.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;In your next challenge, you will:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Design well-scoped features and improvements across Wealth, from understanding the problem through exploration to shipped work.&lt;/li&gt;\n&lt;li&gt;Design intuitive interactions and polished interfaces, with careful attention to edge cases and error states.&lt;/li&gt;\n&lt;li&gt;Help customers understand products like flexible cash funds, where clear explanation and the right moment to surface them make the difference.&lt;/li&gt;\n&lt;li&gt;Use and contribute to our design system, Pulse, keeping your work consistent with the patterns the team relies on.&lt;/li&gt;\n&lt;li&gt;Plan and run simple usability tests and interviews, and turn what you learn into clear, actionable insights.&lt;/li&gt;\n&lt;li&gt;Use data to understand how customers behave and to check whether your work is making a difference.&lt;/li&gt;\n&lt;li&gt;Partner closely with product, engineering, research, and data to ship work that lands, and learn from it once it&#39;s live.&lt;/li&gt;\n&lt;li&gt;Explain the &quot;why&quot; behind your decisions to your team, and seek feedback early and often.&lt;/li&gt;\n&lt;li&gt;Use AI tools as part of your design practice, for exploration, prototyping, and synthesis.&lt;/li&gt;\n&lt;li&gt;Share what you learn with your peers and suggest improvements to how the team works.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll need to be successful&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;You&#39;re fluent in Figma, and you keep getting better at it.&amp;nbsp;You build with Auto Layout by default, so designs behave properly across screen sizes, languages and dynamic content. You work with components, variants and variables, and you move quickly with commands and shortcuts instead of reaching for the mouse. A tidy, well-named file is part of your craft. You&#39;re not satisfied with &quot;good enough&quot; in the tool and enjoy learning new features and techniques, then sharing them with the team.&lt;/li&gt;\n&lt;li&gt;You&#39;re curious about the problem before the solution. You ask who the user is, what they need, and what constraints you&#39;re working within.&lt;/li&gt;\n&lt;li&gt;You like to ship. You prototype to learn, share work early, and prefer real feedback over polishing in isolation.&lt;/li&gt;\n&lt;li&gt;You&#39;re curious about money, saving and investing, or willing to become so. You don&#39;t need to be an expert, but you want to make complex financial topics easy for everyone to understand.&lt;/li&gt;\n&lt;li&gt;You use AI to work better, not to skip the thinking.&amp;nbsp;You&#39;re curious about how AI is changing design and product, and you use it to explore options, prototype and synthesise research faster. You also know it doesn&#39;t replace good craft or judgement. You can tell when an output is generic, inaccurate or wrong for a regulated financial product, and you take responsibility for the final result.&lt;/li&gt;\n&lt;li&gt;You think beyond the single screen. You see how savings, funds, orders, and portfolio connect, and you design with the wider journey in mind.&lt;/li&gt;\n&lt;li&gt;You&#39;re a generous collaborator. You give and receive feedback well, and you want to make the work better, not just your part of it.&lt;/li&gt;\n&lt;li&gt;You&#39;re organised and reliable. You manage your own tasks, meet timelines, and speak up early when something is at risk.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What’s in it for you:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Accelerate your career growth by joining one of Europe’s most talked about disruptors 🚀.&lt;/li&gt;\n&lt;li&gt;Employee benefits that range from a competitive personal development budget, work from home budget, discounts to fitness &amp;amp; wellness memberships, language apps and public transportation.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Come together with your team in the office for a dedicated day of teamwork each week, plus another day of your choice, and enjoy the flexibility of remote work the rest of the time. &lt;em&gt;Some roles may require additional in-office presence&lt;/em&gt;.&lt;/li&gt;\n&lt;li&gt;As an N26 employee you will have access to a Premium subscription on your personal N26 bank account. As well as subscriptions for friends and family members.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Additional day of annual leave for each year of service.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;A high degree of autonomy and access to cutting edge technologies - all while working with a friendly team of peers of diverse nationalities, life experiences and family statuses.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;A relocation package with visa support for those who need it.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;N26 has reimagined banking for today’s digital world. Technology and design empower&lt;a href=&quot;https://n26.com/en-eu/blog&quot;&gt; everything we do&lt;/a&gt; and it’s how we are building the global banking platform the world loves to use.&lt;/p&gt;\n&lt;p&gt;We&#39;ve eliminated physical branches, paperwork, and hidden fees for an elegant digital experience and supreme savings. Giving people the power to live and bank their way is what gets us out of bed in the morning and inspires the work that we do.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are headquartered in Berlin with offices in multiple cities across Europe, including Madrid and Barcelona, and a 1,500-strong team of more than 80 nationalities.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Sounds good? Apply now for this position.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Equal Opportunities:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We recognize that our strength lies in our people and the varied perspectives they bring to our workforce. We strive to build talented and diverse teams to drive our business success and empower our people to reach their full potential.&lt;/p&gt;\n&lt;p&gt;We genuinely welcome and encourage applications from people of all backgrounds, cultures, genders, sexual orientations, abilities, neurodiversities, and ages. We&#39;re committed to creating an inclusive workspace where everyone feels valued and respected, free from harassment and discrimination. If there&#39;s anything you need to make the application process work for you, please let us know by reaching out to &lt;a href=&quot;mailto:candidate.exp@n26.com&quot;&gt;candidate.exp@n26.com&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Visit our &lt;a href=&quot;https://n26.com/en-eu/diversity-and-inclusion&quot;&gt;website&lt;/a&gt; to learn more about Diversity, Equity, &amp;amp; Inclusion at N26.&lt;/p&gt;",
+      "description": "&lt;h2&gt;&lt;strong&gt;About the opportunity&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Wealth is where customers grow their money with N26. It spans the full journey: saving day to day, putting idle cash to work in flexible cash funds, investing in stocks, ETFs and crypto, and understanding how it all adds up. That means the experience around savings, flexible cash funds, asset discovery, orders, and portfolio, and the connections between them. Customers increasingly move between these spaces, and our job is to make that feel like one clear, trustworthy experience. Assets under custody have more than doubled in the last year, and the number of products and initiatives in Wealth keeps growing.&lt;/p&gt;\n&lt;p&gt;You&#39;ll work across the domain rather than on a single product area. Depending on what the team needs, that could mean designing how customers discover and understand flexible cash funds, refining the order flow and order history, helping customers read and act on their portfolio, bringing clarity to asset discovery and asset detail pages, or designing the interaction patterns and data visualisations (like performance charts) that make complex financial information easy to grasp. You&#39;ll work on self-contained initiatives of low to mid complexity, with guidance from your paired designer, and your scope will grow as you do.&lt;/p&gt;\n&lt;p&gt;You&#39;ll be designing for a regulated financial product used by millions, where trust, clarity, and detail matter. The bar is high, and the work matters.&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;&lt;em&gt;This role is Hybrid based in our Barcelona office.&lt;/em&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;In your next challenge, you will:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Design well-scoped features and improvements across Wealth, from understanding the problem through exploration to shipped work.&lt;/li&gt;\n&lt;li&gt;Design intuitive interactions and polished interfaces, with careful attention to edge cases and error states.&lt;/li&gt;\n&lt;li&gt;Help customers understand products like flexible cash funds, where clear explanation and the right moment to surface them make the difference.&lt;/li&gt;\n&lt;li&gt;Use and contribute to our design system, Pulse, keeping your work consistent with the patterns the team relies on.&lt;/li&gt;\n&lt;li&gt;Plan and run simple usability tests and interviews, and turn what you learn into clear, actionable insights.&lt;/li&gt;\n&lt;li&gt;Use data to understand how customers behave and to check whether your work is making a difference.&lt;/li&gt;\n&lt;li&gt;Partner closely with product, engineering, research, and data to ship work that lands, and learn from it once it&#39;s live.&lt;/li&gt;\n&lt;li&gt;Explain the &quot;why&quot; behind your decisions to your team, and seek feedback early and often.&lt;/li&gt;\n&lt;li&gt;Use AI tools as part of your design practice, for exploration, prototyping, and synthesis.&lt;/li&gt;\n&lt;li&gt;Share what you learn with your peers and suggest improvements to how the team works.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll need to be successful&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;You&#39;re fluent in Figma, and you keep getting better at it.&amp;nbsp;You build with Auto Layout by default, so designs behave properly across screen sizes, languages and dynamic content. You work with components, variants and variables, and you move quickly with commands and shortcuts instead of reaching for the mouse. A tidy, well-named file is part of your craft. You&#39;re not satisfied with &quot;good enough&quot; in the tool and enjoy learning new features and techniques, then sharing them with the team.&lt;/li&gt;\n&lt;li&gt;You&#39;re curious about the problem before the solution. You ask who the user is, what they need, and what constraints you&#39;re working within.&lt;/li&gt;\n&lt;li&gt;You like to ship. You prototype to learn, share work early, and prefer real feedback over polishing in isolation.&lt;/li&gt;\n&lt;li&gt;You&#39;re curious about money, saving and investing, or willing to become so. You don&#39;t need to be an expert, but you want to make complex financial topics easy for everyone to understand.&lt;/li&gt;\n&lt;li&gt;You use AI to work better, not to skip the thinking.&amp;nbsp;You&#39;re curious about how AI is changing design and product, and you use it to explore options, prototype and synthesise research faster. You also know it doesn&#39;t replace good craft or judgement. You can tell when an output is generic, inaccurate or wrong for a regulated financial product, and you take responsibility for the final result.&lt;/li&gt;\n&lt;li&gt;You think beyond the single screen. You see how savings, funds, orders, and portfolio connect, and you design with the wider journey in mind.&lt;/li&gt;\n&lt;li&gt;You&#39;re a generous collaborator. You give and receive feedback well, and you want to make the work better, not just your part of it.&lt;/li&gt;\n&lt;li&gt;You&#39;re organised and reliable. You manage your own tasks, meet timelines, and speak up early when something is at risk.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What’s in it for you:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Accelerate your career growth by joining one of Europe’s most talked about disruptors 🚀.&lt;/li&gt;\n&lt;li&gt;Employee benefits that range from a competitive personal development budget, work from home budget, discounts to fitness &amp;amp; wellness memberships, language apps and public transportation.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Come together with your team in the office for a dedicated day of teamwork each week, plus another day of your choice, and enjoy the flexibility of remote work the rest of the time. &lt;em&gt;Some roles may require additional in-office presence&lt;/em&gt;.&lt;/li&gt;\n&lt;li&gt;As an N26 employee you will have access to a Premium subscription on your personal N26 bank account. As well as subscriptions for friends and family members.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Additional day of annual leave for each year of service.&amp;nbsp;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;A high degree of autonomy and access to cutting edge technologies - all while working with a friendly team of peers of diverse nationalities, life experiences and family statuses.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;N26 has reimagined banking for today’s digital world. Technology and design empower&lt;a href=&quot;https://n26.com/en-eu/blog&quot;&gt; everything we do&lt;/a&gt; and it’s how we are building the global banking platform the world loves to use.&lt;/p&gt;\n&lt;p&gt;We&#39;ve eliminated physical branches, paperwork, and hidden fees for an elegant digital experience and supreme savings. Giving people the power to live and bank their way is what gets us out of bed in the morning and inspires the work that we do.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are headquartered in Berlin with offices in multiple cities across Europe, including Madrid and Barcelona, and a 1,500-strong team of more than 80 nationalities.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Sounds good? Apply now for this position.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Equal Opportunities:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We recognize that our strength lies in our people and the varied perspectives they bring to our workforce. We strive to build talented and diverse teams to drive our business success and empower our people to reach their full potential.&lt;/p&gt;\n&lt;p&gt;We genuinely welcome and encourage applications from people of all backgrounds, cultures, genders, sexual orientations, abilities, neurodiversities, and ages. We&#39;re committed to creating an inclusive workspace where everyone feels valued and respected, free from harassment and discrimination. If there&#39;s anything you need to make the application process work for you, please let us know by reaching out to &lt;a href=&quot;mailto:candidate.exp@n26.com&quot;&gt;candidate.exp@n26.com&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Visit our &lt;a href=&quot;https://n26.com/en-eu/diversity-and-inclusion&quot;&gt;website&lt;/a&gt; to learn more about Diversity, Equity, &amp;amp; Inclusion at N26.&lt;/p&gt;",
       "roleFamily": "uiux"
     },
     {
@@ -96,17 +118,6 @@
       "postedAt": "2026-11-18T14:04:34.788Z",
       "description": "About the role\nWe're looking for a Product Designer with strong 0→1 experience who enjoys solving new problems, understanding users, and building products from the ground up. The role involves designing commerce experiences for Bharat users, including people who are relatively new to digital commerce or the internet. You'll need to understand how these users think, build trust, discover products, and make purchasing decisions rather than simply applying established design patterns. You'll own design end to end, working closely with product, engineering, and business teams. We value product thinking, speed, and execution as much as design craft.\n",
       "roleFamily": "senior-pd"
-    },
-    {
-      "id": "lever:zeta:078ed081-2d3e-4120-ab19-36063272cf8d",
-      "atsProvider": "lever",
-      "company": "Zeta",
-      "title": "Lead UX Designer",
-      "location": "Bangalore - DD",
-      "url": "https://jobs.lever.co/zeta/078ed081-2d3e-4120-ab19-36063272cf8d",
-      "postedAt": "2026-11-19T09:20:54.892Z",
-      "description": "About Zeta\nAt Zeta tech innovation is married with exceptional design. We are crafting the best Digital Banking Experiences for the largest financial institutions across the globe encompassing credit cards, commercial credit, deposits, loans, family banking and other financial products and services.\nOur Product Design Philosophies\nDelight through Design\nAt Zeta we believe in meticulously crafting digital experiences with delight as a central focus. This philosophy goes beyond mere functionality; it aims to evoke ecstasy in users. The key is to create an emotional connection between the user and the product, transforming routine interactions into memorable experiences. This involves a deep understanding of the product and the user's needs, desires, and pain points, leveraging color, typography, layout to elicit emotion, pleasure and surprise.\nOutcome driven UX\n\"Outcome-Driven UX\" is a design philosophy that extends UX beyond the traditional goals of usability and aesthetic appeal, focusing on explicitly achieving tangible, measurable results such as improving funnel conversion rates, retention, and revenue generation. Every design decision is guided by how it can positively impact these metrics. The user interface and experience are meticulously crafted to not only be user-friendly but also to strategically influence user behavior in a way that contributes directly to the company's overall success. This entails an in depth understanding of the business objectives; rigorous analysis of user behavior; rapid iterative Experimentation leveraging intuition and experience, and data driven decisions.\n",
-      "roleFamily": "uiux"
     },
     {
       "id": "greenhouse:raisin:5035931101",
@@ -164,6 +175,17 @@
       "roleFamily": "senior-pd"
     },
     {
+      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
+      "atsProvider": "lever",
+      "company": "Vestiairecollective",
+      "title": "Product Designer",
+      "location": "Paris",
+      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
+      "postedAt": "2026-11-30T16:58:45.332Z",
+      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
+      "roleFamily": "uiux"
+    },
+    {
       "id": "greenhouse:swordhealth:4516727009",
       "atsProvider": "greenhouse",
       "company": "Sword",
@@ -184,17 +206,6 @@
       "postedAt": "2026-11-13T11:38:45-05:00",
       "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;A&lt;/strong&gt;&lt;strong&gt;BOUT TIDE&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.&lt;/p&gt;\n&lt;p&gt;Tide is transforming the small business banking market and now supports over 2 million members globally across the UK, Germany and France.&lt;/p&gt;\n&lt;p&gt;Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Tide facts:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Tide is available for UK, German and French SMEs&lt;/li&gt;\n&lt;li&gt;Over 2 million members globally and rapidly growing&lt;/li&gt;\n&lt;li&gt;Over $300 million raised in funding&lt;/li&gt;\n&lt;li&gt;3,000 Tideans globally&lt;/li&gt;\n&lt;li&gt;We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg&lt;/li&gt;\n&lt;/ul&gt;&lt;/div&gt;&lt;h3&gt;ABOUT THE ROLE:&amp;nbsp;&lt;/h3&gt;\n&lt;p&gt;We’re looking for an experienced Product Designer to help shape key areas of the member experience as the Tide app continues to evolve across 55+ products.&lt;/p&gt;\n&lt;p&gt;At Tide, we approach design with a relentless focus on our members. We love turning the complexity of a chaotic financial world into simple, beautiful and scalable experiences that make running a business easier.&lt;/p&gt;\n&lt;p&gt;In this role, you’ll take ownership of design across high-impact products, working within dedicated cross-functional teams. You’ll have significant autonomy to shape the direction of your work, partnering closely with Product and Engineering to balance exceptional member experiences with technical, regulatory and commercial considerations.&lt;/p&gt;\n&lt;p&gt;We’re open to designers operating at Senior, Senior II or Lead level. What matters most is the strength of your craft, the quality of your thinking, your ability to navigate complexity and the impact you’ve had on the products you’ve helped build.&lt;/p&gt;\n&lt;p&gt;If you enjoy solving difficult problems, thinking in systems and creating thoughtful experiences that make a genuine difference to small businesses, we’d love to hear from you.&lt;/p&gt;\n&lt;h3&gt;WHAT YOU’LL DO:&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Own End-to-End Product Design: &lt;/strong&gt;Take ownership of complex product challenges, from early discovery and problem definition through to detailed design and delivery. Create intuitive, engaging experiences that simplify the way our members run their businesses.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Shape Product Direction: &lt;/strong&gt;Partner closely with Product, Engineering, Data and Operations to understand customer and business needs, challenge assumptions and influence product priorities. Bring a strong design perspective to product strategy, not just execution.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Design for Scale and Simplicity: &lt;/strong&gt;Translate complex technical requirements, workflows and regulatory constraints into clear, elegant and scalable experiences. Think beyond individual screens to create cohesive journeys across iOS, Android and web.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Use Research and Data to Drive Decisions: &lt;/strong&gt;Combine qualitative research, quantitative insights, experimentation and product metrics to understand problems, validate solutions and continuously improve the member experience.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Set a High Bar for Craft: &lt;/strong&gt;Deliver exceptional interaction and visual design, with a sharp eye for typography, layout, usability and detail. Contribute to the evolution of Tide’s cross-platform design system and ensure consistency without compromising innovation.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Influence and Elevate Design Quality: &lt;/strong&gt;Bring clarity to ambiguous challenges, communicate your thinking effectively and collaborate constructively with stakeholders. Share knowledge, provide thoughtful feedback and help raise the quality of design across the wider team.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;WHAT WE ARE LOOKING FOR:&amp;nbsp;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Exceptional Product Design Craft: &lt;/strong&gt;A strong portfolio demonstrating high-quality, end-to-end product design work, including complex digital products, workflows or systems. We’re interested in the problems you’ve solved, the decisions you’ve made and the outcomes you’ve influenced, rather than a specific number of years of experience.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Strong Systems Thinking: &lt;/strong&gt;The ability to think holistically about products, user journeys and interconnected experiences rather than isolated features or screens. You understand how design decisions scale across platforms, markets and technical or regulatory constraints.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Product Thinking and Commercial Awareness: &lt;/strong&gt;You connect customer needs with business objectives and understand how good design contributes to meaningful product outcomes. You’re comfortable using evidence to inform decisions and making thoughtful trade-offs.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Collaboration and Influence: &lt;/strong&gt;A proven ability to work effectively within cross-functional teams, build strong relationships and constructively challenge assumptions. You can communicate complex design decisions clearly and bring others along with your thinking.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Advanced Interaction and Visual Design: &lt;/strong&gt;Strong proficiency in Figma, prototyping and modern design systems, combined with an excellent understanding of interaction patterns, accessibility and the technical implications of your decisions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Autonomy and Comfort with Ambiguity: &lt;/strong&gt;You’re confident taking ownership of complex challenges, identifying the right problems to solve and creating clarity where requirements aren’t always fully defined. You know when to move independently and when to bring others into the conversation.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Empathy and Curiosity: &lt;/strong&gt;You care deeply about understanding the people you’re designing for and are motivated by making their lives easier. You’re curious, open to feedback and continuously looking for ways to improve your work.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;AI and Future-Focused Thinking: &lt;/strong&gt;You’re curious about how AI is changing the way products are designed and experienced. You’re interested in experimenting with emerging tools, evolving your workflows and exploring how new technologies can create meaningful value for members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;We’re more interested in your capabilities, judgement and impact than your previous job title or the number of years you’ve spent in design. Experience in fintech or other complex, regulated environments is valuable, but not essential.&lt;/p&gt;\n&lt;h3&gt;WHAT YOU’LL GET IN RETURN:&amp;nbsp;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Competitive Compensation – competitive salary&lt;/li&gt;\n&lt;li&gt;Time Off – Generous annual leave on top of bank holidays.&lt;/li&gt;\n&lt;li&gt;Parental Leave – Paid maternity, paternity, and adoption leave to support your family journey.&lt;/li&gt;\n&lt;li&gt;Sabbatical – Extended unpaid and paid leave options after completing milestone years with Tide.&lt;/li&gt;\n&lt;li&gt;Health Insurance – Private family insurance with additional OPD coverage and top-up options.&lt;/li&gt;\n&lt;li&gt;Life &amp;amp; Accident Cover – Comprehensive accidental and life insurance protection.&lt;/li&gt;\n&lt;li&gt;Mental Wellbeing – Access to therapy sessions, courses, meditations, and workshops.&lt;/li&gt;\n&lt;li&gt;Volunteering &amp;amp; Development Days – Paid days annually for volunteering or personal growth.&lt;/li&gt;\n&lt;li&gt;Learning &amp;amp; Development – Annual budget for books, courses, coaching, and more.&lt;/li&gt;\n&lt;li&gt;WOO (Work Outside the Office) – Work from abroad for up to 90 days annually.&lt;/li&gt;\n&lt;li&gt;Home Office Setup – Contribution towards setting up your home office&lt;/li&gt;\n&lt;li&gt;Laptop Ownership – Keep your old laptop and get a new one when it&#39;s time for a replacement.&lt;/li&gt;\n&lt;li&gt;Snacks &amp;amp; Meals – Office perks with snacks, coffee, tea, and lunch (location dependent).&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;TIDEAN WAYS OF WORKING&lt;/h3&gt;\n&lt;p&gt;At Tide, we champion a &lt;strong&gt;flexible workplace &lt;/strong&gt;model that&lt;strong&gt; &lt;/strong&gt;supports both in-person and remote work to cater to the specific needs of our different teams.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;While remote work is supported, we believe in the power of face-to-face interactions to foster team spirit and collaboration. Our offices are designed as hubs for innovation and team-building, where we encourage regular in-person gatherings to foster a strong sense of community.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;#LI-NZ1&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;#LI-Remote&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;h3&gt;TIDE IS A PLACE FOR EVERYONE&lt;/h3&gt;\n&lt;p&gt;At Tide, we believe that we can only succeed if we let our differences enrich our culture. Our Tideans come from a variety of backgrounds and experience levels. We consider everyone irrespective of their ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, veteran, neurodiversity or differently-abled status. We celebrate diversity in our workforce as a cornerstone of our success. Our commitment to a broad spectrum of ideas and backgrounds is what enables us to build products that resonate with our members’ diverse needs and lives.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are One Team and foster a transparent and inclusive environment, where everyone’s voice is heard.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;At Tide, we thrive on diversity, embracing various backgrounds and experiences. We welcome all individuals regardless of ethnicity, religion, sexual orientation, gender identity, or disability. Our inclusive culture is key to our success, helping us build products that meet our members&#39; diverse needs. We are One Team, committed to transparency and ensuring everyone’s voice is heard.&lt;/em&gt;&lt;/p&gt;\n&lt;div class=&quot;p-rich_text_section&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div class=&quot;p-rich_text_section&quot;&gt;&lt;strong&gt;Disclaimer&lt;/strong&gt;&lt;/div&gt;\n&lt;div class=&quot;p-rich_text_section&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div class=&quot;p-rich_text_section&quot;&gt;&lt;em&gt;It has come to our attention that individuals or agencies are falsely claiming to represent Tide and are reaching out to candidates regarding job opportunities. Please be aware that:&lt;/em&gt;&lt;/div&gt;\n&lt;ul class=&quot;p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested&quot; data-stringify-type=&quot;unordered-list&quot; data-list-tree=&quot;true&quot; data-indent=&quot;0&quot; data-border=&quot;0&quot;&gt;\n&lt;li style=&quot;font-style: italic;&quot; data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;&gt;&lt;em&gt;Tide does&amp;nbsp;&lt;strong data-stringify-type=&quot;bold&quot;&gt;not&lt;/strong&gt;&amp;nbsp;charge any fees at any stage of the recruitment process.&lt;/em&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic;&quot; data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;&gt;&lt;em&gt;All official Tide job opportunities are listed exclusively on our&amp;nbsp;&lt;a href=&quot;https://www.tide.co/careers/&quot; target=&quot;_blank&quot;&gt;&lt;strong data-stringify-type=&quot;bold&quot;&gt;Careers Page&lt;/strong&gt;&lt;/a&gt;&amp;nbsp;and applications should be submitted through this channel.&lt;/em&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic;&quot; data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;&gt;&lt;em&gt;Communication from Tide will only come from an official&amp;nbsp;&lt;strong data-stringify-type=&quot;bold&quot;&gt;@tide&lt;/strong&gt;&lt;strong data-stringify-type=&quot;bold&quot;&gt;.co&lt;/strong&gt;&amp;nbsp;email address.&lt;/em&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic;&quot; data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;&gt;&lt;em&gt;Tide does not work with agencies or recruiters without prior formal engagement, and we do not authorize third parties to make job offers on our behalf.&lt;/em&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;If you are contacted by anyone misrepresenting Tide or requesting payment, please treat it as fraudulent and report it to us immediately at &lt;a href=&quot;mailto:talent@tide.co&quot; target=&quot;_blank&quot;&gt;talent@tide.co&lt;/a&gt;&lt;br&gt;Your safety and trust are important to us, and we are committed to ensuring a fair and transparent recruitment process.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;em data-stringify-type=&quot;italic&quot;&gt;Tide leverages AI to enhance our hiring experience. You can read more about how we use AI in our recruitment process in our &lt;a href=&quot;https://assets.ctfassets.net/3h69mkdgxn20/5MFtWSdG8YLKq3jZkK52NY/3f18633073e6cdbd03bba4b9791c64f4/Using_AI_throughout_the_Hiring_Process.pdf&quot; target=&quot;_blank&quot;&gt;AI Policy&lt;/a&gt;.&lt;/em&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;em data-stringify-type=&quot;italic&quot;&gt;Your personal data will be processed by Tide for recruitment purposes and in accordance with &lt;/em&gt;&lt;em data-stringify-type=&quot;italic&quot;&gt;&lt;a class=&quot;c-link&quot; href=&quot;https://assets.ctfassets.net/3h69mkdgxn20/30JAUcDJMlaCwUKt4zoW0j/dd541981a67b6838d6e54537704bc8aa/Tide_Recruitment_Privacy_Notice_Job_Post_Version.pdf&quot; target=&quot;_blank&quot; data-stringify-link=&quot;https://assets.ctfassets.net/3h69mkdgxn20/1MYf6q4ZMWugpeaROVETBN/526e9c160a2de03576413c81657c6466/Recruitment_Privacy_Notice__Final_Draft__Sep_2024_.pdf&quot; data-sk=&quot;tooltip_parent&quot;&gt;Tide&#39;s Recruitment Privacy Notice&lt;/a&gt;&lt;/em&gt;&lt;em data-stringify-type=&quot;italic&quot;&gt;.&lt;/em&gt;&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;",
       "roleFamily": "lead-pd"
-    },
-    {
-      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
-      "atsProvider": "lever",
-      "company": "Vestiairecollective",
-      "title": "Product Designer",
-      "location": "Paris",
-      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
-      "postedAt": "2026-11-30T16:58:45.332Z",
-      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
-      "roleFamily": "uiux"
     },
     {
       "id": "ashby:lendable:a195d2de-1fc0-4baf-bf60-4c1c9a6683b5",
@@ -285,6 +296,17 @@
       "roleFamily": "uiux"
     },
     {
+      "id": "weworkremotely:remote-design-jobs:https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets",
+      "atsProvider": "weworkremotely",
+      "company": "Gemini",
+      "title": "Senior Product Designer (Prediction Markets)",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets",
+      "postedAt": "2026-11-21T18:32:07.000Z",
+      "description": "<p>\n  <strong>Headquarters:</strong> New York, New York; Miami, Florida; Remote (USA)\n</p>\n\n<p><strong>About the Company</strong></p>\n<p>Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact.</p>\n<p><span><strong>The Department: Predictions</strong></span></p>\n<p><span><strong>The Role: Senior Product Designer (Prediction Markets)</strong></span></p>\n<p>As a Senior Product Designer, you'll help shape our mission, vision, and strategy by deeply understanding our users’ and business' needs. You possess strong product intuition—capable of crafting scalable solutions and designing ideal user journeys. Our team is a close-knit group of exceptionally talented and driven individuals who collaborate to tackle some of the most challenging problems in this field. You'll closely partner with Product Management, Engineering, and fellow Product Designers to create a truly great user experience on the Gemini platform.</p>\n<p><span><strong>Responsibilities:</strong></span></p>\n<ul>\n<li>Play a key role in shaping and influencing product and design strategy.</li>\n<li>Translate business requirements and user research findings into elegant design solutions for complex product problems.&nbsp;</li>\n<li>Take full ownership of the entire user journey and oversee all aspects of design execution, from concept creation to prototyping, user testing, and final production for both our retail and institutional products.&nbsp;</li>\n<li>Collaborate with a cross-functional team that includes engineers, product managers and other designers to help define and implement the product roadmap.&nbsp;</li>\n<li>Create web and mobile experiences that are straightforward and user-friendly for clients.</li>\n<li>Contribute new directions and design patterns to Gemini's design system while pushing the quality of the design forward.</li>\n</ul>\n<p><strong>Qualifications:</strong></p>\n<ul>\n<li>5+ years of Product Design experience.&nbsp;</li>\n<li>Exceptional skills in product strategy, focused on solutions, and able to work independently.&nbsp;</li>\n<li>Demonstrated experience collaborating with a product team to deliver successful products to users.&nbsp;</li>\n<li>Demonstrates an in-depth understanding and knowledge of user-centered design activities from research, concepting, flows, sitemaps, wireframes, to high fidelity user interfaces.&nbsp;</li>\n<li>Strong experience in effective cross-functional communication and managing stakeholders.&nbsp;</li>\n<li>Ability to self-organize, prioritize and deliver the highest quality of work on time.</li>\n<li>Proficient in Figma and other prototyping tools.&nbsp;</li>\n<li>Thoughtful problem solving; ambition to deeply understand the crypto space and user needs.&nbsp;</li>\n<li>Hard worker with a heavy dose of humility.</li>\n</ul>\n<div class=\"p-rich_text_section\"><strong>It Pays to Work Here</strong></div>\n<div class=\"p-rich_text_section\">&nbsp;</div>\n<div class=\"p-rich_text_section\">The compensation &amp; benefits package for this role includes:</div>\n<ul class=\"p-rich_text_list p-rich_text_list__bullet\">\n<li>Competitive starting pay</li>\n<li>A discretionary annual bonus</li>\n<li>Long-term incentive in the form of a new hire equity grant</li>\n<li>Comprehensive health plans</li>\n<li>401K with company matching</li>\n<li>Paid Parental Leave</li>\n<li>Flexible time off</li>\n</ul>\n<p><strong>Salary Range</strong>: The base salary range for this role is between $129,500 - $185,000 in the State of New York, the State of California and the State of Washington. This range is not inclusive of our discretionary bonus or equity package. When determining a candidate’s compensation, we consider a number of factors including skillset, experience, job scope, and current market data.</p>\n<p><em>In the United States, we offer a hybrid work approach at our hub offices, balancing the benefits of in-person collaboration with the flexibility of remote work. Expectations may vary by location and role, so candidates are encouraged to connect with their recruiter to learn more about the specific policy for the role. Employees who do not live near one of our hubs are part of our remote workforce. All employees, however, are required to onboard in-person at one of our office locations.</em></p>\n<p><em><span>At Gemini, we strive to build diverse teams that reflect the people we want to empower through our products, and we are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status. Equal Opportunity is the Law, and Gemini is proud to be an equal opportunity workplace. If you have a specific need that requires accommodation, please let a member of the People Team know.</span></em></p>\n<p><em><span>#LI-MW1</span></em></p>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets\">https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets</a></p>",
+      "roleFamily": "senior-pd"
+    },
+    {
       "id": "weworkremotely:remote-design-jobs:https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
       "atsProvider": "weworkremotely",
       "company": "Gusto, Inc.",
@@ -318,15 +340,15 @@
       "roleFamily": "senior-pd"
     },
     {
-      "id": "jobspresso:staff-product-designer-highlevel",
-      "atsProvider": "jobspresso",
-      "company": "HighLevel",
-      "title": "Staff Product Designer",
-      "location": "United Kingdom",
-      "url": "https://jobspresso.co/job/staff-product-designer-highlevel/",
-      "postedAt": "2026-11-30T00:00:00.000Z",
-      "description": "About Us HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of",
-      "roleFamily": "lead-pd"
+      "id": "web3career:156689",
+      "atsProvider": "web3career",
+      "company": "Okx",
+      "title": "Senior Product Designer",
+      "location": "Remote",
+      "url": "https://web3.career/senior-product-designer-okx/156689",
+      "postedAt": "2026-12-03T19:25:34.602Z",
+      "description": "",
+      "roleFamily": "senior-pd"
     },
     {
       "id": "web3career:156599",
@@ -335,7 +357,7 @@
       "title": "Senior Product Designer",
       "location": "Europe",
       "url": "https://web3.career/senior-product-designer-dourolabs/156599",
-      "postedAt": "2026-12-01T21:57:57.449Z",
+      "postedAt": "2026-12-02T01:25:34.603Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -346,7 +368,7 @@
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-01T21:57:57.449Z",
+      "postedAt": "2026-12-02T01:25:34.603Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -357,7 +379,7 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-12-01T21:57:57.449Z",
+      "postedAt": "2026-12-02T01:25:34.603Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -368,7 +390,7 @@
       "title": "Senior Product Designer Consumer Mobile",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-consumer-mobile-ondofinance/156537",
-      "postedAt": "2026-11-25T21:57:57.450Z",
+      "postedAt": "2026-11-26T01:25:34.604Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -379,7 +401,7 @@
       "title": "Sr Staff Product Designer Krak",
       "location": "London, United Kingdom",
       "url": "https://web3.career/sr-staff-product-designer-krak-kraken/156339",
-      "postedAt": "2026-11-19T21:57:57.450Z",
+      "postedAt": "2026-11-20T01:25:34.604Z",
       "description": "",
       "roleFamily": "lead-pd"
     },
@@ -391,6 +413,28 @@
       "location": "London",
       "url": "https://designx.community/jobs/ux-ui-designer-the-national-gallery",
       "postedAt": "2026-11-19T07:53:10.740Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:accel:101905692",
+      "atsProvider": "getro",
+      "company": "CareStack",
+      "title": "Product Designer",
+      "location": "Thiruvananthapuram, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/product-designer-at-carestack%E2%84%A2-dental-practice-management-4495697800",
+      "postedAt": "2026-12-03T14:11:56.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:accel:101894037",
+      "atsProvider": "getro",
+      "company": "Instana",
+      "title": "UX Designer - Public Sector",
+      "location": "",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=145289",
+      "postedAt": "2026-12-03T13:28:10.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
@@ -433,7 +477,7 @@
       "company": "Google",
       "title": "UX Designer, YouTube Creator Ads",
       "location": "Zürich, Switzerland",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/100996523508015814-ux-designer-youtube-creator-ads?page=80",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/100996523508015814-ux-designer-youtube-creator-ads?page=81",
       "postedAt": "2026-11-20T12:06:39.000Z",
       "description": "",
       "roleFamily": "uiux"
@@ -446,17 +490,6 @@
       "location": "Budapest, Hungary",
       "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Hungary--Budapest/Senior-Product-Designer_261540",
       "postedAt": "2026-11-20T11:39:51.000Z",
-      "description": "",
-      "roleFamily": "senior-pd"
-    },
-    {
-      "id": "getro:accel:100308642",
-      "atsProvider": "getro",
-      "company": "1Password",
-      "title": "Sr Product Designer (Apono)",
-      "location": "Tel Aviv-Yafo, Israel",
-      "url": "https://jobs.ashbyhq.com/1password/420396fb-c0d2-40bf-8f31-729a27a815f1",
-      "postedAt": "2026-11-20T10:16:15.000Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -505,50 +538,6 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:accel:99662038",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "Senior UX Designer",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/senior-ux-designer-j18wam7n",
-      "postedAt": "2026-11-12T11:51:56.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:accel:99662041",
-      "atsProvider": "getro",
-      "company": "Remote",
-      "title": "Product Designer - Mid level",
-      "location": "",
-      "url": "https://remote.com/jobs/jobgether-c1xcbjrw/product-designer-mid-level-j1gckxq3",
-      "postedAt": "2026-11-12T11:51:56.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:accel:99630084",
-      "atsProvider": "getro",
-      "company": "Carwow",
-      "title": "Staff Product Designer",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/carwow/3a4608d5-737b-4c81-a912-7eff7bdfd320",
-      "postedAt": "2026-11-12T10:33:01.000Z",
-      "description": "",
-      "roleFamily": "lead-pd"
-    },
-    {
-      "id": "getro:accel:100815123",
-      "atsProvider": "getro",
-      "company": "Causal",
-      "title": "Principal Product Owner",
-      "location": "Spain",
-      "url": "https://boards.greenhouse.io/lucanetgroup/jobs/5035448101",
-      "postedAt": "2026-11-26T12:35:18.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
-    },
-    {
       "id": "getro:accel:100709677",
       "atsProvider": "getro",
       "company": "Pismo",
@@ -558,17 +547,6 @@
       "postedAt": "2026-11-25T11:33:46.000Z",
       "description": "",
       "roleFamily": "product-owner"
-    },
-    {
-      "id": "getro:seedcamp:101509827",
-      "atsProvider": "getro",
-      "company": "Superscript",
-      "title": "Mid-Level UX Designer",
-      "location": "London, UK",
-      "url": "https://jobs.gosuperscript.com/jobs/8819071-mid-level-ux-designer",
-      "postedAt": "2026-12-01T12:55:30.000Z",
-      "description": "",
-      "roleFamily": "uiux"
     },
     {
       "id": "getro:seedcamp:100939643",
@@ -593,15 +571,15 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:seedcamp:99676980",
+      "id": "getro:seedcamp:101865796",
       "atsProvider": "getro",
-      "company": "9fin",
-      "title": "Senior Product Designer",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/9fin/fbfb0578-11c7-46bd-b935-33fd1e6db7d0",
-      "postedAt": "2026-11-12T12:20:00.000Z",
+      "company": "Nodes & Links",
+      "title": "Growth Product Owner (UK)",
+      "location": "Remote, United Kingdom",
+      "url": "https://app.screenloop.com/careers/nodesandlinks/job_posts/9211?tab=overview",
+      "postedAt": "2026-12-03T12:46:24.000Z",
       "description": "",
-      "roleFamily": "senior-pd"
+      "roleFamily": "product-owner"
     },
     {
       "id": "getro:insight-partners:101519354",
@@ -648,12 +626,12 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:insight-partners:100548793",
+      "id": "getro:insight-partners:100548794",
       "atsProvider": "getro",
       "company": "Vinted",
       "title": "Staff Product Designer, Marketplace Product",
-      "location": "Kaunas, Lithuania",
-      "url": "https://boards.greenhouse.io/vinteden/jobs/4982496101",
+      "location": "Vilnius, Lithuania",
+      "url": "https://boards.greenhouse.io/vinteden/jobs/4967984101",
       "postedAt": "2026-11-23T11:02:02.000Z",
       "description": "",
       "roleFamily": "lead-pd"
@@ -668,6 +646,17 @@
       "postedAt": "2026-11-21T13:31:43.000Z",
       "description": "",
       "roleFamily": "lead-pd"
+    },
+    {
+      "id": "getro:insight-partners:101921862",
+      "atsProvider": "getro",
+      "company": "Elisity",
+      "title": "View role: Engineering Product Owner",
+      "location": "Remote, Europe",
+      "url": "https://www.elisity.com/careers/jobs/engineering-product-owner?hsLang=en",
+      "postedAt": "2026-12-03T15:58:56.000Z",
+      "description": "",
+      "roleFamily": "product-owner"
     },
     {
       "id": "getro:insight-partners:100778175",
@@ -750,12 +739,12 @@
       "id": "getro:general-catalyst:99724201",
       "atsProvider": "getro",
       "company": "ClassPass",
-      "title": "Senior Product Designer, New Verticals (AI Products)",
+      "title": "Lead Product Designer, New Verticals (AI Products)",
       "location": "",
       "url": "https://co.mindbodyonline.com/careers/opportunities/a200ff5f-7192-45e3-b5f7-6a4f669711bf",
       "postedAt": "2026-11-13T10:25:18.000Z",
       "description": "",
-      "roleFamily": "senior-pd"
+      "roleFamily": "lead-pd"
     },
     {
       "id": "getro:general-catalyst:101784206",
