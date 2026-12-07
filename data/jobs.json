@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T08:06:17.589Z",
-  "filteredAt": "2026-12-06T08:06:19.267Z",
+  "generatedAt": "2026-12-07T08:53:10.224Z",
+  "filteredAt": "2026-12-07T08:53:11.501Z",
   "funnel": {
-    "raw": 16181,
-    "deduped": 13647,
-    "titleMatched": 470,
-    "recencyPassed": 141,
+    "raw": 15860,
+    "deduped": 13371,
+    "titleMatched": 464,
+    "recencyPassed": 140,
     "geoPassed": 72
   },
   "jobs": [
@@ -19,17 +19,6 @@
       "postedAt": "2026-12-03 13:26:40 UTC",
       "description": "<p>bunq is expanding with full local branches in Ireland, Germany, Belgium, Spain, Austria and Portugal. Each one has to file its own regulatory reports, handle audits, and run PARPs (our Product Approval and Review Process, the risk check new products and significant changes pass before launch). As PO Reporting, you own all of it, across every country. You're the link between all the colleagues who own a piece of the puzzle, and you build agents so most of the reporting runs automatically.</p><p>Why it matters: Our users expect their bank to be compliant at all times. Missed or late reports can delay bunq's expansion.</p><p style=\"min-height: 1.7em;\"></p><p>Take Ownership: </p><ul><li><p>Gather reporting needs with the country managers whenever bunq enters a new country, and keep reporting up to date</p></li><li><p>Track every required report per country against its filing deadline (we expect roughly 290 to 420 reports across the six branches)</p></li><li><p>Coordinate audits, including the ongoing audits</p></li><li><p>Coordinate PARPs with Legal, Risk and Compliance before launches and significant changes</p></li><li><p>Build AI agents that file and monitor as many regulatory reports as possible, and work with backend engineering on critical automations</p></li><li><p>Contact data protection authorities where needed</p></li><li><p>Deliver the expansion project: regulatory reporting done correctly in all six countries</p></li><li><p>Follow up in countries where bunq already operates</p></li></ul>",
       "roleFamily": "product-owner"
-    },
-    {
-      "id": "personio:personio:2904500",
-      "atsProvider": "personio",
-      "company": "Personio",
-      "title": "TEST Product Designer (Senior/Staff) (d/f/m)",
-      "location": "Berlin",
-      "url": "https://personio.jobs.personio.de/job/2904500",
-      "postedAt": "2026-11-25T09:05:56+00:00",
-      "description": "The Role: How you&#039;ll make an impact at Personio\n<p>This role requires 2 days per week in the office and is based in Munich, Berlin or London.</p><p>As a Senior Product Designer, you will help to define the future of Personio’s HR platform and lead key initiatives to evolve the product and our product design practice. You will own the functional strategy for your product area and coordinate with stakeholders across disciplines and levels to ensure the team is delivering high quality work which responds pragmatically to customer needs.</p><p>Alongside developing high quality product experiences, you will help evolve the design practice at Personio. Technical advances are enabling new tools and methods in the design process, and Personio is committed to exploring and integrating the latest possibilities.</p><p>This role is ideal for a candidate who is passionate about leveraging the latest technology and working with cross functional partners to solve customer needs.</p>\n\nRole Responsibilities: What you&#039;ll do\n<ul><li><p>Manage entire work-streams, providing product direction through goal-setting and planning</p></li><li><p>Develop thoughtful and inclusive design strategies. Balance ambitious, insight-driven goals with practical constraints</p></li><li><p>Work at the leading edge of AI enabled workflows and bring new approaches to the design process</p></li><li><p>Create high fidelity deliverables (including hand-coded or AI-assisted prototypes) that articulate and inform product vision</p></li><li><p>Identify emerging design patterns and create reusable and extensible abstractions and frameworks, connecting disparate projects to avoid or reconcile avoidable divergence</p></li><li><p>Demonstrated commitment to uplifting the design through culture of excellence and empathetic support, mentoring designers and cross-functional peers and providing constructive critique and feedback</p></li></ul>\n\nRole Requirements: What you need to succeed\n<ul><li><p>Experience and passion for one or more dimensions of design, e.g., Product thinking, Interaction Design and Crafted execution</p></li><li><p>Skilled in using high-fidelity and AI powered prototyping tools</p></li><li><p>Experience in extending or creating reusable frameworks, tooling, rituals, playbooks, patterns or processes adopted by others that improve how teams work</p></li><li><p>Demonstrated ability to lead a product area in partnership with the cross functional team</p></li><li><p>Capable of elevating craft, proactively identifying and driving initiatives and raising quality across the product area</p></li><li><p>Proven track record of shipping high‑impact, multi-release product outcomes</p></li><li><p>Operates with autonomy, accountability, and mature decision-making thriving in ambiguity and can bring clarity to complex or undefined spaces</p></li><li><p><strong>AI Fluency:</strong> You have hands-on experience using AI to improve your workflow, and the sound judgment to know exactly when to rely on it and when to step in yourself.</p></li></ul>",
-      "roleFamily": "uiux"
     },
     {
       "id": "smartrecruiters:DeliveryHero:744000162547160",
@@ -98,6 +87,17 @@
       "roleFamily": "senior-pd"
     },
     {
+      "id": "greenhouse:dashlane:8446499",
+      "atsProvider": "greenhouse",
+      "company": "Dashlane",
+      "title": "Senior Product Designer, AI Agents & Assistants",
+      "location": "Paris, France",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8446499",
+      "postedAt": "2026-12-04T09:56:40-05:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Dashlane&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix® platform goes beyond the password vault to protect credentials where the workforce actually uses them—in the browser. Millions of consumers and 25,000 organizations worldwide, including brands such as Michelin, Air France and Forrester, trust Dashlane for industry-leading innovations, patented zero-knowledge security and an unmatched user experience. Learn more at &lt;a href=&quot;http://dashlane.com&quot;&gt;dashlane.com&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Being a Dashlaner means we Drive innovation and Value learning, Strive for excellence in everything we do, and Thrive as one Dashlane team. Dashlaners share ideas openly, hold each other accountable, and celebrate wins together.&lt;br&gt;We move fast because our customers&#39; security depends on it. If you like solving hard problems, learning out loud, and collaborating closely with others, you&#39;ll feel at home as a Dashlaner.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Are you passionate about discovering innovative solutions to complex problems? Do you enjoy creating products that are clear, beautiful, and engaging? Are you excited about how user-centric design can drive business success? If this sounds like you, apply today and join us as we shape the future of digital security and privacy.&amp;nbsp;&lt;/p&gt;\n&lt;h3 id=&quot;ProductDesigner,B2B,2025-Abouttherole&quot;&gt;About the role&lt;/h3&gt;\n&lt;p data-renderer-start-pos=&quot;1149&quot; data-local-id=&quot;836c6177-ce2e-4bdb-994b-d0f47267fe47&quot;&gt;As a Senior Product Designer working on Dashlane’s core product, you&#39;ll be a key member of a high-performing team solving for the Admin persona and its end-users. Your work will directly impact the user experience for business and personal customers worldwide and will be essential to making their operations more secure.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;1472&quot; data-local-id=&quot;1dcb8824-e5de-4b95-9455-75cca60ed90c&quot;&gt;For this role, we seek someone more inclined to the technical side of the design process, detail-oriented, and proficient in discoverability. You will be mostly focused on improving the core experience of the product, and you will have to balance UX with Security, helping our users stay safe online and keeping their data secure with us.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;1813&quot; data-local-id=&quot;ac63c210-a970-47e7-aa40-e6d0047cbad3&quot;&gt;You will contribute to a best-in-class user experience with an experimental mindset driving breakthroughs.&amp;nbsp;You’ll master the balance between intuitive patterns and disruptive ideas by drafting and challenging hypotheses.&amp;nbsp;This involves running them through qualitative and quantitative analysis while staying close to the customer.&amp;nbsp;You’ll collaborate with the Product Manager to drive the conversation from problem discovery to solution. At Dashlane, you’ll actively contribute to our credential security, helping both large and small customers stay safe online and keep their data secure.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2403&quot; data-local-id=&quot;cd01ac43-e660-43ba-8bc8-535616aa6d71&quot;&gt;You will be a key member of a product-engineering-design triad, working alongside your peers to understand customer needs and identify business opportunities. In this role, you will advocate for user-centric approaches, influence product decisions, and ensure solutions are implemented in an intuitive, scalable manner.&lt;/p&gt;\n&lt;h3 data-renderer-start-pos=&quot;2403&quot; data-local-id=&quot;cd01ac43-e660-43ba-8bc8-535616aa6d71&quot;&gt;Location-specific information&lt;/h3&gt;\n&lt;p&gt;You will be based in Paris, with English as your working language. At Dashlane, we embrace a hybrid culture that combines the best of both worlds: the creativity and energy of in-person collaboration with the flexibility of remote work. Our model is designed to strengthen team connections while supporting individual productivity and work-life balance. To maximize collaboration, we come together in the office on Mondays, Tuesdays, and Thursdays, while Wednesdays and Fridays offer more flexibility for focused work.&lt;/p&gt;\n&lt;h3 data-renderer-start-pos=&quot;3663&quot; data-local-id=&quot;5029c352-37a6-4782-b283-14b2ccb06fde&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;At Dashlane you will:&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;da53e0b3-8255-4e37-a639-4b85c356a57a&quot; data-indent-level=&quot;1&quot;&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;3688&quot; data-local-id=&quot;8a79a9b8-b8f2-4baa-9524-cbeafa4e35db&quot;&gt;Be a key member of our cross-functional, business-oriented teams, and an advocate for the user at every step&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;3800&quot; data-local-id=&quot;9a9c31ad-8be3-4725-a26a-a8bd7a146934&quot;&gt;Drive the work with support from product managers, engineers, and fellow designers&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;3886&quot; data-local-id=&quot;c6eb0101-805c-445d-af57-67489fac154c&quot;&gt;Ensure the success of released solutions, drive innovation and constantly push the quality of the product further&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4003&quot; data-local-id=&quot;c2c90c95-7c60-4c12-afa9-6484f78279e3&quot;&gt;Create exemplary prototypes and experiences that balance user needs, technology constraints, and Dashlane values and objectives&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4134&quot; data-local-id=&quot;c31924e5-83ca-4ff6-bb50-722108dfbbf4&quot;&gt;Inject usability, accessibility, and delight into the user experience of our product&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4222&quot; data-local-id=&quot;303ca75b-5e39-45b7-a6c7-f42d6cd0a766&quot;&gt;Utilise and contribute to our design system as you create high-quality UI reflecting the brand and enforcing messaging&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4344&quot; data-local-id=&quot;ebf1f32c-f89e-4ddf-a49b-d48900aa81e0&quot;&gt;Provide your expertise in discovering user pain points and solving user problems using advanced UX Research methodologies and tools. You&#39;ll be counted upon to ensure that your design solutions are data-driven and user-validated&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4575&quot; data-local-id=&quot;2d1f5d4b-eefc-4580-970b-48ea165bee61&quot;&gt;Participate in UX workshops and Design Sprints to drive innovation, solve usability problems, and build intuitive user experiences&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 data-renderer-start-pos=&quot;4740&quot; data-local-id=&quot;007afbb3-1fb6-4167-938f-aa6d3acfef78&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Requirements:&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;7a13aad1-2dd4-4ebd-a55f-235c1888af47&quot; data-indent-level=&quot;1&quot;&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4757&quot; data-local-id=&quot;92a32d13-6f3a-4c1a-9b40-4f7cb359c4cc&quot;&gt;6+ years of experience in a digital product development environment&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4828&quot; data-local-id=&quot;26151bcb-2f14-49bd-9b9a-25347ad2e169&quot;&gt;4+ years of experience working in close partnership with engineers and product managers&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;4919&quot; data-local-id=&quot;27389948-4617-41ec-aecd-53e577cda11c&quot;&gt;Prior and significant experience on a SaaS product and B2B/Enterprise solutions&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5002&quot; data-local-id=&quot;4d7a4f4c-04f6-4fdb-a6e9-c10545c6859a&quot;&gt;Full professional mastery of English, both verbal and written&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3 data-renderer-start-pos=&quot;5124&quot; data-local-id=&quot;7388ef30-8f04-4c7a-8d3c-0e9197522090&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;We&#39;re Also Looking For:&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;9b3bce73-099f-4e2d-bb0a-16d324d0e262&quot; data-indent-level=&quot;1&quot;&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5151&quot; data-local-id=&quot;781f1249-0b67-48df-bcd9-a3cf19a16eaf&quot;&gt;3+ years of experience in Figma and is familiar with building reusable components or contributing to a Design System&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5275&quot; data-local-id=&quot;a2ad5b91-c6e3-4a7d-9126-e1104a1079b2&quot;&gt;Experience storyboarding, building user flows, prototyping — and applying research techniques such as Card Sorting, Experience Maps, Opportunity Mapping, and various Usability Testing methodologies&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5480&quot; data-local-id=&quot;322bf850-1e3a-4a95-bdbd-74a4c0b00c12&quot;&gt;Proven track record of measurable design impact on the business&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5553&quot; data-local-id=&quot;01faa997-002b-4bf5-bce5-71dcf5e2fe23&quot;&gt;Ability to champion for user centric needs&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5616&quot; data-local-id=&quot;5f45a291-df02-40b9-861b-cd453292a436&quot;&gt;Ability to understand the requirements for an accessible experience and ability to interpret and apply WCAG guidelines&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5728&quot; data-local-id=&quot;ea6010bf-583e-4435-b18b-8d9e1ff47a9d&quot;&gt;Solid understanding of the interplay between typography, color, motion, and their impact on visual communication and human cognition&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5870&quot; data-local-id=&quot;e7bf3e60-9591-4395-8e8e-7815638ca357&quot;&gt;Experience creating, integrating, and advocating Design Systems in the software development context&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;5977&quot; data-local-id=&quot;f0bdc0a2-350b-4028-b3d5-4b2a6e6cfdbe&quot;&gt;Working experience with Agile cycles and ceremonies&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;6036&quot; data-local-id=&quot;b9bcd62b-117d-4fab-96ac-ab20eeff8f05&quot;&gt;Comfort in putting the team first and sharing ownership in the company&#39;s success&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;6127&quot; data-local-id=&quot;9275180b-b469-4ed9-931c-03019cf53e95&quot;&gt;Passion for digital privacy and security and follows the latest trends in the world of software development&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-renderer-start-pos=&quot;6244&quot; data-local-id=&quot;d50d7129-40ab-4b3b-a924-9070f86f8a6c&quot;&gt;Ability to effectively translate complex ideas into simple language. Your fluency in English will be essential when communicating in writing and verbally.&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Diversity, Equity, Inclusion and Belonging at Dashlane:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a truly international company—founded in France and distributed across France, US and Portugal—Dashlane thrives off diverse perspectives. We value all aspects of diversity, including race, gender identity, sexual orientation, ability, ethnic origin, social background, age, lifestyle, and more. We are committed to hiring a diverse community and fostering a culture where everyone is heard and belongs. See more about this&lt;a href=&quot;https://www.dashlane.com/about/careers/life-at-dashlane&quot;&gt; here&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span style=&quot;color: #000000;&quot;&gt;&lt;span class=&quot;inline-comment-marker&quot; data-ref=&quot;d1c12b7e-4df1-44c5-a10f-2644909c66db&quot;&gt;Your interview experience:&lt;/span&gt;&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;To know what to expect once you’ve sent your application,&lt;a href=&quot;https://www.dashlane.com/about/careers/life-at-dashlane&quot;&gt; read about how we interview and hire at Dashlane&lt;/a&gt;. Feel free to browse &lt;a href=&quot;https://www.dashlane.com/blog/category/engineering&quot;&gt;our blog&lt;/a&gt; to find more information about our product and how we work.&lt;/p&gt;&lt;/div&gt;",
+      "roleFamily": "senior-pd"
+    },
+    {
       "id": "teamtailor:fishbrain:277cea11-2b59-47f7-84c8-4669a95f2f4d",
       "atsProvider": "teamtailor",
       "company": "Fishbrain",
@@ -160,17 +160,6 @@
       "location": "Singapore, , Singapore",
       "url": "https://jobs.smartrecruiters.com/grab/744000165160139",
       "postedAt": "2026-12-04T02:18:52.150Z",
-      "description": "",
-      "roleFamily": "senior-pd"
-    },
-    {
-      "id": "smartrecruiters:grab:744000162222689",
-      "atsProvider": "smartrecruiters",
-      "company": "Grab",
-      "title": "Senior Product Designer, Online Deliveries",
-      "location": "Petaling Jaya, , Malaysia",
-      "url": "https://jobs.smartrecruiters.com/grab/744000162222689",
-      "postedAt": "2026-11-18T05:41:45.003Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -384,13 +373,35 @@
       "roleFamily": "senior-pd"
     },
     {
+      "id": "jobspresso:founding-product-designer-fundamental",
+      "atsProvider": "jobspresso",
+      "company": "Fundamental",
+      "title": "Founding Product Designer",
+      "location": "Europe",
+      "url": "https://jobspresso.co/job/founding-product-designer-fundamental/",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "description": "About Fundamental Fundamental is an AI research lab pioneering the future of enterprise decision-making. Our flagship model, NEXUS is the world’s most powerful Large Tabular Model (LTM) – purpose-built for the structured records that contain trillions of dollars in business value. With $275m in funding from leading investors and trusted by Fortune 100 companies, Fundamental",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "jobspresso:expert-product-designer-sword-health",
+      "atsProvider": "jobspresso",
+      "company": "Sword Health",
+      "title": "Expert Product Designer",
+      "location": "Europe",
+      "url": "https://jobspresso.co/job/expert-product-designer-sword-health/",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "description": "At Sword, we’re building AI to heal billions and unlock humanity’s full potential. In doing so, we’re pioneering AI Care, a fundamentally new approach to healthcare built for medical reasoning, safety, and real-time treatment, not generic technology applied after the fact. As both a clinical-centric frontier AI lab and an applied AI platform, Sword is",
+      "roleFamily": "uiux"
+    },
+    {
       "id": "web3career:156689",
       "atsProvider": "web3career",
       "company": "Okx",
       "title": "Senior Product Designer",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-okx/156689",
-      "postedAt": "2026-12-03T08:04:37.804Z",
+      "postedAt": "2026-12-03T08:51:26.019Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -401,7 +412,7 @@
       "title": "Senior Product Designer",
       "location": "Europe",
       "url": "https://web3.career/senior-product-designer-dourolabs/156599",
-      "postedAt": "2026-12-01T08:04:37.805Z",
+      "postedAt": "2026-12-01T08:51:26.019Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -412,7 +423,7 @@
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-01T08:04:37.805Z",
+      "postedAt": "2026-12-01T08:51:26.019Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -423,7 +434,7 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-12-01T08:04:37.806Z",
+      "postedAt": "2026-12-01T08:51:26.019Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -434,7 +445,7 @@
       "title": "Senior Product Designer Consumer Mobile",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-consumer-mobile-ondofinance/156537",
-      "postedAt": "2026-11-26T08:04:37.806Z",
+      "postedAt": "2026-11-26T08:51:26.019Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -445,7 +456,7 @@
       "title": "Sr Staff Product Designer Krak",
       "location": "London, United Kingdom",
       "url": "https://web3.career/sr-staff-product-designer-krak-kraken/156339",
-      "postedAt": "2026-11-19T08:04:37.806Z",
+      "postedAt": "2026-11-19T08:51:26.020Z",
       "description": "",
       "roleFamily": "lead-pd"
     },
@@ -567,17 +578,6 @@
       "location": "Tel Aviv-Yafo, Israel",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-staff-principal-ux-designer-cortex-xdr/47263/103432951072",
       "postedAt": "2026-11-18T12:18:40.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:accel:99930635",
-      "atsProvider": "getro",
-      "company": "Paper",
-      "title": "Product Designer",
-      "location": "Remote",
-      "url": "https://paper.design/careers/product-designer",
-      "postedAt": "2026-11-15T18:50:57.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
