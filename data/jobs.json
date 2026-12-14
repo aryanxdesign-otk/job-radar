@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T13:50:39.433Z",
-  "filteredAt": "2026-12-13T13:50:41.126Z",
+  "generatedAt": "2026-12-14T14:48:50.505Z",
+  "filteredAt": "2026-12-14T14:48:52.146Z",
   "funnel": {
-    "raw": 15754,
-    "deduped": 13286,
+    "raw": 15691,
+    "deduped": 13236,
     "titleMatched": 449,
-    "recencyPassed": 135,
-    "geoPassed": 65
+    "recencyPassed": 136,
+    "geoPassed": 66
   },
   "jobs": [
     {
@@ -43,17 +43,6 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "lever:zopa:ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
-      "atsProvider": "lever",
-      "company": "Zopa",
-      "title": "Lead Product Designer - AI",
-      "location": "London",
-      "url": "https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
-      "postedAt": "2026-12-10T16:16:37.195Z",
-      "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nThe Role\nWe’re looking for a Lead Product Designer to join our AI Experiences team and explore how AI can create new ways for customers to interact with Zopa and manage their money. \nThis is a hands-on leadership role in a growing team. You’ll set design direction for AI Experiences, partnering with Product and Engineering to explore ideas, make decisions and bring experiences to life. \nThe role reports to the Head of Product Design and will initially manage one designer, with the opportunity to lead a larger team as the area grows.\n",
-      "roleFamily": "lead-pd"
-    },
-    {
       "id": "ashby:doctolib:6ccde7c5-1d9d-4752-b118-03c9230e15c0",
       "atsProvider": "ashby",
       "company": "Doctolib",
@@ -85,17 +74,6 @@
       "postedAt": "2026-12-02T16:57:09.381Z",
       "description": "",
       "roleFamily": "senior-pd"
-    },
-    {
-      "id": "smartrecruiters:wise:744000163216250",
-      "atsProvider": "smartrecruiters",
-      "company": "Wise",
-      "title": "Staff Product Designer – Tooling Platform ",
-      "location": "London, , United Kingdom",
-      "url": "https://jobs.smartrecruiters.com/wise/744000163216250",
-      "postedAt": "2026-11-23T12:59:59.578Z",
-      "description": "",
-      "roleFamily": "lead-pd"
     },
     {
       "id": "greenhouse:dashlane:8446208",
@@ -131,6 +109,17 @@
       "roleFamily": "uiux"
     },
     {
+      "id": "lever:zopa:ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
+      "atsProvider": "lever",
+      "company": "Zopa",
+      "title": "Lead Product Designer - AI",
+      "location": "London",
+      "url": "https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
+      "postedAt": "2026-12-10T16:16:37.195Z",
+      "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nThe Role\nWe’re looking for a Lead Product Designer to join our AI Experiences team and explore how AI can create new ways for customers to interact with Zopa and manage their money. \nThis is a hands-on leadership role in a growing team. You’ll set design direction for AI Experiences, partnering with Product and Engineering to explore ideas, make decisions and bring experiences to life. \nThe role reports to the Head of Product Design and will initially manage one designer, with the opportunity to lead a larger team as the area grows.\n",
+      "roleFamily": "lead-pd"
+    },
+    {
       "id": "ashby:pennylane:5b5fa189-654f-483f-8287-b812862264a2",
       "atsProvider": "ashby",
       "company": "Pennylane",
@@ -153,6 +142,28 @@
       "roleFamily": "lead-pd"
     },
     {
+      "id": "ashby:docplanner:4eff3016-4665-477e-80d1-c06f24057f69",
+      "atsProvider": "ashby",
+      "company": "Docplanner",
+      "title": "Staff Product Designer (100% Remote within Poland)",
+      "location": "Warsaw",
+      "url": "https://jobs.ashbyhq.com/docplanner/4eff3016-4665-477e-80d1-c06f24057f69",
+      "postedAt": "2026-12-14T09:52:14.920+00:00",
+      "description": "ABOUT US\n\nDocplanner's mission is to help people live longer, healthier lives. Every month about 100 million people visit our sites and 25 million appointments are booked across 13 countries, and 300,000 doctors use our software (docplanner.com http://docplanner.com).\n\nYou'll join PMS Global, the group building the software clinics and doctors run on. We're building Noa, our AI assistant, into the daily work of doctors and front desks. The group is organised in verticals named after the people they serve: the doctor running a visit, the owner running the business, the practice signing up on its own.\n\nThe design team here is small and growing. As its Staff or Lead designer, you'll set the standard others work to and help the team grow.\n\n\n\n\nTHE ROLE\n\nYou'll own the design of an area of our practice management software (PMS), the tools clinics use every day to run visits, calendars and the business. You'll set design direction across the teams in that area and shape how it fits with the rest of the product. You'll help decide whether something is worth building, and why, before anyone decides how. This is an individual contributor role.\n\nWe want clinics to spend less time on manual work, from documenting a visit to getting it invoiced and paid, and owners to see what needs their attention without digging through reports.\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - After 3 months: you've been shipping since your first weeks, you can name the outcomes your area should move and the user behaviours behind them (where clinic staff lose time, work around the product or drop off), and you and product agree on the bigger problems worth solving. Clinics already feel it: your first fixes save front desks and doctors time on everyday tasks.\n\n - After 6 months: your first larger build is live with its impact measured, you're setting design direction across teams, and other designers are building on your patterns. For clinics this means less manual admin and fewer workarounds; for doctors, more time with patients and less time on the screen; for owners, a clearer view of how the practice is doing.\n\n\nWHAT YOU'LL DO\n\n - Discover continuously: talk to doctors, clinic owners and staff often, whatever project you're on.\n\n - Identify and solve bottlenecks: with product and engineering, find the friction points in the user journey and in how the team works, and fix them.\n\n - Drive clarity from complexity: balance user and business needs in areas like billing, records and reporting, and turn ambiguous problems into clear, strategic solutions.\n\n - Start with an LLM: use AI to clarify intent, draft short specs and surface risks and edge cases before opening a design tool.\n\n - Co-create with PMs and engineers from day one: define UX requirements early, stay through QA and release, and make engineering-aware decisions.\n\n - Shape high-leverage experiences: exceptional UI and UX for information-dense screens, from concept to polish, using the best tools to explore more directions faster and raise quality.\n\n - Prototype and build with AI: use Cursor and Claude Code to turn concepts into interactive prototypes and production-ready front-end code; move fluidly between code and Figma.\n\n - Validate and measure: run quick tests and track funnels, adoption and retention.\n\n - Lead without managing: set direction across teams, coach designers, and turn what works into patterns and practices others reuse.\n\n\nWHAT YOU BRING\n\n - Multi-disciplinary craft: strong UI, UX and visual design skills, with a track record of functional yet delightful experiences in information-dense, data-heavy products, ideally B2B SaaS. You write clear interface copy and can tell the story behind a design.\n\n - Comfortable in code: you prototype in code with AI tools and know enough HTML and CSS to work with engineers on the front end. You don't need to be a front-end engineer.\n\n - Experimentation mindset: a deep understanding of product metrics, behaviour analytics and A/B testing, and experience with Amplitude, Mixpanel or similar tools. Your portfolio shows experiments and measurable outcomes.\n\n - Passion and drive: deep care for product design and UX craft, and for the business outcomes they move. Ambition, ownership and a rising bar.\n\n - Comfortable with ambiguity: you work at speed without dropping quality, and know when to go deep and when to execute.\n\n - Reasoning: first-principles thinking, sharp structure, resistance to bias, attention to the details that matter.\n\n - Team spirit: generous, backs the best idea, hands-on, reliable, honest and transparent.\n\n - Lead-level scope: you've shaped direction across several teams or products, and other designers have grown by working with you.\n\n - Proficient English.\n\n\nDESIGN AND AI AT DOCPLANNER\n\nAI is changing how products are designed and built. We want our designers to explore how AI can improve both the design process and the product, from faster prototyping to Noa, the assistant inside our clinic software. We're looking for designers who are curious about new technology and experiment with AI in their own work. If you've worked on AI features or use AI tools in your design process, show us examples in your portfolio.\n\nLet’s talk money\n\n - A salary adequate to your experience and skills.\n\nTrue flexibility and work-life balance\n\n - Remote or hybrid work model with or hub in Warsaw;\n\n - Flexible working hours (fully flexible, as in most cases you only have to be on a couple of meetings weekly);\n\n - 20/26 days of paid time off (depending on your contract);\n\n - Additional paid day off on your birthday or work anniversary (you choose what you want to celebrate).\n\nHealth comes first\n\n - Private healthcare plan with Signal Iduna  https://www.signaliduna.pl/for you and subsidized for your family.\n\n - Multisport card co-financing for you to have access to sports facilities across Poland.\n\nKeep growing with us\n\n - Free English and Spanish classes.\n\nWe promote and embrace equal opportunities in our hiring process, and also every day at work. When you apply for our roles you receive equal treatment regardless of age, disabilities, gender reassignment, marital or civil partner status, pregnancy or parental status, race, colour, nationality, ethnic or national origin, religion or belief, sex, sexual orientation or any other dimension of human difference. If you require additional support in your recruitment process, we kindly encourage you to let us know. Behind those words you’re reading, there’s a person (hi!) who already helped a candidate by adapting the interviews, and now we’re lucky to have this person with us. So, even if you’ve never asked for it before, may this serve as a sign that, now, you can do so. We can only truly be equal if we adapt to each other.\n\n“We believe all humans, in all their beautiful diversity, should have equal rights, dignity and respect. Period.” Mariusz Gralewski, CEO",
+      "roleFamily": "lead-pd"
+    },
+    {
+      "id": "ashby:docplanner:2b1ed092-6ef0-4ff1-93f1-46004d2c869a",
+      "atsProvider": "ashby",
+      "company": "Docplanner",
+      "title": "Staff Product Designer (100% Remote within Spain)",
+      "location": "Barcelona",
+      "url": "https://jobs.ashbyhq.com/docplanner/2b1ed092-6ef0-4ff1-93f1-46004d2c869a",
+      "postedAt": "2026-12-14T09:52:17.713+00:00",
+      "description": "ABOUT US\n\nDocplanner's mission is to help people live longer, healthier lives. Every month about 100 million people visit our sites and 25 million appointments are booked across 13 countries, and 300,000 doctors use our software (docplanner.com http://docplanner.com).\n\nYou'll join PMS Global, the group building the software clinics and doctors run on. We're building Noa, our AI assistant, into the daily work of doctors and front desks. The group is organised in verticals named after the people they serve: the doctor running a visit, the owner running the business, the practice signing up on its own.\n\nThe design team here is small and growing. As its Staff or Lead designer, you'll set the standard others work to and help the team grow.\n\n\n\n\nTHE ROLE\n\nYou'll own the design of an area of our practice management software (PMS), the tools clinics use every day to run visits, calendars and the business. You'll set design direction across the teams in that area and shape how it fits with the rest of the product. You'll help decide whether something is worth building, and why, before anyone decides how. This is an individual contributor role.\n\nWe want clinics to spend less time on manual work, from documenting a visit to getting it invoiced and paid, and owners to see what needs their attention without digging through reports.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - After 3 months: you've been shipping since your first weeks, you can name the outcomes your area should move and the user behaviours behind them (where clinic staff lose time, work around the product or drop off), and you and product agree on the bigger problems worth solving. Clinics already feel it: your first fixes save front desks and doctors time on everyday tasks.\n\n - After 6 months: your first larger build is live with its impact measured, you're setting design direction across teams, and other designers are building on your patterns. For clinics this means less manual admin and fewer workarounds; for doctors, more time with patients and less time on the screen; for owners, a clearer view of how the practice is doing.\n\n\nWHAT YOU'LL DO\n\n - Discover continuously: talk to doctors, clinic owners and staff often, whatever project you're on.\n\n - Identify and solve bottlenecks: with product and engineering, find the friction points in the user journey and in how the team works, and fix them.\n\n - Drive clarity from complexity: balance user and business needs in areas like billing, records and reporting, and turn ambiguous problems into clear, strategic solutions.\n\n - Start with an LLM: use AI to clarify intent, draft short specs and surface risks and edge cases before opening a design tool.\n\n - Co-create with PMs and engineers from day one: define UX requirements early, stay through QA and release, and make engineering-aware decisions.\n\n - Shape high-leverage experiences: exceptional UI and UX for information-dense screens, from concept to polish, using the best tools to explore more directions faster and raise quality.\n\n - Prototype and build with AI: use Cursor and Claude Code to turn concepts into interactive prototypes and production-ready front-end code; move fluidly between code and Figma.\n\n - Validate and measure: run quick tests and track funnels, adoption and retention.\n\n - Lead without managing: set direction across teams, coach designers, and turn what works into patterns and practices others reuse.\n\n\nWHAT YOU BRING\n\n - Multi-disciplinary craft: strong UI, UX and visual design skills, with a track record of functional yet delightful experiences in information-dense, data-heavy products, ideally B2B SaaS. You write clear interface copy and can tell the story behind a design.\n\n - Comfortable in code: you prototype in code with AI tools and know enough HTML and CSS to work with engineers on the front end. You don't need to be a front-end engineer.\n\n - Experimentation mindset: a deep understanding of product metrics, behaviour analytics and A/B testing, and experience with Amplitude, Mixpanel or similar tools. Your portfolio shows experiments and measurable outcomes.\n\n - Passion and drive: deep care for product design and UX craft, and for the business outcomes they move. Ambition, ownership and a rising bar.\n\n - Comfortable with ambiguity: you work at speed without dropping quality, and know when to go deep and when to execute.\n\n - Reasoning: first-principles thinking, sharp structure, resistance to bias, attention to the details that matter.\n\n - Team spirit: generous, backs the best idea, hands-on, reliable, honest and transparent.\n\n - Lead-level scope: you've shaped direction across several teams or products, and other designers have grown by working with you.\n\n - Proficient English.\n\n\nDESIGN AND AI AT DOCPLANNER\n\nAI is changing how products are designed and built. We want our designers to explore how AI can improve both the design process and the product, from faster prototyping to Noa, the assistant inside our clinic software. We're looking for designers who are curious about new technology and experiment with AI in their own work. If you've worked on AI features or use AI tools in your design process, show us examples in your portfolio.\n\nLet’s talk money\n\n - A salary adequate to your experience and skills.\n\n - Flexible remuneration and benefits system via Flexoh https://flexoh.com/, which includes: restaurant card, transportation card, kindergarten, and training tax savings.\n\nTrue flexibility and work-life balance\n\n - Remote or hybrid work model with our hub in Barcelona.\n\n - Flexible working hours (fully flexible, as in most cases you only have to be on a couple of meetings weekly).\n\n - Summer intensive schedule during July and August (work 7 hours, finish earlier).\n\n - 23 paid holidays, with exchangeable local bank holidays.\n\n - Additional paid holiday on your birthday or work anniversary (you choose what you want to celebrate).\n\nHealth comes first\n\n - Private healthcare plan with Adeslas https://www.segurcaixaadeslas.es/en/particulares for you and subsidized for your family (medical and dental).\n\n - Access to hundreds of gyms for a symbolic fee in partnership for you and your family with Wellhub https://wellhub.com/es-es/.\n\nKeep growing with us\n\n - Free English and Spanish classes.\n\n\n\nWe promote and embrace equal opportunities in our hiring process, and also every day at work. When you apply for our roles you receive equal treatment regardless of age, disabilities, gender reassignment, marital or civil partner status, pregnancy or parental status, race, colour, nationality, ethnic or national origin, religion or belief, sex, sexual orientation or any other dimension of human difference. If you require additional support in your recruitment process, we kindly encourage you to let us know. Behind those words you’re reading, there’s a person (hi!) who already helped a candidate by adapting the interviews, and now we’re lucky to have this person with us. So, even if you’ve never asked for it before, may this serve as a sign that, now, you can do so. We can only truly be equal if we adapt to each other.\n\n“We believe all humans, in all their beautiful diversity, should have equal rights, dignity and respect. Period.” Mariusz Gralewski, CEO",
+      "roleFamily": "lead-pd"
+    },
+    {
       "id": "ashby:nord-security:6ad701f5-0134-47da-a56f-10f7b6e84511",
       "atsProvider": "ashby",
       "company": "Nord Security",
@@ -164,15 +175,15 @@
       "roleFamily": "lead-pd"
     },
     {
-      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
-      "atsProvider": "lever",
-      "company": "Vestiairecollective",
-      "title": "Product Designer",
-      "location": "Paris",
-      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
-      "postedAt": "2026-11-30T16:58:45.332Z",
-      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
-      "roleFamily": "uiux"
+      "id": "ashby:nord-security:f3822f59-44b6-441c-8008-b3e840c6a57b",
+      "atsProvider": "ashby",
+      "company": "Nord Security",
+      "title": "Senior Acquisition Product Owner",
+      "location": "Vilnius",
+      "url": "https://jobs.ashbyhq.com/nord-security/f3822f59-44b6-441c-8008-b3e840c6a57b",
+      "postedAt": "2026-12-14T10:01:22.481+00:00",
+      "description": "AT COVERON, WE’RE BUILDING A COMPLETE IDENTITY THEFT PROTECTION SERVICE.\n\nJoin the team behind Nord Security’s latest product—combining dark web monitoring, credit tracking, and identity theft insurance into one powerful platform.\n\nYour impact? Helping people protect their identities, spot threats early, and recover stronger.\n\n\n\n\nMAIN RESPONSIBILITIES\n\n - Drive adoption and growth of the full offering portfolio, including relevant cross-sell opportunities.\n\n - Test new business cases, fix funnels that underperform.\n\n - Turn winning experiments into permanent product experiences that can scale.\n\n - Own and prioritize the backlog. Write clear user stories and acceptance criteria.\n\n - Align developers, designers, marketing, and stakeholders on goals, expectations, and timelines.\n\n - Track product data, user behaviour, and competitors to find growth opportunities.\n\n - Make sure user privacy and data protection are built into everything you ship.\n\n\n\nCORE REQUIREMENTS\n\n - 3+ years of proven experience as a Product Owner or Product Manager in a B2C digital product.\n\n - Experience with checkout flows, online sales, or subscription products.\n\n - Strong understanding of user acquisition, conversion funnels, and growth metrics (CAC, CVR, LTV).\n\n - Technical background sufficient to drive delivery alongside engineers.\n\n - Data-driven approach - you build business cases, run experiments, make evidence-based decisions.\n\n - Comfortable navigating ambiguity and a heavy cross-team dependency landscape.\n\n - Proactive ownership mindset - you spot what's not owned and move it forward.\n   \n\n \n\n\nWHAT WE OFFER\n\n - Sharpen your edge: training, mentorship, and room to grow — always.\n   \n   \n\n - Take the time you need: extra vacation days, sick days, and time off when life calls.\n   \n   \n\n - Get premium healthcare: private health insurance in Lithuania and Poland — fully covered.\n   \n   \n\n - Protect your peace: enjoy free subscriptions to Calm, Headspace, and Mindletic, and our own resilience and mindfulness trainings.\n   \n   \n\n - Own your fitness: in-house gyms, sport cards, online workouts, and personal guidance — on us.\n   \n   \n\n - Pack your bags for workation: experience our company-wide trip abroad to the fullest.\n   \n   \n\n - Work from anywhere: work from wherever keeps you in the zone.\n   \n   \n\n - Celebrate your milestones: birthdays, weddings, and new family members — all deserve a gift.\n   \n   \n\n - Parent with ease: children’s summer camps and flexibility around the schedule — because parenting never pauses.\n   \n   \n\n - Join the party: team building and company events people talk about for months.\n   \n   \n\n - Unlock Cyber City: coffee bar, open gyms, kids’ room, music room, massage chairs — our Vilnius HQ is yours to enjoy.\n\n\n\n\n\nKindly refer to our Privacy Notice for Recruitment Candidates https://drive.google.com/file/d/1b2tV684_SYV1jQ4kuf91cnzrRBk3ef-5/view for comprehensive information regarding our data handling procedures throughout recruitment processes.\n\nWe expect all candidates to provide accurate and complete information during the recruitment process. While limited use of AI tools to refine application materials is acceptable, candidates remain fully responsible for ensuring that their submissions reflect their own qualifications, skills, and experience. Any failure to do so may negatively affect participation in the recruitment process. If broader AI assistance is allowed for a particular role or stage, we’ll let you know in advance.\n\nBy submitting your application, you acknowledge that it may be processed using automated tools for evaluation purposes. As part of our recruitment process, we may use an AI-based application review tool to help assess applications based on skills and experience relevant to the role. This technology is used to support - not replace - human decision-making, and every application is ultimately reviewed by a recruiter.\n\nIf you would like more information about how AI is used in this process or wish to exercise your rights under applicable data privacy laws, please contact us at privacy@nordaccount.com. Should you prefer to opt out of the automated evaluation, please submit your application directly to career@nordsec.com.",
+      "roleFamily": "product-owner"
     },
     {
       "id": "ashby:signal-ai:dfcd58b3-65ca-4de1-8dc2-8e4d1ff4b0de",
@@ -217,6 +228,17 @@
       "postedAt": "2026-11-27T02:38:44-05:00",
       "description": "&lt;p&gt;&lt;strong&gt;회사 소개&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;쿠팡은 고객 감동 실현을 위해 존재합니다. 고객들이 &quot;쿠팡 없이 그동안 어떻게 살았을까?&quot; 라고 말할 때, 비로소 우리의 미션을 실현하고 있음을 알 수 있습니다. 고객들의 쇼핑과 식사, 생활 전반을 편하게 만들겠다는 유일한 집념으로 쿠팡은 수억 달러 규모의 이커머스 산업 전반의 혁신을 이끌고 있습니다. 쿠팡은 가장 빠르게 성장하는 이커머스 기업 중 하나로, 국내 커머스 업계에서의 독보적인 입지와, 고객 신뢰를 구축했습니다.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;쿠팡은 스타트업 문화를 기반으로 한 글로벌 대형 상장사라고 자부합니다. 이것이 창립 당시의 기민함을 지하며, 신규 서비스를 끊임없이 출시하며 비즈니스를 확장해 나가는 우리의 성장 동력입니다. 쿠팡의 모든 임직원에게는 기업가 정신을 갖추고 새로운 혁신과 이니셔티브를 추진할 수 있는 기회가 주어집니다. 주저 없이 일에 뛰어들어 성과를 이루고자 하는 과감성이, 바로 쿠팡이 일하는 방식의 본질입니다. 쿠팡에서는 여러분 자신, 동료, 팀 그리고 회사 전체가 매일 성장하는 모습을 목격할 것입니다.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;쿠팡의 모든 직원은 커머스의 미래를 만들겠다는 쿠팡의 미션에 진심입니다. 우리는 고객의 문제를 해결해 나가고, 전통적인 관념과 통념에 맞서며 실현 가능한 한계를 뛰어넘고 있습니다. 고가용성 (always-on) 과 최첨단의 앞선 기술 (high-tech), 초연결사회 (hyper-connected world) 에서의 놀라운 업무 경험을 원하신다면, 지금 바로 쿠팡에 합류하세요.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;직무 소개&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;쿠팡이츠는 다양한 맛집의 맛있는 음식을 여러분의 집 앞까지 빠르고 정확하게 배달해주는 쿠팡의 서비스입니다. 쿠팡이츠에서는 소비자, 배달파트너, 가맹점이라는 세 가지 고객군 모두에게 원활한 경험을 제공하기 위해 최선을 다하고 있습니다. 저희는 쿠팡이츠의 제품을 함께 만들어갈 시니어 프로덕트 디자이너를 찾고 있습니다. 프로덕트 디자이너는 실무자로서 쿠팡이츠 내 최우선 프로젝트를 수행하게 되며, 고객 경험을 정의하는 핵심 역할을 담당하게 됩니다. 해당 직무는 고객의 니즈에 따른 비즈니스 목표를 달성하는 데에 초점을 두고, 이해관계자들과 긴밀하게 협업합니다.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;업무 내용&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;비즈니스, 개발, 프로덕트 팀과의 협업하며 전략 수립하고 의사 결정을 조율하고, 디자인 프로젝트를 관리&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;프로덕트/서비스가 현재 지닌 문제점을 파악 및 분석하여 개선 방향의 우선 순위 설정&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;와이어프레임, 프로토타입, 완성도 높은 비주얼 결과물을 통해 디자인 솔루션을 고도화 &amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;벤치마킹 분석을 기반으로 디자인의 완성도를 높이고 방향성을 제시&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;체계적인 사고와 객관적 증거(데이터, 우수 사례 벤치마킹, 테스트 및 분석 등)를&amp;nbsp; 동시에 활용하여 고객 문제에 대한 솔루션 도출&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;자격&lt;/strong&gt; &lt;strong&gt;요건&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;빠른 프로토타입 및 높은 디자인 퀄리티 결과물을 만들어 본 5년 이상의 경험&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;프로덕트 오너 및 리더십 팀과의 밀접한 협업을 통해 큰 규모의 복잡한 피쳐, 프로젝트, 프로그램 등에 대한 전략과 근거를 수립한 경험&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;빠르게 변화하고 성장하는 스타트업 환경에서 다양한 팀과 협업한 경험&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;프로덕트 경험 또는 서비스 디자인의 핵심적인 부분을 처음부터 끝까지 이끌었거나 재설계한 경험&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;프로덕트 디자인 프로세스와 프로덕트 라이프사이클 전반에 걸쳐 정성 및 정량적 데이터를 기반으로 의사결정을 해 본 경험&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;사용자 중심의 디자인 원칙, 유저 테스트 계획 및 수행, A/B 테스트, 프로토타이프 제작 그리고 사용성에 대한 이해도&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;스토리텔링, 프레젠테이션, 커뮤니케이션 및 이해관계자와 협업하는 능력&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;타겟 사용자, 사용자 여정, 시각 디자인 기술에 대한 이해를 바탕으로 실제 출시까지 이루어진 프로덕트 또는 디자인 작업물을 하나 이상 포함한 포트폴리오&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;전형 절차 및&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;안내&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;사항&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;전형&lt;/strong&gt;&lt;strong&gt;절차&lt;/strong&gt;\n&lt;ul&gt;\n&lt;li&gt;서류전형 - 직무 적합성 인터뷰 - 핵심 역량 인터뷰 – 최종 합격&lt;/li&gt;\n&lt;li&gt;전형절차는 직무별로 다르게 운영될 수 있으며, 일정 및 상황에 따라 변동될 수 있습니다.&lt;/li&gt;\n&lt;li&gt;전형 일정 및 결과는 지원서에 등록하신 이메일로 개별 안내 드립니다.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;참고&lt;/strong&gt;&lt;strong&gt;사항&lt;/strong&gt;\n&lt;ul&gt;\n&lt;li&gt;본 공고는 모집 완료 시 조기 마감될 수 있습니다.&lt;/li&gt;\n&lt;li&gt;지원서 내용 중 허위사실이 있는 경우에는 합격이 취소될 수 있습니다.&lt;/li&gt;\n&lt;li&gt;취업 보호 대상자(보훈대상자, 장애인 등)는 관련 법률에 따라 채용우대를 받을 수 있습니다.&lt;/li&gt;\n&lt;li&gt;직급과 담당 업무 범위는 후보자의 전반적인 경력과 경험 등 제반사정을 고려하여 변경될 수 있습니다. 이러한 변경이 필요할 경우, 최종 합격 통지 전 적절한 시기에 후보자와 커뮤니케이션 될 예정입니다.&lt;/li&gt;\n&lt;li&gt;채용 및 업무 수행과 관련하여 요구되는 법령상 자격이 갖추어지지 않은 경우 채용이 제한될 수 있습니다.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;개인정보 처리방침&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;쿠팡 그룹은 입사지원자 개인정보 처리방침(아래 링크)에 따라 귀하의 개인정보를 수집하여 처리합니다.&amp;nbsp;&lt;a href=&quot;https://www.coupang.jobs/kr/privacy-policy/&quot;&gt;https://www.coupang.jobs/kr/privacy-policy/&lt;/a&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;서류&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;반환 정책&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;본 고지는 『채용절차의공정화에관한법률』 제11조제6항에 따른 것 입니다.&lt;/li&gt;\n&lt;li&gt;당사 채용에 응시한 구직자 중 최종 합격이 되지 못한 구직자는 『채용절차의 공정화에 관한 법률』에 따라 제출한 채용서류의 반환을 청구할 수 있음을 알려 드립니다. 다만, 홈페이지 또는 전자우편으로 제출된 경우나 구직자가 당사의 요구 없이 자발적으로 제출한 경우에는 그러하지 아니하며, 천재지변이나 그 밖에 당사에게 책임 없는 사유로 채용서류가 멸실된 경우에는 반환한 것으로 봅니다.&lt;/li&gt;\n&lt;li&gt;위2항 본문에 따라 채용 서류 반환 청구를 하는 구직자는 채용 서류 반환 청구서 [채용절차의 공정화에 관한 법률 시행규칙 별지 제 3 호 서식]를 작성하여 이메일 (&lt;a href=&quot;mailto:recruitingops@coupang.com&quot;&gt;recruitingops@coupang.com&lt;/a&gt;) 로 제출하면, 제출이 확인된 날로부터 14 일 이내에 지정한 주소지로 등기우편을 통하여 발송해 드립니다. 이 경우 등기우편요금은 수신자 부담으로 하게 되오니 유념하시기 바랍니다.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;당사는 위2항 본문에 따른 구직자의 반환 청구에 대비하여 채용 여부가 확정된 날로부터 180 일간 구직자가 제출한 채용서류 원본을 보관하게 되며, 그때까지 채용서류의 반환을 청구하지 아니할 경우에는 『개인정보 보호법』에 따라 지체 없이 채용서류 일체를 파기할 예정입니다.&lt;/li&gt;\n&lt;li&gt;단, 위 1항 내지 4항의 내용은 대한민국의 노동 관계 법령이 적용되는 경우에만 적용됩니다. 그 이외의 경우에는 적용되지 않습니다.&lt;/li&gt;\n&lt;/ol&gt;",
       "roleFamily": "senior-pd"
+    },
+    {
+      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
+      "atsProvider": "lever",
+      "company": "Vestiairecollective",
+      "title": "Product Designer",
+      "location": "Paris",
+      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
+      "postedAt": "2026-11-30T16:58:45.332Z",
+      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
+      "roleFamily": "uiux"
     },
     {
       "id": "greenhouse:krafton:8931512002",
@@ -390,7 +412,7 @@
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-08T13:48:55.230Z",
+      "postedAt": "2026-12-08T14:47:11.599Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -401,7 +423,7 @@
       "title": "Senior Product Designer",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-okx/156689",
-      "postedAt": "2026-12-03T13:48:55.230Z",
+      "postedAt": "2026-12-03T14:47:11.599Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -412,7 +434,7 @@
       "title": "Senior Product Designer",
       "location": "Europe",
       "url": "https://web3.career/senior-product-designer-dourolabs/156599",
-      "postedAt": "2026-12-01T13:48:55.230Z",
+      "postedAt": "2026-12-01T14:47:11.599Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -423,7 +445,7 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-12-01T13:48:55.230Z",
+      "postedAt": "2026-12-01T14:47:11.600Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -434,7 +456,7 @@
       "title": "Senior Product Designer Consumer Mobile",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-consumer-mobile-ondofinance/156537",
-      "postedAt": "2026-11-26T13:48:55.231Z",
+      "postedAt": "2026-11-26T14:47:11.600Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -644,17 +666,6 @@
       "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India, Chennai, Tamil Nadu, India",
       "url": "https://jobs.lever.co/pditechnologies/49a69137-4da4-46e5-a3a1-b5b1d1a8a89a",
       "postedAt": "2026-11-24T11:32:17.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:insight-partners:100555865",
-      "atsProvider": "getro",
-      "company": "DigitalOwl",
-      "title": "Senior UX Designer, Provider Experience",
-      "location": "Barcelona, Spain",
-      "url": "https://boards.greenhouse.io/datavant2/jobs/5285278008",
-      "postedAt": "2026-11-23T11:45:07.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
