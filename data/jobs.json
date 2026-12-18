@@ -1,14 +1,25 @@
 {
-  "generatedAt": "2026-12-17T06:27:55.081Z",
-  "filteredAt": "2026-12-17T06:27:56.641Z",
+  "generatedAt": "2026-12-18T05:51:17.358Z",
+  "filteredAt": "2026-12-18T05:51:19.284Z",
   "funnel": {
-    "raw": 15581,
-    "deduped": 13166,
-    "titleMatched": 442,
-    "recencyPassed": 136,
-    "geoPassed": 57
+    "raw": 15454,
+    "deduped": 13060,
+    "titleMatched": 440,
+    "recencyPassed": 141,
+    "geoPassed": 62
   },
   "jobs": [
+    {
+      "id": "teamtailor:storytel:5266a5ff-6d9b-45dd-be04-ae98a3d0c8cf",
+      "atsProvider": "teamtailor",
+      "company": "Storytel",
+      "title": "Financial Systems Product Owner",
+      "location": "",
+      "url": "https://jobs.storytel.com/jobs/8905807-financial-systems-product-owner",
+      "postedAt": "2026-12-17T14:36:57.000Z",
+      "description": "<p>Stories have the power to make the ordinary extraordinary. They help us think bigger, see beyond ourselves, and deepen our connection with others.</p><p>As one of the world’s leading audiobook and e-book streaming platforms, Storytel brings unlimited listening to millions of users across 25+ markets. Driven by our purpose “Leading the future of storytelling, we move the world through stories”, Storytel Group inspires and entertains people around the world by blending innovation with tradition. We bring stories to life across various formats for everyone to discover. Anytime. Anywhere.</p><p><strong>Ready for your next chapter? We’re looking for a Financial Systems Product Owner to join the team in Stockholm!</strong></p><h2>About the role</h2><p>This is a newly created role in a fast-paced, high-volume B2C business where no day is like another. As our systems expert, you bridge Finance, Tech and external vendors. You build solutions and set the requirements across all our financial systems, and make sure our workflows are smart, automated and able to handle our global scale.</p><p><strong>Your key responsibilities:</strong></p><ul><li><p>Design, configure and build improvements, data models and integrations across our financial systems, optimized for a multi-company structure and high B2C transaction volumes.</p></li><li><p>Be the point of contact for Tech when integrations with payment service providers (PSPs) and in-app payment solutions are designed, and make sure data flows and reconciliations run smoothly.</p></li><li><p>Take a hands-on lead in critical finance projects, such as onboarding new international subsidiaries, replacing AP/AR systems and bank migrations, with end-to-end ownership.</p></li><li><p>Reinvent how we work, amplified by AI and automation.</p></li><li><p>Be the go-to person for our finance teams, giving functional system support and troubleshooting issues.</p></li></ul><h2>About the team</h2><p>The Finance Systems team owns the design, strategy and integrations of our financial systems. We're a small team of three with complementary profiles, working together with external consultants in a multinational setting where local rules, such as accounting principles, matter every day.</p><p>Our goals are to automate manual flows, to build more in-house and use AI where it makes sense instead of buying add-on modules, and to keep developing our systems as the business and EU regulation change.</p><p>You'll work closely with Tech and with the monetization, content, data and reporting teams, as well as with the finance users of our systems.</p><h2>About you</h2><p><strong>To be successful in this role, we believe that you have:</strong></p><ul><li><p>Solid experience working as a Financial Systems Manager, Functional Consultant, Systems Business Analyst or a similar role.</p></li><li><p>Extensive hands-on knowledge and a certification in NetSuite. Ideally, also hands-on experience with Medius, Atlar and Fonoa, or equivalent systems.</p></li><li><p>A solid understanding of financial processes and accounting principles.</p></li><li><p>Experience from a high-volume B2C environment, and familiarity with integrating and reconciling data from PSPs such as Adyen and Stripe, or from in-app payment flows.</p></li><li><p>Comfort working in a complex multi-entity setup with intercompany flows, multiple currencies and group consolidation.</p></li><li><p>A proactive and independent way of working. You enjoy hands-on configuration as much as designing the bigger picture, and you can read and follow workflow logic.</p></li><li><p>A positive attitude to AI combined with sound judgement.</p></li><li><p>Professional level of English, written and spoken.</p></li></ul><p>To thrive with us, you enjoy being in a dynamic environment where things move fast. You’re accountable and take ownership of your work, while being brave enough to challenge the status quo and dare to write the next chapter. We always play to win as a team, so you’re collaborative and know great stories are never told alone.</p><h2>Join a world of stories</h2><p>At Storytel, we’re a team of creative story lovers who thrive on collaboration and new ideas. Our workplace is friendly, dynamic, and full of opportunities to experiment and make an impact.</p><p>We believe in trust, flat hierarchies, and empowering you to grow with us. We move fast, learn along the way, and support one another in writing the next chapter. Together, we create experiences that bring stories to life.</p><p><strong>Does this sound like your next story? Simply fill out the application form and share your CV or LinkedIn profile – no cover letter needed. Answer a few questions, and you’re all set. </strong></p><p>Due to the holiday season, the response time will be longer. Interviews are planned to happen in January 2027. </p>",
+      "roleFamily": "product-owner"
+    },
     {
       "id": "teamtailor:lunar:a14d2669-6d8f-4fa3-8299-04b19be416bd",
       "atsProvider": "teamtailor",
@@ -40,6 +51,17 @@
       "url": "https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
       "postedAt": "2026-12-10T16:16:37.195Z",
       "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nThe Role\nWe’re looking for a Lead Product Designer to join our AI Experiences team and explore how AI can create new ways for customers to interact with Zopa and manage their money. \nThis is a hands-on leadership role in a growing team. You’ll set design direction for AI Experiences, partnering with Product and Engineering to explore ideas, make decisions and bring experiences to life. \nThe role reports to the Head of Product Design and will initially manage one designer, with the opportunity to lead a larger team as the area grows.\n",
+      "roleFamily": "lead-pd"
+    },
+    {
+      "id": "smartrecruiters:DeliveryHero:744000167667069",
+      "atsProvider": "smartrecruiters",
+      "company": "Delivery Hero",
+      "title": "Staff Product Designer",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167667069",
+      "postedAt": "2026-12-17T12:52:56.535Z",
+      "description": "",
       "roleFamily": "lead-pd"
     },
     {
@@ -109,17 +131,6 @@
       "roleFamily": "lead-pd"
     },
     {
-      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
-      "atsProvider": "lever",
-      "company": "Vestiairecollective",
-      "title": "Product Designer",
-      "location": "Paris",
-      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
-      "postedAt": "2026-11-30T16:58:45.332Z",
-      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "ashby:pennylane:5b5fa189-654f-483f-8287-b812862264a2",
       "atsProvider": "ashby",
       "company": "Pennylane",
@@ -162,6 +173,17 @@
       "postedAt": "2026-12-15T03:14:52.037Z",
       "description": "",
       "roleFamily": "senior-pd"
+    },
+    {
+      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
+      "atsProvider": "lever",
+      "company": "Vestiairecollective",
+      "title": "Product Designer",
+      "location": "Paris",
+      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
+      "postedAt": "2026-11-30T16:58:45.332Z",
+      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
+      "roleFamily": "uiux"
     },
     {
       "id": "ashby:trainline:898e64aa-3f10-40ab-82a1-4823fa784c37",
@@ -318,35 +340,13 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "jobspresso:senior-product-designer-injective-labs-injective",
-      "atsProvider": "jobspresso",
-      "company": "Injective",
-      "title": "Senior Product Designer (Injective Labs)",
-      "location": "Europe",
-      "url": "https://jobspresso.co/job/senior-product-designer-injective-labs-injective/",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "description": "About Injective Labs Injective Labs is trailblazing a new dawn for Web3 enabled finance. We are the core contributors to Injective, one of the fastest growing blockchains in the industry. Injective provides an interoperable smart contracts platform that is optimized for building decentralized finance applications. Interoperability is at the core of Injective, which is natively",
-      "roleFamily": "senior-pd"
-    },
-    {
-      "id": "jobspresso:senior-product-owner-nmi",
-      "atsProvider": "jobspresso",
-      "company": "NMI",
-      "title": "Senior Product Owner",
-      "location": "United Kingdom",
-      "url": "https://jobspresso.co/job/senior-product-owner-nmi/",
-      "postedAt": "2026-12-07T00:00:00.000Z",
-      "description": "As a Senior Product Owner, you will manage the execution of NMI’s strategy and roadmap, while facilitating backlog grooming, prioritisation, triage and other development ceremonies. Our Product Owners also take an active role in product launches, ensuring internal stakeholders are trained on the latest product capabilities. You will need a unique blend of business and",
-      "roleFamily": "product-owner"
-    },
-    {
       "id": "web3career:156597",
       "atsProvider": "web3career",
       "company": "Bloxstaking",
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-16T06:26:17.597Z",
+      "postedAt": "2026-12-16T05:49:40.079Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -357,7 +357,7 @@
       "title": "Senior Product Designer",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-okx/156689",
-      "postedAt": "2026-12-04T06:26:17.597Z",
+      "postedAt": "2026-12-04T05:49:40.080Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -368,7 +368,7 @@
       "title": "Senior Product Designer",
       "location": "Europe",
       "url": "https://web3.career/senior-product-designer-dourolabs/156599",
-      "postedAt": "2026-12-02T06:26:17.597Z",
+      "postedAt": "2026-12-02T05:49:40.080Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -379,7 +379,29 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-12-02T06:26:17.597Z",
+      "postedAt": "2026-12-02T05:49:40.080Z",
+      "description": "",
+      "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:accel:103318950",
+      "atsProvider": "getro",
+      "company": "Swiftkey",
+      "title": "Senior Product Designer(Copilot experiences)",
+      "location": "Beijing, China, Suzhou, Jiangsu, China",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138755",
+      "postedAt": "2026-12-17T14:39:03.000Z",
+      "description": "",
+      "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:accel:103277575",
+      "atsProvider": "getro",
+      "company": "Atlassian",
+      "title": "Senior Product Designer",
+      "location": "",
+      "url": "https://join.atlassian.com/jobs/32555?lang=en-us",
+      "postedAt": "2026-12-17T12:53:47.000Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -461,17 +483,6 @@
       "roleFamily": "product-owner"
     },
     {
-      "id": "getro:hv-capital:102741010",
-      "atsProvider": "getro",
-      "company": "Quantum-Systems",
-      "title": "Product Owner",
-      "location": "Kiev, Ukraine",
-      "url": "https://career.quantum-systems.com/o/product-owner",
-      "postedAt": "2026-12-11T18:37:41.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
-    },
-    {
       "id": "getro:hv-capital:102668361",
       "atsProvider": "getro",
       "company": "Qualifyze",
@@ -516,6 +527,17 @@
       "roleFamily": "uiux"
     },
     {
+      "id": "getro:seedcamp:103247228",
+      "atsProvider": "getro",
+      "company": "9fin",
+      "title": "Product Design Manager",
+      "location": "London, UK",
+      "url": "https://jobs.ashbyhq.com/9fin/d18e5b7c-d980-47b4-aebb-e5f2b93b61e1",
+      "postedAt": "2026-12-17T11:46:41.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
       "id": "getro:seedcamp:101865796",
       "atsProvider": "getro",
       "company": "Nodes & Links",
@@ -534,6 +556,28 @@
       "location": "Copenhagen, Denmark",
       "url": "https://rumli.teamtailor.com/jobs/8874459-product-design-engineer",
       "postedAt": "2026-12-12T14:17:32.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:insight-partners:103328987",
+      "atsProvider": "getro",
+      "company": "Vinted",
+      "title": "Product Designer, Frontend Technologies",
+      "location": "Vilnius, Lithuania",
+      "url": "https://boards.greenhouse.io/vinteden/jobs/5075019101",
+      "postedAt": "2026-12-17T15:03:09.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:insight-partners:103244648",
+      "atsProvider": "getro",
+      "company": "AMCS Group",
+      "title": "UX Designer | 12-month FTC",
+      "location": "Cebu City, Cebu, Philippines",
+      "url": "https://amcsgroup.hirehive.com/ux-designer-12-month-ftc-cebu-city-v2v3tn",
+      "postedAt": "2026-12-17T11:42:50.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
@@ -622,6 +666,17 @@
       "location": "Wrocław, Poland",
       "url": "https://jobs.lever.co/airslate/9a332c9c-ae57-4e7e-8acc-e42adbe6c8ac",
       "postedAt": "2026-12-08T16:32:48.000Z",
+      "description": "",
+      "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:dawn-capital:103265613",
+      "atsProvider": "getro",
+      "company": "BondAval",
+      "title": "Senior Product Designer",
+      "location": "London, UK",
+      "url": "https://app.screenloop.com/careers/bondaval/job_posts/9252?tab=overview",
+      "postedAt": "2026-12-17T12:32:26.000Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
