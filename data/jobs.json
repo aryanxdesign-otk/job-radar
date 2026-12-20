@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T05:42:57.027Z",
-  "filteredAt": "2026-12-19T05:42:58.697Z",
+  "generatedAt": "2026-12-20T05:36:08.502Z",
+  "filteredAt": "2026-12-20T05:36:10.312Z",
   "funnel": {
-    "raw": 15440,
-    "deduped": 13054,
-    "titleMatched": 438,
-    "recencyPassed": 142,
-    "geoPassed": 59
+    "raw": 15409,
+    "deduped": 13033,
+    "titleMatched": 432,
+    "recencyPassed": 141,
+    "geoPassed": 61
   },
   "jobs": [
     {
@@ -142,17 +142,6 @@
       "roleFamily": "lead-pd"
     },
     {
-      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
-      "atsProvider": "lever",
-      "company": "Vestiairecollective",
-      "title": "Product Designer",
-      "location": "Paris",
-      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
-      "postedAt": "2026-11-30T16:58:45.332Z",
-      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "ashby:pennylane:5b5fa189-654f-483f-8287-b812862264a2",
       "atsProvider": "ashby",
       "company": "Pennylane",
@@ -173,6 +162,17 @@
       "postedAt": "2026-12-08T14:12:31.365+00:00",
       "description": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France and Europe?\n\nDo you thrive in a trustful, fast-paced environment?\n\nDo you feel like our Design principles https://medium.com/@pennylanedesign are aligned with your vision ?\n\nThen Pennylane might be the right place for you — and you, might be the perfect fit for this role 🙂\n\n \n\nOur vision\n\n \n\nWe aim to become the most beloved financial Operating System of French SMEs (and soon, European ones).\n\nWe help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to assist in making the best decisions for their business.\n\nSimultaneously, we support accounting firms by enabling them to spend less time on redundant and repetitive tasks and more time on advising and supporting their clients. Already, more than 1.2 million small and medium-sized businesses and over 6,500 accounting firms use Pennylane in France!  🚀\n\n \n\nAbout us\n\n \n\nPennylane is one of the fastest growing Fintechs in France (and soon to be in Europe!)\n\nIn 6 years of existence, we’ve managed to :\n\n💻 Make ourselves known as a groundbreaking accounting and financial software for small businesses and their accountants\n\n💰 Raise a total of €400 millions, including from Sequoia, the famous fund from the Silicon Valley who invested early in companies like Google, Facebook, Airbnb, Stripe, Paypal and much more...\n\n👨‍👩‍👧‍👦 Grow from 7 cofounders to 1200+ happy Pennylaners : we’re now recognized as one of the greatest places to work in France (and also remotely), with a 4.6/5 rating on Glassdoor https://www.glassdoor.fr/Avis/Pennylane-France-Avis-E4171708.htm.\n\n🌍 Build an international environment with more than 25 nationalities, with a strong remote-friendly culture, where 60% of the employees are already working from all parts of Europe\n\n🤝 Earn the trust of thousands of customers and accounting firms and obtain outstanding ratings https://www.google.com/search?q=pennylane&ei=O9pOYvm0Co-blwSmhKmIAw&ved=0ahUKEwi5vsWL-4H3AhWPzYUKHSZCCjEQ4dUDCA4&uact=5&oq=pennylane&gs_lcp=Cgdnd3Mtd2l6EAMyDQgAEIAEELEDEIMBEAoyCwguEIAEEMcBEK8BMgcIABCABBAKMgcIABCABBAKMgUIABCABDIFCAAQgAQyBQgAEIAEMgcIABCABBAKMgcIABCABBAKMgcIABCABBAKOgcIABBHELADOgkIABCwAxAKEEM6CgguEMcBEK8BEAo6BggAEBYQHjoICAAQFhAKEB46DQguEIAEEMcBEK8BEApKBAhBGABKBAhGGABQ7QFY6wVgugdoAXABeACAAUiIAbMCkgEBNZgBAKABAcgBCcABAQ&sclient=gws-wiz\n\n🚀 Already, more than 1.2 million small and medium-sized businesses and over 6,500 accounting firms use Pennylane in France! \n\n \n\nDesign at Pennylane\n\n\n\nDesign sits at the center of this mission and its purpose is to deliver a seamless, accessible and enjoyable experience for our users. Our team of 50+ product designers work across different tracks that are divided into cross-functional squads each consisting of Engineering, Product and Design. Autonomy, trust and transparency are the key values upon which our culture is built, this is directly reflected in how our designers operate on a day-to-day basis. At Pennylane, designers are expected to actively contribute all the way from defining the problem space, to research and testing.\n\n\n\nThe staff designer role & Team context \n\n\n\nPennylane's Small and Medium Enterprise (SME) track builds the product that company leaders use to run their finances: invoicing, expenses, and the day-to-day work they share with their accountant. Many squads build it in parallel, each with its own scope and roadmap.\n\nYou join one of these squads and own the design of its scope, from the problem to what ships. Today, a squad is led by a Product Manager, an Engineering Manager, and a Product Designer. You would be that designer. You hold the quality bar: flows, states, the words on the screen, and the finish.\n\nA large part of the role sits beyond your squad. You spot the problems no single squad sees: journeys that run through screens other squads own, patterns that drift from one team to the next, and the moments where the company leader meets the accountant. You work across squads to fix them, you evolve the design principles and patterns the track builds on, and you bring the design view into the track's direction. You do it through collaboration and influence, not authority.\n\nRoles are changing fast with AI, and this setup may change with them: some squads may run without a Product Manager. Whatever the setup, we expect a high level of autonomy from you: you frame the problem, set priorities with evidence, and ship the last mile yourself when that is the fastest way to get it right.\n\n\n\nWhat you can expect \n\n\n\n - Own your squad's scope. Discovery, flows, states, patterns, and language, through to delivery. You frame the problem, agree the measure before you build, and show what changed after release.\n\n - Work across squads. Invoicing, expenses, and other journeys run through several squads. When your work touches a flow another squad owns, or a moment where the company and the accountant meet, you come with a clear problem, a point of view, and a recommendation that squad can act on. You say when you disagree. Once they decide, you commit.\n\n - Shape the track's direction. You turn what you see across squads into a clear case: what is breaking, why it matters, and what the track should do about it. You evolve the principles and patterns other squads build on, and you bring the design view into the track's priorities with your Design Manager.\n\n - Find the problems that matter. You use product analytics, research, support signal, and the product itself. That includes the UX debt on your scope: friction, recurring defects, broken flows. Not only the next feature.\n\n - Build with AI, like every designer here. At Pennylane, designers prototype in code, write the specs agents build from, and ship interface changes themselves. You do too, and you redo what does not meet the bar. At Staff level, your contribution is on the system: the rules and patterns agents build from on the track.\n\n - Design the AI the user sees. Where AI shows up in your scope, you design what it does, what the user is asked to trust, and what happens when it is wrong. When several squads add AI to the same journey, you push for consistent patterns.\n\n - Raise the bar around you. Review the difficult journeys other designers work on, take part in critiques, and contribute to our design system.\n\n\n\nFor this role, we are looking for individuals who:\n\n\n\nAlready work at Staff level. A large part of your impact sits beyond your own team: people outside it ask for your view, and they change something because of it.\n\n - You have shifted what another squad shipped by working with its Product Manager, Engineering Manager, or designer, without owning its scope.\n\n - You can work with people whose priorities conflict with yours, and still get to a decision.\n\n - You have changed the principles or patterns other teams build on, or the priorities of a product area beyond your own team.\n\n - You can run a scope with a high level of autonomy, including setting priorities when there is no Product Manager.\n\n - When there is a Product Manager, you work as a real partner: you bring the user problem and the options, and you challenge the scope.\n\n - You have taken a messy, multi-screen problem in a B2B product through to what shipped, ideally a flow used by two kinds of users.\n\n - You use evidence to choose. Analytics, research, and what you see in the product are enough for you to push a bet or drop one.\n\n - Like every designer at Pennylane, you design, prototype, and ship with AI, and you can show what it improved and what you redid by hand.\n\n - You have helped the designers around you get better, through reviews, critiques, or mentoring.\n\n - You write and speak clearly in English and in French, and can run user interviews in French.\n   \n   \n\nWhat we do to make your work life easier ?\n\n \n\n🏥 You’ll have a great healthcare cover (Alan Blue) to take care of yourself and your family\n\n🍜 You’ll have lunch credits (Swile card) to buy your favorite food every day\n\n🏢 You’ll be able to work from our wonderful office in the center of Paris, or from any WeWork in Europe https://www.wework.com/fr-FR/search\n\n🏡 If you have a fully remote contract, you’ll have a budget to turn your home into a more comfortable workspace, as well as a monthly allowance to work from a coworking space whenever you feel like it\n\n🏝You’ll get between 8 to 13 additional days off (to the 25 standard ones) to rest and do what you love each year\n\nThrough our partner Wellpass, you’ll have access to 8000 fitness spaces and more than 300 activities related to wellness\n\n🇬🇧 You’ll have access to Busuu https://www.busuu.com/fr/p/start-learning?utm_medium=cpc&utm_source=google&utm_campaign=FR_FR_Web_Brand_E&utm_group=FR_FR_Web_Brand_E&utm_term=busuu&gclid=CjwKCAjw682TBhATEiwA9crl34OqnbJDliinEXFZNqOcb6391KXrgq4ZDDwEiwMdtTdtuVULvuF7HhoCgZEQAvD_BwE&gclsrc=aw.ds to perfect your english or learn a new langage of your choice\n\n💻 You’ll get the latest Apple equipment\n\n🎉 You’ll be part of a vibrant social community : we do lots of sports together (Foot, running, climbing...), we love to hang out and have a drink together (thursday afterwork drinks on our rooftop is a usual thing. Once-a-year we’ve a company seminar, last time we went on a trip to Centerparc and it was fabulous !)\n\n \n\nWhat does the recruitment process look like ?\n\n\n\n- A first look at your portfolio\n\n- Screening with one of our Product Recruiters : 30 min\n\n- WHO Interview with two people from the design team : 1 H\n\n- Assessment at home + review with 2 other people from the design Team : 1 H\n\n- Last Round with a Senior Design Manager and a Head of Product : 1 H\n\n \n\nEncouraging diversity in all its forms, Pennylane strives to offer an inclusive, caring and fulfilling work environment in our offices and remotely. We provide equal opportunities and consideration regardless of background, origin, gender, religion, sexual orientation or handicap.\n\n \n\n🇫🇷 Données personnelles \n\nPennylane traite vos données pour gérer votre candidature et évaluer votre adéquation au poste. Si votre candidature n’aboutit pas, vos données peuvent être conservées 2 ans à compter de notre dernier échange ou de la clôture du recrutement afin de constituer & gérer un vivier de candidats. Vous pouvez vous opposer à tout moment et demander la suppression de vos données en écrivant à : dpo@pennylane.com.  dpo@pennylane.com \nNotre data policy https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n🇬🇧 Personal Data \n\nPennylane processes your data to manage your application and assess your suitability for the position. If your application is unsuccessful, your data may be retained for 2 years from our last exchange or the closing of the recruitment process, in order to build and manage a candidate pool. You may object at any time and request the deletion of your data by writing to dpo@pennylane.com. Learn more https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n🇩🇪 Personenbezogene Daten \n\nPennylane verarbeitet Ihre Daten, um Ihre Bewerbung zu bearbeiten und Ihre Eignung für die Stelle zu beurteilen. Sollte Ihre Bewerbung nicht erfolgreich sein, können Ihre Daten bis zu 2 Jahre ab unserem letzten Austausch oder dem Abschluss des Rekrutierungsverfahrens gespeichert werden, um einen Kandidatenpool aufzubauen und zu verwalten. Sie können jederzeit Widerspruch einlegen und die Löschung Ihrer Daten beantragen, indem Sie an dpo@pennylane.com schreiben. Mehr erfahren https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n\n\n🇪🇸 Datos personales\n\nPennylane trata sus datos para gestionar su candidatura y evaluar su idoneidad para el puesto. En caso de que su candidatura no sea seleccionada, sus datos podrán conservarse hasta 2 años a partir de nuestro último contacto o de la finalización del proceso de selección, con el fin de constituir y gestionar una reserva de candidatos. Puede oponerse en cualquier momento y solicitar la eliminación de sus datos escribiendo a dpo@pennylane.com. Más información https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n\n",
       "roleFamily": "lead-pd"
+    },
+    {
+      "id": "lever:vestiairecollective:9dcbef37-2232-436a-a150-18a712b309c1",
+      "atsProvider": "lever",
+      "company": "Vestiairecollective",
+      "title": "Product Designer",
+      "location": "Paris",
+      "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
+      "postedAt": "2026-11-30T16:58:45.332Z",
+      "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion.\n \nOur mission is simple: make circular fashion the norm, not the exception.\nThrough technology, expertise, and a highly engaged global community, we enable millions of people to buy and sell fashion in a more sustainable way.\n \nFounded in Paris in 2009, Vestiaire Collective is now a globally scaled marketplace with offices in Paris, London, Berlin, New York, Singapore, and Ho Chi Minh City, and logistics hubs across Europe, Asia, and the US.\nToday, we are a team of around 600 people from over 50 nationalities, united by a shared ambition: to drive meaningful change in the fashion industry.\n \nOur values, Activism, Transparency, Dedication, Greatness, and Collective, shape how we build, collaborate, and grow every day.\n\n\nAbout the role \nYou’ll work within the Product Design team, directly reporting to our VP of Product Design & User Research, and will be embedded within our two Operations Product teams (Shipping & Logistics, Customer Service). We are looking for a Product Designer, in an individual contributor role, with no people management responsibilities.\nWhat you will do \nDevelop various UX/UI design solutions for our products that are simple, intuitive, and easy to use across platforms.\nPartner closely with Research, Data, Product, and Engineering to define problems, identify opportunities, and deliver improvements to existing products or introduce new features\nImagine, test, build, measure and iterate on solutions to drive impact with your Product teams (based in Vietnam)\nProduce written recommendations capturing the user problem, insights from data, research and competitive analysis, and the detailed solutions with justifications of your design decisions \nEnsure your designs are user-centric thanks to generative research and usability testing\nLeverage AI for productivity, prototyping or even building solutions\nYou will be mentored by our VP Product Design and our senior team members\nWho you are \nYou have at least 3 years of experience working as a Product Designer\nRelevant product design experience in product-led companies with a focus on mobile apps (with a portfolio demonstrating your approach)\nAs an accomplished Product Designer, you are highly-skilled in UX design and UI Design\nAbility to clearly articulate and communicate in writing and conversation design decisions and lead ideation within the squad\nYou actively seek feedback, use it to improve your work, and share constructive feedback with others.\nExperience in prototyping and usability testing\nYou’re familiar with Figma and using a design system\nYou are fluent in English, our working language at Vestiaire Collective and you can collaborate with worldwide teams\nYou’re passionate about your craft and committed to building best-in-class products that make a meaningful impact.\nOur Tech Stack includes \nFigma\nUser Research : \n- UserTesting (usability testing, user panel)\n- Survicate (email & contextual surveys)\nAI tooling\n- Dust (Data drilling with AI)\n- User Research repository AI agent (Dust agent)\n- User Feedback AI agent (Dust agent)\nGrowthBook\n",
+      "roleFamily": "uiux"
     },
     {
       "id": "ashby:nord-security:f3822f59-44b6-441c-8008-b3e840c6a57b",
@@ -346,7 +346,7 @@
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-16T05:41:20.452Z",
+      "postedAt": "2026-12-16T05:34:34.923Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -357,7 +357,7 @@
       "title": "Senior Product Designer",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-okx/156689",
-      "postedAt": "2026-12-04T05:41:20.452Z",
+      "postedAt": "2026-12-04T05:34:34.924Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -368,7 +368,7 @@
       "title": "Senior Product Designer",
       "location": "Europe",
       "url": "https://web3.career/senior-product-designer-dourolabs/156599",
-      "postedAt": "2026-12-02T05:41:20.453Z",
+      "postedAt": "2026-12-02T05:34:34.924Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -379,7 +379,7 @@
       "title": "Senior Product Designer Web3",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-web3-bitpanda/155643",
-      "postedAt": "2026-12-02T05:41:20.453Z",
+      "postedAt": "2026-12-02T05:34:34.924Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
@@ -404,17 +404,6 @@
       "postedAt": "2026-12-17T12:53:47.000Z",
       "description": "",
       "roleFamily": "senior-pd"
-    },
-    {
-      "id": "getro:accel:103088123",
-      "atsProvider": "getro",
-      "company": "Instana",
-      "title": "UX Designer / Creatif.ve - Strategie et Innovation - IBM France - H/F",
-      "location": "Bois-Colombes, France",
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149235",
-      "postedAt": "2026-12-16T11:25:43.000Z",
-      "description": "",
-      "roleFamily": "uiux"
     },
     {
       "id": "getro:accel:102963115",
@@ -472,6 +461,17 @@
       "roleFamily": "product-owner"
     },
     {
+      "id": "getro:accel:101485572",
+      "atsProvider": "getro",
+      "company": "Nimble Storage",
+      "title": "Product Owner, IAM Self-Service Portal",
+      "location": "",
+      "url": "https://careers.hpe.com/us/en/job/1218326",
+      "postedAt": "2026-12-01T12:22:34.000Z",
+      "description": "",
+      "roleFamily": "product-owner"
+    },
+    {
       "id": "getro:hv-capital:102668361",
       "atsProvider": "getro",
       "company": "Qualifyze",
@@ -494,15 +494,15 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:seedcamp:100939643",
+      "id": "getro:seedcamp:101509827",
       "atsProvider": "getro",
-      "company": "Zinc",
-      "title": "Senior Product Designer",
+      "company": "Superscript",
+      "title": "Mid-Level UX Designer",
       "location": "London, UK",
-      "url": "https://zincwork.pinpointhq.com/en/postings/09d1b376-a5f1-441d-b5e1-1143c4067cdc",
-      "postedAt": "2026-11-28T11:59:45.000Z",
+      "url": "https://jobs.gosuperscript.com/jobs/8819071-mid-level-ux-designer",
+      "postedAt": "2026-12-01T12:55:30.000Z",
       "description": "",
-      "roleFamily": "senior-pd"
+      "roleFamily": "uiux"
     },
     {
       "id": "getro:seedcamp:103247228",
@@ -637,6 +637,17 @@
       "roleFamily": "senior-pd"
     },
     {
+      "id": "getro:general-catalyst:103478458",
+      "atsProvider": "getro",
+      "company": "Ethos",
+      "title": "Expert Opportunity - Senior Product Owner ($80/hr, up to $1,600/week)",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/expert-opportunity-senior-product-owner-%2480-hr-up-to-%241-600-week-at-begun-4453605005",
+      "postedAt": "2026-12-19T11:00:04.000Z",
+      "description": "",
+      "roleFamily": "product-owner"
+    },
+    {
       "id": "getro:general-catalyst:103352639",
       "atsProvider": "getro",
       "company": "Take-Two Interactive",
@@ -644,6 +655,17 @@
       "location": "Dublin, Ireland",
       "url": "https://boards.greenhouse.io/taketwo/jobs/8438377",
       "postedAt": "2026-12-18T10:10:46.000Z",
+      "description": "",
+      "roleFamily": "product-owner"
+    },
+    {
+      "id": "getro:general-catalyst:101784206",
+      "atsProvider": "getro",
+      "company": "Ethos",
+      "title": "Expert Opportunity - Product Owner ($80/hr, up to $1,600/week)",
+      "location": "India",
+      "url": "https://in.linkedin.com/jobs/view/expert-opportunity-product-owner-%2480-hr-up-to-%241-600-week-at-begun-4455151353",
+      "postedAt": "2026-12-02T18:37:10.000Z",
       "description": "",
       "roleFamily": "product-owner"
     },
