@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T06:40:43.908Z",
-  "filteredAt": "2026-12-24T06:40:45.170Z",
+  "generatedAt": "2026-12-25T06:49:59.290Z",
+  "filteredAt": "2026-12-25T06:50:01.168Z",
   "funnel": {
-    "raw": 15176,
-    "deduped": 12830,
-    "titleMatched": 428,
-    "recencyPassed": 138,
-    "geoPassed": 61
+    "raw": 15151,
+    "deduped": 12806,
+    "titleMatched": 429,
+    "recencyPassed": 132,
+    "geoPassed": 60
   },
   "jobs": [
     {
@@ -21,17 +21,6 @@
       "roleFamily": "product-owner"
     },
     {
-      "id": "teamtailor:lunar:a14d2669-6d8f-4fa3-8299-04b19be416bd",
-      "atsProvider": "teamtailor",
-      "company": "Lunar",
-      "title": "Senior Product Designer",
-      "location": "Stockholm, Sweden",
-      "url": "https://jobs.lunar.app/jobs/8838405-senior-product-designer",
-      "postedAt": "2026-12-03T14:55:54.000Z",
-      "description": "<p>Lunar is the biggest challenger bank in the Nordics, and we're building something that actually works for people. We already have a foothold in Sweden, and we want to build a Swedish customer proposition that wins more Swedes. We need a designer who can help us figure out how. Someone who can lead this and knows how to get the data we need. We don't have a set process for this in the design team, so you'll be proactive and build the approach rather than wait to be handed a recipe.</p><p>You'll work in our Swedish customer squad with a senior PM and dedicated engineers, and with the Consumer Audience Lead as a key stakeholder. You and the PM co-own the bets and the metrics. The Consumer Audience Lead owns the segment definitions and audience model. You own the research into what those segments need and how they behave in the product. Together you decide what to build first and what the trade-offs are. We want designers in the room early, shaping the bets we make, not just polishing them after the fact.</p><p><strong id=\"docs-internal-guid-73845a7f-7fff-3f8c-47dd-13b7a8441c66\">A day at Lunar</strong></p><p>Some days you're interviewing Swedish customers, sitting in on support calls or reading app reviews to learn why people switch and why they stay. Other days you're turning a hypothesis into something you can test that same week. You'll also run workshops with the team to pin down what we're betting on and which number tells us it's working.</p><p>Nothing here comes pre-packaged. We work in bets: start from data and customer input, form a clear belief, run a cheap fast test, then stop or double down. You'll work with your squad, marketing and data &amp; analytics, but you're expected to dig into the data yourself, find the \"why,\" and make sense of ambiguity rather than wait for a clean brief. That takes creativity and persistence as much as craft.</p><p>You'll run your own research and bring what customers tell you into every decision, not just into research decks. When a solution built for Denmark doesn't fit Sweden, you'll say so. Championing the Swedish user's voice in a roadmap discussion matters as much as in a design review.</p><p><strong id=\"docs-internal-guid-73845a7f-7fff-3f8c-47dd-13b7a8441c66\">About you</strong></p><p>For this role, customer insight is what we're hiring for. You reframe the problem before the team runs off in the wrong direction, and you judge your work by whether customers stay, not whether they sign up. Strong visual and interaction craft matters for the day-to-day work, but research and problem framing are the headline here.</p><p><strong id=\"docs-internal-guid-73845a7f-7fff-3f8c-47dd-13b7a8441c66\">Who you are:</strong></p><ul><li><p>6+ years in product design, with real ownership of workstreams: defining the problem and bringing people with you, not waiting for a brief to land on your desk</p></li><li><p>You've taken a product from zero to retained users, and can tell us what you stopped or changed because the data said so</p></li><li><p>You start from data and judge your work by measurable user value, not sign-ups or usability scores</p></li><li><p>Depth in UX and research: you've led your own user testing and customer interviews, not just briefed them out</p></li><li><p>Fluent in Swedish, spoken and written, so you can run research and talk to customers directly in their own language</p></li><li><p>Mobile-first by default, with hands-on app design experience, fluency in the platform conventions that make apps feel right, and comfort working within a design system</p></li><li><p>AI is built into how you work every day, and it shows in your speed and judgement. You know exactly where it multiplies your output and where it only adds noise</p></li><li><p>The communication skills to bring non-designers with you: product, engineering, marketing, leadership. And honest enough to say \"this doesn't work\"</p></li></ul><p><strong id=\"docs-internal-guid-73845a7f-7fff-3f8c-47dd-13b7a8441c66\">Where you'll work</strong></p><p>Stockholm is the base for this role. While your squad is Stockholm-based, as a designer you belong to the broader design team located in Aarhus and Copenhagen. You'd be the first designer in Stockholm, joining early with real influence on how design is done here. You'd help shape the ways of working, the standards and the culture of design in the Stockholm office, with the support of an established design team in Aarhus. Travel to join the Aarhus designers is expected. Like the rest of Lunar, we work to a 4-days-in-office policy.</p><p><strong>One last thing on applying</strong></p><ul><li><p>Feel free to use AI for the cover letter, just make sure we're able to get to know the real you.</p></li><li><p>A portfolio link is required. Applications without one won't be considered. Pick two recent projects and curate them tightly. We want the case made for us, not a full archive we have to dig through to find it. Figma, website, prototype: whatever makes the point.</p></li><li><p>We're especially interested in one project where research or data changed the direction, or where you stopped or pivoted something based on evidence. Tell us what you believed before you started, what you learned, and what happened to the number you were tracking.</p></li><li><p>We're reviewing applications on an ongoing basis, so we encourage you to apply soon. This role will be taken down on 28 December 2026</p></li></ul><p><strong id=\"docs-internal-guid-73845a7f-7fff-3f8c-47dd-13b7a8441c66\">What you get</strong></p><ul><li><p>4 days in the office. We're a team that builds together, thinks together, and moves together. Showing up is part of how we work.</p></li><li><p>A well-equipped workspace. You’ll have a modern computer and a comfortable desk setup. We want you to have the tools you need to do your best work.</p></li><li><p>Pension, health insurance, and enhanced parental leave. From your financial future to your family moments. We've got you covered.</p></li></ul><p><strong>Are you ready to join the journey? Apply now and let's find out more!</strong></p><p>While you hold on tight for us to get back to you, curious to see what we’re up to? Follow us on <a target=\"_blank\" href=\"https://www.linkedin.com/company/lunarbank/mycompany/?viewAsMember=true\">LinkedIn </a>for business announcements and releases 📢, check out our <a target=\"_blank\" href=\"https://www.instagram.com/lifeatlunar/?hl=enlunar%20blog\">Instagram </a>for an inside scoop on what it’s like to work here .</p><p><em>Depending on the regulations in the country where you will be employed, we will ask to see or obtain information about your criminal record. Please note that our employment is conditional upon you </em>not <em>being registered in RKI (Ribers Kredit Information).</em></p><p><em>We welcome applications from candidates of all backgrounds. If you need any adjustments during the recruitment process, please let us know</em></p>",
-      "roleFamily": "senior-pd"
-    },
-    {
       "id": "recruitee:bunq:2854395",
       "atsProvider": "recruitee",
       "company": "bunq",
@@ -43,17 +32,6 @@
       "roleFamily": "product-owner"
     },
     {
-      "id": "personio:personio:2919755",
-      "atsProvider": "personio",
-      "company": "Personio",
-      "title": "Product Designer (Senior/Staff) (d/f/m)",
-      "location": "London",
-      "url": "https://personio.jobs.personio.de/job/2919755",
-      "postedAt": "2026-12-03T10:49:50+00:00",
-      "description": "The Role: How you&#039;ll make an impact at Personio\n<p>This role requires 2 days per week in the office and is based in Munich, Berlin or London.</p><p>As a Senior Product Designer, you will help to define the future of Personio’s HR platform and lead key initiatives to evolve the product and our product design practice. You will own the functional strategy for your product area and coordinate with stakeholders across disciplines and levels to ensure the team is delivering high quality work which responds pragmatically to customer needs.</p><p>Alongside developing high quality product experiences, you will help evolve the design practice at Personio. Technical advances are enabling new tools and methods in the design process, and Personio is committed to exploring and integrating the latest possibilities.</p><p>This role is ideal for a candidate who is passionate about leveraging the latest technology and working with cross functional partners to solve customer needs.</p><p> </p>\n\nRole Responsibilities: What you&#039;ll do\n<ul><li><p>Manage entire work-streams, providing product direction through goal-setting and planning</p></li><li><p>Develop thoughtful and inclusive design strategies. Balance ambitious, insight-driven goals with practical constraints</p></li><li><p>Work at the leading edge of AI enabled workflows and bring new approaches to the design process</p></li><li><p>Create high fidelity deliverables (including hand-coded or AI-assisted prototypes) that articulate and inform product vision</p></li><li><p>Identify emerging design patterns and create reusable and extensible abstractions and frameworks, connecting disparate projects to avoid or reconcile avoidable divergence</p></li><li><p>Demonstrated commitment to uplifting the design through culture of excellence and empathetic support, mentoring designers and cross-functional peers and providing constructive critique and feedback</p></li></ul>\n\nRole Requirements: What you need to succeed\n<ul><li><p>Experience and passion for one or more dimensions of design, e.g., Product thinking, Interaction Design and Crafted execution</p></li><li><p>Skilled in using high-fidelity and AI powered prototyping tools</p></li><li><p>Experience in extending or creating reusable frameworks, tooling, rituals, playbooks, patterns or processes adopted by others that improve how teams work</p></li><li><p>Demonstrated ability to lead a product area in partnership with the cross functional team</p></li><li><p>Capable of elevating craft, proactively identifying and driving initiatives and raising quality across the product area</p></li><li><p>Proven track record of shipping high‑impact, multi-release product outcomes</p></li><li><p>Operates with autonomy, accountability, and mature decision-making thriving in ambiguity and can bring clarity to complex or undefined spaces</p></li><li><p>Experience using AI to improve your workflow, and the sound judgment to know exactly when to rely on it and when to step in yourself.</p></li></ul>",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
       "atsProvider": "ashby",
       "company": "Supabase",
@@ -63,6 +41,17 @@
       "postedAt": "2026-12-21T17:28:47.079+00:00",
       "description": "ABOUT SUPABASE\n\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\n\nAbout the Role\n\nWe are hiring a Senior Product Designer to shape how people build on Supabase. You will work across the dashboard, the CLI, MCP, docs and the other places where developers and AI builders meet the product. This is a senior individual contributor role.\n\nProduct design at Supabase is the discovery side of the work. You work alongside product managers to decide what is worth building: you talk to users, frame the problem, prototype fast and choose what to take forward. Design engineers work on the delivery side with engineering, and you will work closely with them. We understand as AI tools improve, the line between the two roles is getting blurrier. We want people who are comfortable on both sides of that line, but also have a clear understanding about where their strength is.\n\nOur audience is changing too. Experienced developers remain central, but a growing share of people building on Supabase work through AI coding tools and agents and do not come from a traditional software or database background. You will design for both groups, including for agents that use the product on a human’s behalf.\n\nWhat You’ll Be Responsible For\n\n - Leading discovery on the problems you pick up: defining them with product managers and engineers, researching with users, and deciding what to build.\n\n - Prototyping ideas quickly in Figma, in code or with AI tools, and using those prototypes to align the team and test with users.\n\n - Designing end-to-end experiences across the Studio, CLI, MCP, docs and other surfaces so they feel like one product.\n\n - Designing for experienced developers and for AI builders, including agents that act on a user’s behalf.\n\n - Working with design engineers from the start of a project: agreeing who explores what, collaborating in whatever form is fastest, and contributing to the design system and shared tooling.\n\n - Raising the bar for the team by giving and receiving critique, writing down your reasoning, and mentoring other designers.\n   \n\n\nYOU MIGHT BE A GOOD FIT IF YOU\n\n - Have shipped senior-level product design work for developer tools, infrastructure or another technical product.\n\n - Can take a vague problem to a clear direction without a detailed brief.\n\n - Prototype to think, are fluent in Figma, and can build working prototypes with code or AI tools.\n\n - Work across disciplines with product managers, engineers and design engineers without needing a formal handoff.\n\n - Explain decisions in writing so colleagues in other time zones can follow and respond, asynchronously.\n\n - Hold a high bar for craft while shipping at pace, and know when something is good enough to ship.\n   \n\n\nBONUS POINTS IF YOU\n\n - Have shipped code to production.\n\n - Build side projects, ideally with AI coding tools or agents.\n\n - Have designed for agents, agent-facing, or non-UI surface areas such as MCP servers, CLIs or APIs.\n\n - Know Postgres or have designed for database and developer workflows.\n\n - Have worked closely with design engineers and/or on a design system.\n\n - Contribute to open source or build in public.\n\n\nWHAT WE OFFER\n\n - Fully Remote\n   \n   We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n\n - ESOP\n   \n   Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n\n - Tech Allowance\n   \n   Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n\n - Health Benefits\n   \n   Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n\n - Annual Off-Sites\n   \n   Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n\n - Flexible Work\n   \n   We operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n\n - Professional Development\n   \n   Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\n   \n   \n\n\nABOUT THE TEAM\n\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n\n - ~400 team members\n\n - 60+ countries\n\n - 20+ languages spoken\n\n - Over $1B raised (including our $500M Series F)\n\n - 540,000+ community members\n\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
       "roleFamily": "senior-pd"
+    },
+    {
+      "id": "lever:zopa:ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
+      "atsProvider": "lever",
+      "company": "Zopa",
+      "title": "Lead Product Designer - AI",
+      "location": "London",
+      "url": "https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
+      "postedAt": "2026-12-10T16:16:37.195Z",
+      "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nThe Role\nWe’re looking for a Lead Product Designer to join our AI Experiences team and explore how AI can create new ways for customers to interact with Zopa and manage their money. \nThis is a hands-on leadership role in a growing team. You’ll set design direction for AI Experiences, partnering with Product and Engineering to explore ideas, make decisions and bring experiences to life. \nThe role reports to the Head of Product Design and will initially manage one designer, with the opportunity to lead a larger team as the area grows.\n",
+      "roleFamily": "lead-pd"
     },
     {
       "id": "greenhouse:gitlab:8995512002",
@@ -120,17 +109,6 @@
       "roleFamily": "lead-pd"
     },
     {
-      "id": "lever:zopa:ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
-      "atsProvider": "lever",
-      "company": "Zopa",
-      "title": "Lead Product Designer - AI",
-      "location": "London",
-      "url": "https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f",
-      "postedAt": "2026-12-10T16:16:37.195Z",
-      "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nThe Role\nWe’re looking for a Lead Product Designer to join our AI Experiences team and explore how AI can create new ways for customers to interact with Zopa and manage their money. \nThis is a hands-on leadership role in a growing team. You’ll set design direction for AI Experiences, partnering with Product and Engineering to explore ideas, make decisions and bring experiences to life. \nThe role reports to the Head of Product Design and will initially manage one designer, with the opportunity to lead a larger team as the area grows.\n",
-      "roleFamily": "lead-pd"
-    },
-    {
       "id": "greenhouse:dashlane:8446208",
       "atsProvider": "greenhouse",
       "company": "Dashlane",
@@ -172,6 +150,17 @@
       "url": "https://job-boards.greenhouse.io/intercom/jobs/8506949",
       "postedAt": "2026-12-22T10:09:44-05:00",
       "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.&lt;/p&gt;\n&lt;p&gt;Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.&lt;/p&gt;\n&lt;p&gt;Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we’re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword, it’s a way of life. The world of work as we know it is changing, and we’re looking for Trailblazers who are passionate about bettering business and the world through AI.&lt;/p&gt;\n&lt;p&gt;Ready to level up your career at the company leading transformation in the agentic era?&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What&#39;s the opportunity?&amp;nbsp;&lt;/h2&gt;\n&lt;p&gt;AI is reshaping customer service, and Fin is leading that change. We&#39;re building the AI Agent category and setting a new standard for speed and quality.&lt;/p&gt;\n&lt;p&gt;That shift is changing how we work as well as what we build. We use AI across design, development, and go-to-market, and expect our teams to keep learning and improving their practice.&lt;/p&gt;\n&lt;p&gt;Design has a strong voice at Fin. More than 60 designers work across R&amp;amp;D and Brand, and two of our co-founders are designers. Designers are involved from the start, shaping products and experiences used by millions of people.&lt;/p&gt;\n&lt;h2&gt;About this role&lt;/h2&gt;\n&lt;p&gt;Over 90% of our pull requests are now agent-driven, so the quality of our design system is the quality bar for Fin&#39;s UI. You&#39;ll be joining the front-end tech team, owning Surge, our React design system, and Surge Intelligence, the knowledge layer that guides engineers, designers, and agents toward quality by default.&lt;/p&gt;\n&lt;h2&gt;What will I be doing?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Owning the design of Surge: tokens, components, patterns, and templates, kept in sync across code and Figma.&lt;/li&gt;\n&lt;li&gt;Expanding Surge beyond components, so teams can build whole surfaces from well-designed building blocks.&lt;/li&gt;\n&lt;li&gt;Encoding design decisions and the quality bar so agents can reason over them, and improving the skills and evals built on top.&lt;/li&gt;\n&lt;li&gt;Building and shipping in code through Claude alongside front-end engineers, and co-owning the roadmap.&lt;/li&gt;\n&lt;li&gt;Helping designers, engineers, and PMs build confidently with Surge.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What skills do I need?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;7+ years in product design, with deep experience evolving a design system for a complex product at scale.&lt;/li&gt;\n&lt;li&gt;Systems craft. You can define a system, not just use one.&lt;/li&gt;\n&lt;li&gt;Comfortable designing and contributing code.&lt;/li&gt;\n&lt;li&gt;AI fluency. You can show how you&#39;ve structured design knowledge so agents produce better work.&lt;/li&gt;\n&lt;li&gt;Strong storytelling. You can make the case for infrastructure work to designers, engineers, and leadership.&lt;/li&gt;\n&lt;li&gt;Leadership. You raise the bar for those around you without waiting for direction.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Who this role is not for&lt;/h2&gt;\n&lt;p&gt;This role is not for you if:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You see a design system as a Figma library rather than a product people and agents build with.&lt;/li&gt;\n&lt;li&gt;You don&#39;t want to work in code or close to engineering.&lt;/li&gt;\n&lt;li&gt;You want to own a single product area end-to-end.&lt;/li&gt;\n&lt;li&gt;You prefer governance and process over making things.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What success looks like&lt;/h2&gt;\n&lt;p&gt;You&#39;ll know you&#39;re successful if:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Surge covers the patterns teams need, and new surfaces are built from it by default.&lt;/li&gt;\n&lt;li&gt;Agent-written UI meets our quality bar.&lt;/li&gt;\n&lt;li&gt;Design infrastructure has a clear roadmap that leadership understands and backs.&lt;/li&gt;\n&lt;li&gt;Engineers love working with you. Your work is clear and easy to build.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Interview process&lt;/h2&gt;\n&lt;p&gt;We aim to be thorough, speedy, and transparent. Expect the process to take no more than four weeks, with the chance to meet the team and validate that Fin and the role are the right fit for you.&lt;/p&gt;\n&lt;h2&gt;Ready to build something great?&lt;/h2&gt;\n&lt;p&gt;If you&#39;re excited to shape the system Fin is built with, we&#39;d love to hear from you.&lt;/p&gt;\n&lt;p&gt;#LI-Hybrid&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Unleash Your Potential&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.&lt;/p&gt;\n&lt;p&gt;In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at&lt;a href=&quot;http://fin.ai/careers&quot;&gt; fin.ai/careers&lt;/a&gt;. Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Policies&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week.&lt;/p&gt;\n&lt;p&gt;We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or external communications. We respect personal opinion and expression on these topics on personal social platforms on personal time, and do not challenge or confront anyone for their views on non-work related topics. Our goal is to focus on doing incredible work to achieve our goals and unite the company through our&amp;nbsp;&lt;a href=&quot;https://www.intercom.com/careers&quot;&gt;core values&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination.&amp;nbsp;&lt;a href=&quot;https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal&quot;&gt;Know your rights: workplace discrimination is illegal.&lt;/a&gt; Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "roleFamily": "lead-pd"
+    },
+    {
+      "id": "greenhouse:intercom:8509526",
+      "atsProvider": "greenhouse",
+      "company": "Fin",
+      "title": "Staff Product Designer, Web Foundations",
+      "location": "Berlin, Germany; Dublin, Ireland; London, England",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8509526",
+      "postedAt": "2026-12-24T09:49:14-05:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.&lt;/p&gt;\n&lt;p&gt;Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.&lt;/p&gt;\n&lt;p&gt;Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we’re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword, it’s a way of life. The world of work as we know it is changing, and we’re looking for Trailblazers who are passionate about bettering business and the world through AI.&lt;/p&gt;\n&lt;p&gt;Ready to level up your career at the company leading transformation in the agentic era?&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What&#39;s the opportunity?&amp;nbsp;&lt;/h2&gt;\n&lt;p&gt;AI is reshaping customer service, and Fin is leading that change. We&#39;re building the AI Agent category and setting a new standard for speed and quality.&lt;/p&gt;\n&lt;p&gt;That shift is changing how we work as well as what we build. We use AI across design, development, and go-to-market, and expect our teams to keep learning and improving their practice.&lt;/p&gt;\n&lt;p&gt;Design has a strong voice at Fin. More than 60 designers work across R&amp;amp;D and Brand, and two of our co-founders are designers. Designers are involved from the start, shaping products and experiences used by millions of people.&lt;/p&gt;\n&lt;h2&gt;About this role&lt;/h2&gt;\n&lt;p&gt;Web Foundations builds the internal tools behind our websites and go-to-market, starting with Publisher, the tool our marketing and demand generation teams use to create, update and publish web pages, and expanding into the wider set of tools our go-to-market teams use. You&#39;ll spend real time with the teams who use these tools to understand how they work, where they get stuck, and why they do or don&#39;t adopt what we build. Then you&#39;ll design and ship the tools, and the design system behind them, so product, engineering, and AI agents build well by default.&lt;/p&gt;\n&lt;h2&gt;What will I be doing?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Owning end-to-end product design for Publisher and our wider internal tooling, from discovery through to shipped work.&lt;/li&gt;\n&lt;li&gt;Running research with marketing, demand generation, and other internal teams to understand their workflows, what&#39;s blocking adoption, and where new tools could help.&lt;/li&gt;\n&lt;li&gt;Spotting when teams work around our tools, finding out why, and turning that into fixes.&lt;/li&gt;\n&lt;li&gt;Partnering with your PM to turn what you learn into clear opportunities, drive adoption, and shape the roadmap.&lt;/li&gt;\n&lt;li&gt;Shipping quickly and iterating on feedback, while keeping core workflows reliable enough that teams trust them.&lt;/li&gt;\n&lt;li&gt;Designing and maintaining the Publisher design system and the patterns shared across our internal tools: components, tokens, and documentation.&lt;/li&gt;\n&lt;li&gt;Defining the rules and patterns that let engineers, PMs, and Claude build the right thing without a designer in the room.&lt;/li&gt;\n&lt;li&gt;Partnering with the web design system team to extend the system when needed.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What skills do I need?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years in product design, with strong end-to-end product work shipped on complex tools, platforms, or B2B SaaS.&lt;/li&gt;\n&lt;li&gt;User research skills. You&#39;re comfortable running interviews, observing workflows, and using what you learn to shape what gets built.&lt;/li&gt;\n&lt;li&gt;Systems thinking. You&#39;re a product designer first, and you design the system, not just the screen.&lt;/li&gt;\n&lt;li&gt;Strong partnership with PMs and engineers, and comfort working directly with internal users.&lt;/li&gt;\n&lt;li&gt;Excellent visual and interaction design craft.&lt;/li&gt;\n&lt;li&gt;AI fluency. You work hands-on beyond Figma, using tools like Claude Code or Cursor, and can show what you&#39;ve shipped with them.&lt;/li&gt;\n&lt;li&gt;Ownership and pragmatism. You take a brief and run with it, and know when to ship and learn rather than polish.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Who this role is not for&lt;/h2&gt;\n&lt;p&gt;This role is not for you if:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You only want to design customer-facing product.&lt;/li&gt;\n&lt;li&gt;You prefer individual screens over the systems behind them.&lt;/li&gt;\n&lt;li&gt;You don&#39;t want close contact with the people using what you design.&lt;/li&gt;\n&lt;li&gt;You need a fixed roadmap and detailed requirements.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What success looks like&lt;/h2&gt;\n&lt;p&gt;You&#39;ll know you&#39;re successful if:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Adoption grows. Internal teams choose Publisher and our other tools over workarounds.&lt;/li&gt;\n&lt;li&gt;Internal teams create high-quality pages and assets in Publisher and our other internal tools with less design support.&lt;/li&gt;\n&lt;li&gt;The roadmap is shaped by a clear understanding of how our internal teams work and where the biggest opportunities are.&lt;/li&gt;\n&lt;li&gt;New features are built well by default, because the system is clear and used.&lt;/li&gt;\n&lt;li&gt;Engineers love working with you. Your work is clear, easy to build and you’re able to contribute to the codebase.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Interview process&lt;/h2&gt;\n&lt;p&gt;We aim to be thorough, speedy, and transparent. Expect the process to take no more than four weeks, with the chance to meet the team and validate that Fin and the role are the right fit for you.&lt;/p&gt;\n&lt;h2&gt;Ready to build something great?&lt;/h2&gt;\n&lt;p&gt;If you&#39;re excited to understand how our teams work and design the tools and systems they build with, we&#39;d love to hear from you.&lt;/p&gt;\n&lt;p&gt;#LI-Hybrid&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Unleash Your Potential&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.&lt;/p&gt;\n&lt;p&gt;In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at&lt;a href=&quot;http://fin.ai/careers&quot;&gt; fin.ai/careers&lt;/a&gt;. Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Policies&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week.&lt;/p&gt;\n&lt;p&gt;We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or external communications. We respect personal opinion and expression on these topics on personal social platforms on personal time, and do not challenge or confront anyone for their views on non-work related topics. Our goal is to focus on doing incredible work to achieve our goals and unite the company through our&amp;nbsp;&lt;a href=&quot;https://www.intercom.com/careers&quot;&gt;core values&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination.&amp;nbsp;&lt;a href=&quot;https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal&quot;&gt;Know your rights: workplace discrimination is illegal.&lt;/a&gt; Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
       "roleFamily": "lead-pd"
     },
     {
@@ -340,46 +329,57 @@
       "roleFamily": "lead-pd"
     },
     {
-      "id": "weworkremotely:remote-product-jobs:https://weworkremotely.com/remote-jobs/clover-health-staff-ux-designer",
-      "atsProvider": "weworkremotely",
-      "company": "Clover Health",
-      "title": "Staff UX Designer",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "postedAt": "2026-12-04T06:00:48.000Z",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6962/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p>\n\n<p>At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes for patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.</p>\n<p>Our UX Designers thrive on solving hard problems. We deliver products and experiences by combining personal care with modern technology to give people the healthcare they deserve. We work closely to define emerging patterns, interactions, and visual systems from the ground up to solve problems that haven’t been solved yet. It’s an opportunity to not only design better healthcare software, but to design a whole new way to work.<br><br>We are seeking a talented and experienced Staff UX Designer to join our team and lead impactful design initiatives across our product suite. As a key member of the design leadership team, you will shape the quality of the user experience, collaborating closely with cross-functional teams to ensure our products are intuitive, user-centered, and aligned with business goals. You will be responsible for solving complex design challenges, elevating design quality by mentoring other designers, and driving a user-first mindset throughout the organization.<br><br>If you are a design leader who thrives in a fast-paced, outcome-driven environment and has a passion for creating products that make a meaningful impact, we would love to meet you!</p>\n<p><strong>As a Staff UX Designer, you will:</strong></p>\n<ul>\n<li>Provide leadership in introducing consumer-level experiences into the enterprise healthcare space, setting a new standard for design quality with a refined sense of taste.</li>\n<li>Lead the exploration and solutioning of undefined problem areas, driving innovation to tackle complex user and business challenges.</li>\n<li>Own and lead large-scale design projects, utilizing rapid prototyping and fast learning cycles to deliver impactful, scalable solutions.</li>\n<li>Bring differentiated expertise to elevate the overall design quality and introduce breakthrough experiences, pushing the team toward new levels of excellence.</li>\n<li>Establish yourself as a design leader by demonstrating mastery, strategic thinking, and confidence in making intelligent design decisions.</li>\n<li>Champion design excellence and innovation throughout the organization, influencing cross-functional teams and setting the standard for high-impact solutions.</li>\n</ul>\n<p><strong>Success in this role looks like:</strong></p>\n<ul>\n<li>In the first 90 days, you have partnered with senior engineering to deliver multiple prototype iterations, which are now actively in the hands of end users. You have dramatically elevated the user experience and are setting a new benchmark for design excellence. Your deep collaboration with leadership and data science teams has been essential in weaving ML features into the design and breaking new ground.</li>\n<li>By six months, you have seamlessly integrated next-gen design patterns into the workflows of other designers and PMs. You’ve also incorporated these patterns and improvements into the Design System as a member of the Design System Team, while retiring or updating outdated patterns. You are now balancing the fine-tuning of next-gen experiences with launching new, high-impact projects, demonstrating your strategic vision and agility across the organization.</li>\n<li>Long term, you continue to lead groundbreaking exploration projects with substantial potential. You are working collaboratively with senior leadership and data science teams to drive strategic design advancements. As a key player in the Design System, you are elevating design quality, consistently pushing the envelope and setting new standards for excellence.</li>\n</ul>\n<p><strong>You should get in touch if:</strong></p>\n<ul>\n<li>You have 7+ years of in-house design experience, including working autonomously with senior technical teams and integrating complex features like ML to deliver consumer-level, best-in-class experiences.&nbsp;</li>\n<li>You have a portfolio that demonstrates industry mastery (healthcare experience is a plus but not required), showcasing advanced expertise in interaction and visual design, with a track record of creating outstanding, next-level user experiences.</li>\n<li>You possess strategic thinking skills and have experience leading early-stage exploration projects with high-value potential, showcasing your ability to drive impactful design innovations.</li>\n<li>You have a proven track record of managing and reconciling conflicting stakeholder feedback, resulting in cohesive and innovative design solutions.</li>\n<li>You are adept at working with design systems, with experience in contributing to and maintaining high-quality, scalable design standards.</li>\n<li>&nbsp;You are a natural leader who thrives on sharing your knowledge with others, helping to elevate the design capabilities of your team.</li>\n</ul>\n<hr>\n<p><strong>Benefits Overview</strong>:&nbsp;</p>\n<ul>\n<li><strong>Financial Well-Being</strong>: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions.</li>\n<li><strong>Physical Well-Being</strong>: We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare.</li>\n<li><strong>Mental Well-Being</strong>: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.&nbsp;</li>\n<li><strong>Professional Development</strong>: Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.</li>\n</ul>\n<p><em>Additional Perks:</em></p>\n<ul>\n<li>Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities</li>\n<li>Reimbursement for office setup expenses</li>\n<li>Monthly cell phone &amp; internet stipend</li>\n<li>Remote-first culture, enabling collaboration with global teams</li>\n<li>Paid parental leave for all new parents</li>\n<li>And much more!</li>\n</ul>\n<hr>\n<p><strong>About Counterpart Health: </strong>In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.</p>\n<p>Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.</p>\n<p>With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.</p>\n<p>Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity &amp; Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.</p>\n<hr>\n<p>#LI-REMOTE</p>\n<p><em>Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an</em><a href=\"https://e-verify.uscis.gov/esp/media/resourcesContents/E-Verify_Participation_Poster.pdf\"><em> </em><em>E-Verify</em></a><em> company.</em></p>\n<hr><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.</p></div><div class=\"title\">A reasonable estimate of the base salary range for this role is:</div><div class=\"pay-range\"><span>$188,500</span><span class=\"divider\">—</span><span>$245,000 USD</span></div></div></div>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/clover-health-staff-ux-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-product-jobs\">https://weworkremotely.com/remote-jobs/clover-health-staff-ux-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-product-jobs</a></p>",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "web3career:156597",
       "atsProvider": "web3career",
       "company": "Bloxstaking",
       "title": "Senior Product Designer UI UX",
       "location": "Remote",
       "url": "https://web3.career/senior-product-designer-ui-ux-bloxstaking/156597",
-      "postedAt": "2026-12-23T06:39:08.971Z",
+      "postedAt": "2026-12-22T06:48:21.984Z",
       "description": "",
       "roleFamily": "senior-pd"
     },
     {
-      "id": "web3career:156689",
-      "atsProvider": "web3career",
-      "company": "Okx",
-      "title": "Senior Product Designer",
-      "location": "Remote",
-      "url": "https://web3.career/senior-product-designer-okx/156689",
-      "postedAt": "2026-12-04T06:39:08.971Z",
-      "description": "",
-      "roleFamily": "senior-pd"
-    },
-    {
-      "id": "getro:accel:103920940",
+      "id": "getro:accel:103981253",
       "atsProvider": "getro",
-      "company": "Vinted",
-      "title": "Product Designer, Frontend Technologies",
-      "location": "Lithuania",
-      "url": "https://careers.vinted.com/jobs/j/5075021101",
-      "postedAt": "2026-12-23T12:44:35.000Z",
+      "company": "Headway",
+      "title": "Staff Product Designer, Care Partnerships",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe",
+      "postedAt": "2026-12-24T10:38:21.000Z",
+      "description": "",
+      "roleFamily": "lead-pd"
+    },
+    {
+      "id": "getro:accel:103981255",
+      "atsProvider": "getro",
+      "company": "Headway",
+      "title": "Senior Product Designer, Patient Growth",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70",
+      "postedAt": "2026-12-24T10:38:21.000Z",
+      "description": "",
+      "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:accel:103974435",
+      "atsProvider": "getro",
+      "company": "Instana",
+      "title": "Senior Product Designer",
+      "location": "Bangkok, Thailand",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149290",
+      "postedAt": "2026-12-24T09:48:53.000Z",
+      "description": "",
+      "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:accel:103974425",
+      "atsProvider": "getro",
+      "company": "Instana",
+      "title": "Confluent - Product Designer: Business Context",
+      "location": "",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=146616",
+      "postedAt": "2026-12-24T09:48:52.000Z",
       "description": "",
       "roleFamily": "uiux"
     },
@@ -404,6 +404,17 @@
       "postedAt": "2026-12-21T15:06:24.000Z",
       "description": "",
       "roleFamily": "senior-pd"
+    },
+    {
+      "id": "getro:accel:103561530",
+      "atsProvider": "getro",
+      "company": "Vinted",
+      "title": "Product Designer, Frontend Technologies",
+      "location": "Lithuania",
+      "url": "https://careers.vinted.com/jobs/j/5075019101",
+      "postedAt": "2026-12-20T14:44:42.000Z",
+      "description": "",
+      "roleFamily": "uiux"
     },
     {
       "id": "getro:accel:103318950",
@@ -450,17 +461,6 @@
       "roleFamily": "uiux"
     },
     {
-      "id": "getro:accel:101905692",
-      "atsProvider": "getro",
-      "company": "CareStack",
-      "title": "Product Designer",
-      "location": "Thiruvananthapuram, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/product-designer-at-carestack%E2%84%A2-dental-practice-management-4495697800",
-      "postedAt": "2026-12-03T14:11:56.000Z",
-      "description": "",
-      "roleFamily": "uiux"
-    },
-    {
       "id": "getro:accel:102841660",
       "atsProvider": "getro",
       "company": "Plex Systems, Inc.",
@@ -468,6 +468,28 @@
       "location": "Katowice, Poland",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Product-Owner---Motion-Digital-Tools_R26-9075",
       "postedAt": "2026-12-12T21:13:37.000Z",
+      "description": "",
+      "roleFamily": "product-owner"
+    },
+    {
+      "id": "getro:earlybird:103992900",
+      "atsProvider": "getro",
+      "company": "Isar Aerospace",
+      "title": "Product Designer (f/m/d)",
+      "location": "Parsdorf Vaterstetten, Germany",
+      "url": "https://boards.greenhouse.io/isaraerospace/jobs/5088028101",
+      "postedAt": "2026-12-24T11:10:41.000Z",
+      "description": "",
+      "roleFamily": "uiux"
+    },
+    {
+      "id": "getro:earlybird:103992901",
+      "atsProvider": "getro",
+      "company": "Isar Aerospace",
+      "title": "Product Owner Monitoring Software (f/m/d)",
+      "location": "Parsdorf Vaterstetten, Germany",
+      "url": "https://boards.greenhouse.io/isaraerospace/jobs/5088125101",
+      "postedAt": "2026-12-24T11:10:41.000Z",
       "description": "",
       "roleFamily": "product-owner"
     },
@@ -481,17 +503,6 @@
       "postedAt": "2026-12-22T18:16:03.000Z",
       "description": "",
       "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:hv-capital:102668361",
-      "atsProvider": "getro",
-      "company": "Qualifyze",
-      "title": "Product Owner Internal Automation",
-      "location": "Barcelona, Spain",
-      "url": "https://qualifyzegmbh.recruitee.com/o/product-owner-internal-automation",
-      "postedAt": "2026-12-11T16:27:05.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
     },
     {
       "id": "getro:seedcamp:102155447",
@@ -514,17 +525,6 @@
       "postedAt": "2026-12-17T11:46:41.000Z",
       "description": "",
       "roleFamily": "uiux"
-    },
-    {
-      "id": "getro:seedcamp:101865796",
-      "atsProvider": "getro",
-      "company": "Nodes & Links",
-      "title": "Growth Product Owner (UK)",
-      "location": "Remote, United Kingdom",
-      "url": "https://app.screenloop.com/careers/nodesandlinks/job_posts/9211?tab=overview",
-      "postedAt": "2026-12-03T12:46:24.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
     },
     {
       "id": "getro:byfounders:103658601",
@@ -600,17 +600,6 @@
       "location": "Delhi, India",
       "url": "https://globe.wd3.myworkdayjobs.com/Mynt/job/NCR---WGC/Security-Product-Owner_R0000021337",
       "postedAt": "2026-12-10T15:44:30.000Z",
-      "description": "",
-      "roleFamily": "product-owner"
-    },
-    {
-      "id": "getro:insight-partners:101921862",
-      "atsProvider": "getro",
-      "company": "Elisity",
-      "title": "View role: Engineering Product Owner",
-      "location": "Remote, Europe",
-      "url": "https://www.elisity.com/careers/jobs/engineering-product-owner?hsLang=en",
-      "postedAt": "2026-12-03T15:58:56.000Z",
       "description": "",
       "roleFamily": "product-owner"
     },
